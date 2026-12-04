@@ -1,7 +1,7 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-03 17:05",
- "comp_logo": "logos/736a7e173080.png",
+ "updated": "2026-12-04 09:32",
+ "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
    "name": "Rytas",
@@ -162,7 +162,7 @@
    "name": "Trabzonspor",
    "logo": "logos/d3bb36600b97.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 11,
    "record": "4-5",
    "last5": [
@@ -590,7 +590,7 @@
    "name": "Galatasaray",
    "logo": "logos/777e971c1e5c.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 6,
    "record": "5-4",
    "last5": [
@@ -965,7 +965,7 @@
    "name": "Salon Vilpas",
    "logo": "logos/047cf29bd231.png",
    "league": "Korisliiga",
-   "league_logo": "logos/b10f1d73b114.png",
+   "league_logo": "logos/2a39fb1c52b4.png",
    "rank": 4,
    "record": "7-5",
    "last5": [
@@ -2788,7 +2788,7 @@
    "logo": "logos/fc078fb0f685.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 11,
+   "rank": 10,
    "record": "4-6",
    "last5": [
     {
@@ -3253,8 +3253,17 @@
    "league": "NBL",
    "league_logo": "logos/d187bee6c341.png",
    "rank": 1,
-   "record": "13-1",
+   "record": "14-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:100",
+     "opponent": "Olomoucko",
+     "venue": "A",
+     "date": "03.12. 17:00",
+     "pf": 100,
+     "pa": 76
+    },
     {
      "wl": "W",
      "score": "87:83",
@@ -3290,18 +3299,18 @@
      "date": "04.11. 17:00",
      "pf": 89,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "89:91",
-     "opponent": "Usti n. Labem",
-     "venue": "A",
-     "date": "01.11. 17:00",
-     "pf": 91,
-     "pa": 89
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:100",
+     "opponent": "Olomoucko",
+     "venue": "A",
+     "date": "03.12. 17:00",
+     "pf": 100,
+     "pa": 76
+    },
     {
      "wl": "W",
      "score": "87:83",
