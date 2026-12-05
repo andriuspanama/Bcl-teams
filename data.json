@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-05 11:37",
+ "updated": "2026-12-05 20:02",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -288,9 +288,18 @@
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 5,
-   "record": "6-3",
+   "rank": 4,
+   "record": "7-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "77:113",
+     "opponent": "Saint Quentin",
+     "venue": "A",
+     "date": "05.12. 17:00",
+     "pf": 113,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "71:79",
@@ -326,18 +335,18 @@
      "date": "31.10. 19:30",
      "pf": 101,
      "pa": 98
-    },
-    {
-     "wl": "W",
-     "score": "86:69",
-     "opponent": "Cholet",
-     "venue": "H",
-     "date": "24.10. 18:30",
-     "pf": 86,
-     "pa": 69
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "77:113",
+     "opponent": "Saint Quentin",
+     "venue": "A",
+     "date": "05.12. 17:00",
+     "pf": 113,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "71:79",
@@ -394,8 +403,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 17:00",
-    "opponent": "Saint Quentin"
+    "date": "12.12. 19:30",
+    "opponent": "Limoges"
    },
    "note": ""
   },
@@ -520,7 +529,7 @@
    "logo": "logos/e29523e50e3b.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 5,
+   "rank": 6,
    "record": "4-5",
    "last5": [
     {
@@ -609,9 +618,18 @@
    "logo": "logos/777e971c1e5c.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 6,
-   "record": "5-4",
+   "rank": 4,
+   "record": "6-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "59:68",
+     "opponent": "Tofas",
+     "venue": "A",
+     "date": "05.12. 17:30",
+     "pf": 68,
+     "pa": 59
+    },
     {
      "wl": "W",
      "score": "81:64",
@@ -647,18 +665,18 @@
      "date": "31.10. 17:30",
      "pf": 87,
      "pa": 74
-    },
-    {
-     "wl": "W",
-     "score": "102:68",
-     "opponent": "Bordo Bandirma",
-     "venue": "H",
-     "date": "25.10. 17:30",
-     "pf": 102,
-     "pa": 68
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "59:68",
+     "opponent": "Tofas",
+     "venue": "A",
+     "date": "05.12. 17:30",
+     "pf": 68,
+     "pa": 59
+    },
     {
      "wl": "W",
      "score": "81:64",
@@ -724,8 +742,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 17:30",
-    "opponent": "Tofas"
+    "date": "12.12. 17:30",
+    "opponent": "Anadolu Efes"
    },
    "note": ""
   },
@@ -869,8 +887,17 @@
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
    "rank": 9,
-   "record": "3-5",
+   "record": "3-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "77:80",
+     "opponent": "Kolossos Rhodes",
+     "venue": "H",
+     "date": "05.12. 15:00",
+     "pf": 77,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "84:87",
@@ -906,18 +933,18 @@
      "date": "31.10. 13:00",
      "pf": 84,
      "pa": 95
-    },
-    {
-     "wl": "L",
-     "score": "65:62",
-     "opponent": "PAOK",
-     "venue": "A",
-     "date": "24.10. 14:30",
-     "pf": 62,
-     "pa": 65
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "77:80",
+     "opponent": "Kolossos Rhodes",
+     "venue": "H",
+     "date": "05.12. 15:00",
+     "pf": 77,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "84:87",
@@ -983,8 +1010,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 15:00",
-    "opponent": "Kolossos Rhodes"
+    "date": "12.12. 15:30",
+    "opponent": "Peristeri"
    },
    "note": ""
   },
@@ -1242,8 +1269,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 19:30",
-    "opponent": "Leuven Bears"
+    "date": "12.12. 19:00",
+    "opponent": "Leiden"
    },
    "note": ""
   },
@@ -1253,8 +1280,17 @@
    "league": "NB I. A",
    "league_logo": "logos/e25024497cfd.png",
    "rank": 2,
-   "record": "8-1",
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "102:87",
+     "opponent": "Atomeromu Paks",
+     "venue": "H",
+     "date": "05.12. 17:00",
+     "pf": 102,
+     "pa": 87
+    },
     {
      "wl": "L",
      "score": "96:87",
@@ -1290,18 +1326,18 @@
      "date": "28.10. 17:15",
      "pf": 105,
      "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "85:65",
-     "opponent": "Kecskemeti TE",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 85,
-     "pa": 65
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "102:87",
+     "opponent": "Atomeromu Paks",
+     "venue": "H",
+     "date": "05.12. 17:00",
+     "pf": 102,
+     "pa": 87
+    },
     {
      "wl": "L",
      "score": "96:87",
@@ -1367,8 +1403,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 17:00",
-    "opponent": "Atomeromu Paks"
+    "date": "09.12. 17:00",
+    "opponent": "DEAC"
    },
    "note": ""
   },
@@ -1377,9 +1413,18 @@
    "logo": "logos/bc3941e9ed93.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 5,
-   "record": "5-3",
+   "rank": 4,
+   "record": "6-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "85:72",
+     "opponent": "AS Karditsas",
+     "venue": "H",
+     "date": "05.12. 15:00",
+     "pf": 85,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "83:87",
@@ -1415,18 +1460,18 @@
      "date": "01.11. 11:00",
      "pf": 62,
      "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "83:81",
-     "opponent": "Maroussi",
-     "venue": "H",
-     "date": "24.10. 14:30",
-     "pf": 83,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "85:72",
+     "opponent": "AS Karditsas",
+     "venue": "H",
+     "date": "05.12. 15:00",
+     "pf": 85,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "83:87",
@@ -1492,8 +1537,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 15:00",
-    "opponent": "AS Karditsas"
+    "date": "12.12. 15:30",
+    "opponent": "AEK Athens"
    },
    "note": ""
   },
@@ -1501,7 +1546,7 @@
    "name": "Murcia",
    "logo": "logos/7e9a6e57e78b.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 10,
    "record": "4-5",
    "last5": [
@@ -1867,7 +1912,7 @@
    "name": "Unicaja",
    "logo": "logos/13f74fd364a6.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 7,
    "record": "5-4",
    "last5": [
@@ -2118,9 +2163,18 @@
    "logo": "logos/a5e67dc17035.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 9,
-   "record": "3-8",
+   "rank": 10,
+   "record": "3-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "62:77",
+     "opponent": "Lietkabelis",
+     "venue": "H",
+     "date": "05.12. 17:10",
+     "pf": 62,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "87:84",
@@ -2156,18 +2210,18 @@
      "date": "31.10. 17:10",
      "pf": 82,
      "pa": 94
-    },
-    {
-     "wl": "L",
-     "score": "76:94",
-     "opponent": "Rytas",
-     "venue": "H",
-     "date": "25.10. 14:50",
-     "pf": 76,
-     "pa": 94
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "62:77",
+     "opponent": "Lietkabelis",
+     "venue": "H",
+     "date": "05.12. 17:10",
+     "pf": 62,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "87:84",
@@ -2233,8 +2287,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 17:10",
-    "opponent": "Lietkabelis"
+    "date": "12.12. 14:50",
+    "opponent": "Neptunas"
    },
    "note": ""
   },
@@ -2244,8 +2298,17 @@
    "league": "NBL",
    "league_logo": "logos/d187bee6c341.png",
    "rank": 2,
-   "record": "13-2",
+   "record": "14-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "111:74",
+     "opponent": "Srsni Pisek",
+     "venue": "H",
+     "date": "05.12. 17:30",
+     "pf": 111,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "93:78",
@@ -2281,18 +2344,18 @@
      "date": "07.11. 15:00",
      "pf": 99,
      "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "85:102",
-     "opponent": "USK Prague",
-     "venue": "A",
-     "date": "31.10. 16:30",
-     "pf": 102,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "111:74",
+     "opponent": "Srsni Pisek",
+     "venue": "H",
+     "date": "05.12. 17:30",
+     "pf": 111,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "93:78",
@@ -2430,8 +2493,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 17:30",
-    "opponent": "Srsni Pisek"
+    "date": "12.12. 16:30",
+    "opponent": "NH Ostrava"
    },
    "note": ""
   },
@@ -2569,6 +2632,15 @@
    "record": "5-5",
    "last5": [
     {
+     "wl": "L",
+     "score": "94:75",
+     "opponent": "Limoges",
+     "venue": "A",
+     "date": "05.12. 18:00",
+     "pf": 75,
+     "pa": 94
+    },
+    {
      "wl": "W",
      "score": "86:81",
      "opponent": "Boulazac",
@@ -2603,18 +2675,18 @@
      "date": "03.11. 18:30",
      "pf": 94,
      "pa": 90
-    },
-    {
-     "wl": "L",
-     "score": "88:82",
-     "opponent": "Strasbourg",
-     "venue": "A",
-     "date": "31.10. 17:30",
-     "pf": 82,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "94:75",
+     "opponent": "Limoges",
+     "venue": "A",
+     "date": "05.12. 18:00",
+     "pf": 75,
+     "pa": 94
+    },
     {
      "wl": "W",
      "score": "86:81",
@@ -2677,20 +2749,11 @@
      "date": "17.10. 16:30",
      "pf": 77,
      "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "85:79",
-     "opponent": "Pau-Orthez",
-     "venue": "H",
-     "date": "10.10. 16:00",
-     "pf": 85,
-     "pa": 79
     }
    ],
    "next": {
-    "date": "05.12. 18:00",
-    "opponent": "Limoges"
+    "date": "12.12. 17:00",
+    "opponent": "JL Bourg"
    },
    "note": ""
   },
@@ -2814,8 +2877,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 18:15",
-    "opponent": "Maccabi Ironi Ramat Gan"
+    "date": "14.12. 18:15",
+    "opponent": "Ironi Kiryat Ata"
    },
    "note": ""
   },
@@ -2930,8 +2993,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 19:00",
-    "opponent": "Hamburg"
+    "date": "20.12. 15:30",
+    "opponent": "Alba Berlin"
    },
    "note": ""
   },
@@ -2939,7 +3002,7 @@
    "name": "Bilbao",
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 9,
    "record": "5-4",
    "last5": [
@@ -3055,8 +3118,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 18:30",
-    "opponent": "Obradoiro CAB"
+    "date": "10.12. 19:00",
+    "opponent": "Breogan"
    },
    "note": ""
   },
@@ -3181,7 +3244,7 @@
    "logo": "logos/0abf3f361f89.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 4,
+   "rank": 5,
    "record": "4-5",
    "last5": [
     {
@@ -3484,7 +3547,7 @@
    "name": "Joventut Badalona",
    "logo": "logos/c9120d2409c8.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 14,
    "record": "3-6",
    "last5": [
@@ -3736,8 +3799,17 @@
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
    "rank": 1,
-   "record": "7-1",
+   "record": "8-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "83:90",
+     "opponent": "Sporting CP",
+     "venue": "A",
+     "date": "05.12. 15:00",
+     "pf": 90,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "83:74",
@@ -3773,18 +3845,18 @@
      "date": "31.10. 16:00",
      "pf": 76,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "93:82",
-     "opponent": "CAB Madeira",
-     "venue": "H",
-     "date": "25.10. 15:00",
-     "pf": 93,
-     "pa": 82
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "83:90",
+     "opponent": "Sporting CP",
+     "venue": "A",
+     "date": "05.12. 15:00",
+     "pf": 90,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "83:74",
@@ -3850,8 +3922,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 15:00",
-    "opponent": "Sporting CP"
+    "date": "12.12. 16:00",
+    "opponent": "Portimonense"
    },
    "note": ""
   },
