@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-06 20:01",
+ "updated": "2026-12-06 20:15",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -555,7 +555,7 @@
    "name": "Cibona",
    "logo": "logos/e29523e50e3b.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 6,
    "record": "4-5",
    "last5": [
@@ -2574,10 +2574,19 @@
    "name": "Spartak Subotica",
    "logo": "logos/3e1e7c9cc3b4.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 4,
-   "record": "5-3",
+   "record": "5-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "80:82",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "06.12. 18:00",
+     "pf": 80,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "87:61",
@@ -2613,18 +2622,18 @@
      "date": "02.11. 17:30",
      "pf": 109,
      "pa": 104
-    },
-    {
-     "wl": "L",
-     "score": "80:82",
-     "opponent": "Partizan Mozzart Bet",
-     "venue": "H",
-     "date": "24.10. 18:30",
-     "pf": 80,
-     "pa": 82
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "80:82",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "06.12. 18:00",
+     "pf": 80,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "87:61",
@@ -2834,7 +2843,7 @@
    "logo": "logos/2844daeea498.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 11,
+   "rank": 10,
    "record": "3-5",
    "last5": [
     {
@@ -3333,7 +3342,7 @@
    "name": "Igokea",
    "logo": "logos/0abf3f361f89.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 5,
    "record": "4-5",
    "last5": [
@@ -4022,9 +4031,18 @@
    "logo": "logos/09e78b0bda6d.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 9,
-   "record": "3-4",
+   "rank": 11,
+   "record": "3-5",
    "last5": [
+    {
+     "wl": "L",
+     "score": "71:90",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "06.12. 18:15",
+     "pf": 71,
+     "pa": 90
+    },
     {
      "wl": "W",
      "score": "79:86",
@@ -4060,18 +4078,18 @@
      "date": "01.11. 16:30",
      "pf": 87,
      "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "96:93",
-     "opponent": "Ironi Eilat",
-     "venue": "H",
-     "date": "26.10. 17:30",
-     "pf": 96,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "71:90",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "06.12. 18:15",
+     "pf": 71,
+     "pa": 90
+    },
     {
      "wl": "W",
      "score": "79:86",
