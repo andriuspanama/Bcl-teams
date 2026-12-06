@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-06 02:08",
+ "updated": "2026-12-06 11:31",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -278,8 +278,8 @@
     }
    ],
    "next": {
-    "date": "06.12. 10:00",
-    "opponent": "Fenerbahce"
+    "date": "13.12. 10:00",
+    "opponent": "Turk Telekom"
    },
    "note": ""
   },
@@ -1680,7 +1680,7 @@
    "name": "Varese",
    "logo": "logos/b645af5d2f8d.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 5,
    "record": "6-3",
    "last5": [
@@ -2046,7 +2046,7 @@
    "name": "Reggiana",
    "logo": "logos/3c44fdec0508.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 13,
    "record": "3-6",
    "last5": [
