@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-05 20:14",
+ "updated": "2026-12-06 02:08",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -288,7 +288,7 @@
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 4,
+   "rank": 3,
    "record": "7-3",
    "last5": [
     {
@@ -1155,8 +1155,17 @@
    "league": "BNXT lyga",
    "league_logo": "logos/f0a5f6fa9273.png",
    "rank": 1,
-   "record": "8-0",
+   "record": "8-1",
    "last5": [
+    {
+     "wl": "L",
+     "score": "86:82",
+     "opponent": "Leuven Bears",
+     "venue": "A",
+     "date": "05.12. 19:30",
+     "pf": 82,
+     "pa": 86
+    },
     {
      "wl": "W",
      "score": "94:72",
@@ -1192,18 +1201,18 @@
      "date": "31.10. 19:00",
      "pf": 88,
      "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "109:75",
-     "opponent": "Mechelen",
-     "venue": "H",
-     "date": "24.10. 18:00",
-     "pf": 109,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "86:82",
+     "opponent": "Leuven Bears",
+     "venue": "A",
+     "date": "05.12. 19:30",
+     "pf": 82,
+     "pa": 86
+    },
     {
      "wl": "W",
      "score": "94:72",
@@ -1671,7 +1680,7 @@
    "name": "Varese",
    "logo": "logos/b645af5d2f8d.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 5,
    "record": "6-3",
    "last5": [
@@ -1796,7 +1805,7 @@
    "name": "Bamberg",
    "logo": "logos/75017b7879a2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 8,
    "record": "5-5",
    "last5": [
@@ -1913,7 +1922,7 @@
    "logo": "logos/13f74fd364a6.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 7,
+   "rank": 9,
    "record": "5-4",
    "last5": [
     {
@@ -2037,7 +2046,7 @@
    "name": "Reggiana",
    "logo": "logos/3c44fdec0508.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 13,
    "record": "3-6",
    "last5": [
@@ -2766,6 +2775,15 @@
    "record": "3-5",
    "last5": [
     {
+     "wl": "W",
+     "score": "79:98",
+     "opponent": "Maccabi Ironi Ramat Gan",
+     "venue": "A",
+     "date": "05.12. 18:15",
+     "pf": 98,
+     "pa": 79
+    },
+    {
      "wl": "L",
      "score": "93:58",
      "opponent": "Maccabi Tel Aviv",
@@ -2800,18 +2818,18 @@
      "date": "02.11. 18:15",
      "pf": 70,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "75:91",
-     "opponent": "Hapoel Beer Sheva",
-     "venue": "A",
-     "date": "23.10. 11:00",
-     "pf": 91,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "79:98",
+     "opponent": "Maccabi Ironi Ramat Gan",
+     "venue": "A",
+     "date": "05.12. 18:15",
+     "pf": 98,
+     "pa": 79
+    },
     {
      "wl": "L",
      "score": "93:58",
@@ -2886,10 +2904,19 @@
    "name": "Vechta",
    "logo": "logos/fc078fb0f685.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 10,
-   "record": "4-6",
+   "record": "5-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "110:102",
+     "opponent": "Hamburg",
+     "venue": "H",
+     "date": "05.12. 19:00",
+     "pf": 110,
+     "pa": 102
+    },
     {
      "wl": "W",
      "score": "91:96",
@@ -2925,20 +2952,20 @@
      "date": "30.10. 19:00",
      "pf": 100,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "88:97",
-     "opponent": "Trier",
-     "venue": "H",
-     "date": "24.10. 18:00",
-     "pf": 88,
-     "pa": 97
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "110:102",
+     "opponent": "Hamburg",
+     "venue": "H",
+     "date": "05.12. 19:00",
+     "pf": 110,
+     "pa": 102
+    },
+    {
+     "wl": "W",
      "score": "91:96",
      "opponent": "Wurzburg",
      "venue": "A",
@@ -2981,15 +3008,6 @@
      "date": "24.10. 18:00",
      "pf": 88,
      "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "97:92",
-     "opponent": "Ulm",
-     "venue": "H",
-     "date": "10.10. 18:00",
-     "pf": 97,
-     "pa": 92
     }
    ],
    "next": {
@@ -3003,9 +3021,18 @@
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 9,
-   "record": "5-4",
+   "rank": 7,
+   "record": "6-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "102:116",
+     "opponent": "Obradoiro CAB",
+     "venue": "A",
+     "date": "05.12. 18:30",
+     "pf": 116,
+     "pa": 102
+    },
     {
      "wl": "W",
      "score": "84:80",
@@ -3041,18 +3068,18 @@
      "date": "01.11. 11:00",
      "pf": 81,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "88:76",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "25.10. 11:00",
-     "pf": 88,
-     "pa": 76
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "102:116",
+     "opponent": "Obradoiro CAB",
+     "venue": "A",
+     "date": "05.12. 18:30",
+     "pf": 116,
+     "pa": 102
+    },
     {
      "wl": "W",
      "score": "84:80",
@@ -3127,7 +3154,7 @@
    "name": "Alba Berlin",
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 9,
    "record": "5-5",
    "last5": [
@@ -3681,7 +3708,7 @@
    "name": "Bonn",
    "logo": "logos/53eba8f126e3.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 4,
    "record": "7-3",
    "last5": [
