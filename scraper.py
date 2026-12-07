@@ -60,7 +60,7 @@ JS_MATCHES = r"""()=>{
    const dre=/\b\d{1,2}\.\d{1,2}\.(?:\d{2,4})?(?:\s*\d{1,2}:\d{2})?/;
    let time=q('.event__time')||q('[class*="event__time"]');
    if(!time){const mm=((el.innerText||'')+' '+(el.textContent||'')).match(dre);time=mm?mm[0]:'';}
-   out.push({comp:cur,home:q('.event__homeParticipant'),away:q('.event__awayParticipant'),
+   out.push({id:el.id||'',comp:cur,home:q('.event__homeParticipant'),away:q('.event__awayParticipant'),
      hs:q('.event__score--home'),as:q('.event__score--away'),time:time,
      html:time?'':(el.outerHTML||'').slice(0,600)});
   } else if(!el.closest('.event__match')){
@@ -162,18 +162,57 @@ def expand_all(page, max_clicks=80, wait_ms=5000):
     return clicks
 
 
+def read_rows_scrolling(page, step=800, max_steps=400):
+    """Flashscore eilučių turinį (rezultatą, datą) užkrauna tik kai eilutė atsiduria ekrane. Lėtai skrolinam
+    iki galo ir kiekviename žingsnyje renkam 'pražydusias' eilutes (jungiam pagal eilutės id)."""
+    acc = {}
+
+    def grab():
+        for m in page.evaluate(JS_MATCHES):
+            k = m.get("id") or f"{m['home']}|{m['away']}|{len(acc)}"
+            old = acc.get(k)
+            if old is None:
+                acc[k] = m
+                continue
+            for f in ("hs", "as", "time"):
+                if not old.get(f) and m.get(f):
+                    old[f] = m[f]
+            if not old.get("comp") and m.get("comp"):
+                old["comp"] = m["comp"]
+
+    try:
+        page.evaluate("window.scrollTo(0, 0)")
+    except Exception:
+        pass
+    grab()
+    for _ in range(max_steps):
+        try:
+            page.evaluate(f"window.scrollBy(0, {step})")
+            page.wait_for_timeout(250)
+            grab()
+            if page.evaluate("window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5"):
+                break
+        except Exception:
+            break
+    page.wait_for_timeout(500)
+    grab()
+    return list(acc.values())
+
+
 def get_matches(page, url, expand=True, wait_ms=5000):
     open_page(page, url)
     try:
         page.wait_for_selector(".event__match", timeout=8000)
     except Exception:
         return []
-    if expand:
-        n0 = page.locator(".event__match").count()
-        clicks = expand_all(page, wait_ms=wait_ms)
-        n1 = page.locator(".event__match").count()
-        print(f"  [expand] {url.replace(BASE, '')}: paspausta {clicks}, eilučių {n0} -> {n1}")
-    return page.evaluate(JS_MATCHES)
+    if not expand:
+        return page.evaluate(JS_MATCHES)
+    n0 = page.locator(".event__match").count()
+    clicks = expand_all(page, wait_ms=wait_ms)
+    n1 = page.locator(".event__match").count()
+    rows = read_rows_scrolling(page)
+    print(f"  [expand] {url.replace(BASE, '')}: paspausta {clicks}, eilučių {n0} -> {n1}, nuskaityta skrolinant {len(rows)}")
+    return rows
 
 
 def tid(href):
