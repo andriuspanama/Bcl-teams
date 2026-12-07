@@ -56,9 +56,13 @@ JS_MATCHES = r"""()=>{
  const re=/^\/basketball\/[a-z0-9-]+\/[a-z0-9-]+\/?$/;
  document.querySelectorAll('.event__match, a[href^="/basketball/"]').forEach(el=>{
   if(el.classList.contains('event__match')){
-   const q=s=>{const e=el.querySelector(s);return e?e.innerText.trim():''};
+   const q=s=>{const e=el.querySelector(s);return e?((e.innerText||e.textContent||'')+'').trim():''};
+   const dre=/\b\d{1,2}\.\d{1,2}\.(?:\d{2,4})?(?:\s*\d{1,2}:\d{2})?/;
+   let time=q('.event__time')||q('[class*="event__time"]');
+   if(!time){const mm=((el.innerText||'')+' '+(el.textContent||'')).match(dre);time=mm?mm[0]:'';}
    out.push({comp:cur,home:q('.event__homeParticipant'),away:q('.event__awayParticipant'),
-     hs:q('.event__score--home'),as:q('.event__score--away'),time:q('.event__time')||((el.innerText||'').match(/\b\d{1,2}\.\d{1,2}\.(?:\d{2,4})?(?:\s*\d{1,2}:\d{2})?/)||[''])[0]});
+     hs:q('.event__score--home'),as:q('.event__score--away'),time:time,
+     html:time?'':(el.outerHTML||'').slice(0,600)});
   } else if(!el.closest('.event__match')){
    const h=el.getAttribute('href')||'';
    if(!re.test(h)) return;
@@ -342,8 +346,7 @@ def load_previous(out):
 
 
 def league_results(page, league_href, cache, expected=0):
-    """Visos lygos sezono rungtynės iš lygos rezultatų puslapio (viena antraštė -> patikimas priskyrimas lygai).
-    Lygos 'results' puslapis rodo tik dabartinį sezoną, todėl datos filtras taikomas tik jei eilučių akivaizdžiai per daug."""
+    """Visos lygos sezono rungtynės iš lygos rezultatų puslapio (viena antraštė -> patikimas priskyrimas lygai)."""
     if league_href not in cache:
         url = BASE + league_href.rstrip("/") + "/results/"
         raw = []
@@ -352,12 +355,16 @@ def league_results(page, league_href, cache, expected=0):
             if not expected or len(raw) >= expected:
                 break
             print(f"  [liga] {league_href}: {len(raw)} iš ~{expected} - kartoju")
+        no_time = [m for m in raw if not m["time"]]
+        no_name = sum(1 for m in raw if not m["home"] or not m["away"])
+        no_score = sum(1 for m in raw if not m["hs"] or not m["as"])
+        print(f"  [liga] {league_href}: be datos {len(no_time)}, be pavadinimo {no_name}, be rezultato {no_score}")
+        for m in no_time[:1]:
+            print("  [liga] pavyzdys be datos:", {k: m[k] for k in ("home", "away", "hs", "as")}, "HTML:", m.get("html", "")[:500])
         ok = [m for m in raw if season_ok(m["time"])]
         bad = [m["time"] for m in raw if not season_ok(m["time"])]
-        if expected and len(raw) > expected * 1.3:
-            rows = ok  # puslapyje yra ir senų sezonų
-        else:
-            rows = raw
+        # senų sezonų datos atmetamos, o eilutės be datos paliekamos (lygos puslapis rodo tik dabartinį sezoną)
+        rows = [m for m in raw if not m["time"] or season_ok(m["time"])]
         cache[league_href] = rows
         times = [m["time"] for m in rows if m["time"]]
         print(f"  [liga] {league_href}: eilučių {len(raw)}, praėjo datos filtrą {len(ok)}, imama {len(rows)} "
