@@ -124,37 +124,51 @@ def page_logo(page):
     return ""
 
 
-MORE_BTN = ("a.event__more, button:has-text('Show more matches'), "
+MORE_CSS = ("a.event__more, button:has-text('Show more matches'), "
             "a:has-text('Show more matches'), [data-testid='wcl-buttonLink']:has-text('Show more')")
 
 
-def expand_all(page, max_clicks=60):
-    """Flashscore rodo tik dalį rungtynių - spaudžiam 'Show more matches', kol mygtukas dingsta."""
+def more_button(page):
+    return page.locator(MORE_CSS).or_(
+        page.get_by_text(re.compile(r"^\s*show more( matches)?\s*$", re.I))).first
+
+
+def expand_all(page, max_clicks=80, wait_ms=5000):
+    """Spaudžia 'Show more matches', kol mygtukas dingsta. Laukia mygtuko pasirodymo (jis atsiranda ne iš karto)."""
+    clicks = 0
     for _ in range(max_clicks):
         n = page.locator(".event__match").count()
-        btn = page.locator(MORE_BTN).first
         try:
-            if not btn.is_visible(timeout=1500):
-                break
+            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        except Exception:
+            pass
+        btn = more_button(page)
+        try:
+            btn.wait_for(state="visible", timeout=wait_ms)
             btn.scroll_into_view_if_needed(timeout=3000)
             btn.click(timeout=3000)
         except Exception:
             break
+        clicks += 1
         try:
             page.wait_for_function(
-                "n => document.querySelectorAll('.event__match').length > n", arg=n, timeout=7000)
+                "n => document.querySelectorAll('.event__match').length > n", arg=n, timeout=10000)
         except Exception:
-            break  # naujų rungtynių nepaaiškėjo - daugiau nėra
+            break  # naujų rungtynių neatsirado - daugiau nėra
+    return clicks
 
 
-def get_matches(page, url, expand=True):
+def get_matches(page, url, expand=True, wait_ms=5000):
     open_page(page, url)
     try:
         page.wait_for_selector(".event__match", timeout=8000)
     except Exception:
         return []
     if expand:
-        expand_all(page)
+        n0 = page.locator(".event__match").count()
+        clicks = expand_all(page, wait_ms=wait_ms)
+        n1 = page.locator(".event__match").count()
+        print(f"  [expand] {url.replace(BASE, '')}: paspausta {clicks}, eilučių {n0} -> {n1}")
     return page.evaluate(JS_MATCHES)
 
 
@@ -327,13 +341,20 @@ def load_previous(out):
 
 
 
-def league_results(page, league_href, cache):
+def league_results(page, league_href, cache, expected=0):
     """Visos lygos sezono rungtynės iš lygos rezultatų puslapio (viena antraštė -> patikimas priskyrimas lygai)."""
     if league_href not in cache:
-        rows = get_matches(page, BASE + league_href.rstrip("/") + "/results/")
-        rows = [m for m in rows if season_ok(m["time"])]
+        url = BASE + league_href.rstrip("/") + "/results/"
+        rows = []
+        for attempt, wait in enumerate((5000, 15000)):  # antras bandymas - su ilgesniu laukimu
+            rows = [m for m in get_matches(page, url, wait_ms=wait) if season_ok(m["time"])]
+            if not expected or len(rows) >= expected:
+                break
+            print(f"  [liga] {league_href}: {len(rows)} iš ~{expected} - kartoju")
         cache[league_href] = rows
-        print(f"  [liga] {league_href}: sezono rungtynių {len(rows)}")
+        times = [m["time"] for m in rows]
+        print(f"  [liga] {league_href}: sezono rungtynių {len(rows)} (pagal lentelę ~{expected}); "
+              f"nuo {times[-1] if times else '-'} iki {times[0] if times else '-'}")
     return cache[league_href]
 
 
@@ -455,7 +476,11 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache):
             entry["league_logo"] = save_logo(page, league_logo_url, logos)
             row = next((r for r in rows if tid(r["href"]) == tid(t["href"])), None)
             lname = row["name"] if row else t["name"]
-            lg_games = team_games_from_league(league_results(page, league_href, lres_cache), lname)
+            try:
+                expected = sum(int(r["cells"][1]) + int(r["cells"][2]) for r in rows) // 2
+            except Exception:
+                expected = 0
+            lg_games = team_games_from_league(league_results(page, league_href, lres_cache, expected), lname)
             entry["games"] = merge_games(entry["games"], lg_games)
             entry["last5"] = entry["games"][:5]
             if row:
