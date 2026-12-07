@@ -327,12 +327,30 @@ def load_previous(out):
 
 
 
+def league_results(page, league_href, cache):
+    """Visos lygos sezono rungtynės iš lygos rezultatų puslapio (viena antraštė -> patikimas priskyrimas lygai)."""
+    if league_href not in cache:
+        rows = get_matches(page, BASE + league_href.rstrip("/") + "/results/")
+        rows = [m for m in rows if season_ok(m["time"])]
+        cache[league_href] = rows
+        print(f"  [liga] {league_href}: sezono rungtynių {len(rows)}")
+    return cache[league_href]
+
+
+def team_games_from_league(rows, name):
+    n = name.lower().strip()
+    mine = [m for m in rows if m["home"].lower().strip() == n or m["away"].lower().strip() == n]
+    if not mine:  # pavadinimai šiek tiek skiriasi -> švelnesnis palyginimas
+        mine = [m for m in rows if same(m["home"], name) or same(m["away"], name)]
+    return [r for r in (team_result(m, name) for m in mine) if r]
+
+
 def sofa_key(name, sofa):
     n = name.lower()
     return next((k for k in sofa if k in n), None)
 
 
-def run_competition(page, cfg, league_cache, country_cache):
+def run_competition(page, cfg, league_cache, country_cache, lres_cache):
     out = ROOT / cfg["dir"]
     logos = out / "logos"
     logos.mkdir(parents=True, exist_ok=True)
@@ -371,7 +389,7 @@ def run_competition(page, cfg, league_cache, country_cache):
                 continue
 
             url = BASE + t["href"]
-            res_m = get_matches(page, url + "results/")
+            res_m = get_matches(page, url + "results/", expand=False)
             fx_m = get_matches(page, url + "fixtures/", expand=False)
             if not entry["logo"]:
                 entry["logo"] = save_logo(page, page_logo(page), logos)
@@ -436,6 +454,10 @@ def run_competition(page, cfg, league_cache, country_cache):
             rows, league_logo_url = league_cache[league_href]
             entry["league_logo"] = save_logo(page, league_logo_url, logos)
             row = next((r for r in rows if tid(r["href"]) == tid(t["href"])), None)
+            lname = row["name"] if row else t["name"]
+            lg_games = team_games_from_league(league_results(page, league_href, lres_cache), lname)
+            entry["games"] = merge_games(entry["games"], lg_games)
+            entry["last5"] = entry["games"][:5]
             if row:
                 entry["rank"] = int(re.sub(r"\D", "", row["rank"]) or 0) or None
                 c = row["cells"]
@@ -470,14 +492,14 @@ def run_competition(page, cfg, league_cache, country_cache):
 def main():
     wanted = set(sys.argv[1:])
     comps = [c for c in COMPETITIONS if not wanted or c["key"] in wanted]
-    league_cache, country_cache = {}, {}
+    league_cache, country_cache, lres_cache = {}, {}, {}
     failed = []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         page = browser.new_context(locale="en-US").new_page()
         for cfg in comps:
             try:  # vieno turnyro klaida nesustabdo kitų
-                run_competition(page, cfg, league_cache, country_cache)
+                run_competition(page, cfg, league_cache, country_cache, lres_cache)
             except Exception as e:
                 failed.append(cfg["key"])
                 print(f"[KLAIDA] {cfg['title']}: {type(e).__name__}: {e}")
