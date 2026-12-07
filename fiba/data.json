@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-07 18:27",
+ "updated": "2026-12-07 23:42",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -111,6 +111,33 @@
      "date": "10.10. 18:00",
      "pf": 95,
      "pa": 75
+    },
+    {
+     "wl": "W",
+     "score": "80:94",
+     "opponent": "Ludwigsburg",
+     "venue": "A",
+     "date": "04.10. 16:00",
+     "pf": 94,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "98:85",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "27.09. 13:00",
+     "pf": 98,
+     "pa": 85
+    },
+    {
+     "wl": "W",
+     "score": "106:80",
+     "opponent": "Bonn",
+     "venue": "H",
+     "date": "25.09. 16:30",
+     "pf": 106,
+     "pa": 80
     },
     {
      "wl": "L",
@@ -590,8 +617,17 @@
    "league": "NBL",
    "league_logo": "logos/d187bee6c341.png",
    "rank": 9,
-   "record": "5-10",
+   "record": "6-10",
    "last5": [
+    {
+     "wl": "W",
+     "score": "59:75",
+     "opponent": "Olomoucko",
+     "venue": "A",
+     "date": "07.12. 17:00",
+     "pf": 75,
+     "pa": 59
+    },
     {
      "wl": "W",
      "score": "93:85",
@@ -627,18 +663,18 @@
      "date": "14.11. 16:30",
      "pf": 72,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "99:80",
-     "opponent": "Pardubice",
-     "venue": "A",
-     "date": "07.11. 15:00",
-     "pf": 80,
-     "pa": 99
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "59:75",
+     "opponent": "Olomoucko",
+     "venue": "A",
+     "date": "07.12. 17:00",
+     "pf": 75,
+     "pa": 59
+    },
     {
      "wl": "W",
      "score": "93:85",
@@ -1787,7 +1823,7 @@
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 9,
+   "rank": 11,
    "record": "4-6",
    "last5": [
     {
@@ -2495,7 +2531,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 10,
    "record": "4-6",
    "last5": [
@@ -2536,13 +2572,13 @@
      "pa": 79
     },
     {
-     "wl": "L",
-     "score": "73:78",
-     "opponent": "Paris",
-     "venue": "H",
-     "date": "27.09. 14:30",
-     "pf": 73,
-     "pa": 78
+     "wl": "W",
+     "score": "94:108",
+     "opponent": "Dijon",
+     "venue": "A",
+     "date": "30.10. 19:00",
+     "pf": 108,
+     "pa": 94
     }
    ],
    "games": [
@@ -2583,6 +2619,51 @@
      "pa": 79
     },
     {
+     "wl": "W",
+     "score": "94:108",
+     "opponent": "Dijon",
+     "venue": "A",
+     "date": "30.10. 19:00",
+     "pf": 108,
+     "pa": 94
+    },
+    {
+     "wl": "L",
+     "score": "78:74",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "25.10. 15:30",
+     "pf": 74,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "80:65",
+     "opponent": "Nanterre",
+     "venue": "H",
+     "date": "17.10. 16:00",
+     "pf": 80,
+     "pa": 65
+    },
+    {
+     "wl": "L",
+     "score": "108:67",
+     "opponent": "Chalon/Saone",
+     "venue": "A",
+     "date": "10.10. 16:30",
+     "pf": 67,
+     "pa": 108
+    },
+    {
+     "wl": "L",
+     "score": "76:85",
+     "opponent": "Cholet",
+     "venue": "H",
+     "date": "03.10. 16:00",
+     "pf": 76,
+     "pa": 85
+    },
+    {
      "wl": "L",
      "score": "73:78",
      "opponent": "Paris",
@@ -2603,7 +2684,7 @@
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 4,
+   "rank": 6,
    "record": "7-2",
    "last5": [
     {
@@ -2871,7 +2952,7 @@
    "logo": "logos/e7896ed3602c.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 5,
+   "rank": 6,
    "record": "4-5",
    "last5": [
     {
@@ -2902,13 +2983,22 @@
      "pa": 79
     },
     {
+     "wl": "W",
+     "score": "60:74",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "07.11. 18:00",
+     "pf": 74,
+     "pa": 60
+    },
+    {
      "wl": "L",
-     "score": "84:95",
-     "opponent": "Cluj-Napoca",
+     "score": "81:88",
+     "opponent": "KK Bosna",
      "venue": "H",
-     "date": "03.10. 15:00",
-     "pf": 84,
-     "pa": 95
+     "date": "30.10. 19:30",
+     "pf": 81,
+     "pa": 88
     }
    ],
    "games": [
@@ -2938,6 +3028,51 @@
      "date": "16.11. 19:00",
      "pf": 87,
      "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "60:74",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "07.11. 18:00",
+     "pf": 74,
+     "pa": 60
+    },
+    {
+     "wl": "L",
+     "score": "81:88",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "30.10. 19:30",
+     "pf": 81,
+     "pa": 88
+    },
+    {
+     "wl": "L",
+     "score": "88:94",
+     "opponent": "Mega Basket",
+     "venue": "H",
+     "date": "24.10. 16:00",
+     "pf": 88,
+     "pa": 94
+    },
+    {
+     "wl": "W",
+     "score": "78:63",
+     "opponent": "Zadar",
+     "venue": "H",
+     "date": "16.10. 18:30",
+     "pf": 78,
+     "pa": 63
+    },
+    {
+     "wl": "L",
+     "score": "99:78",
+     "opponent": "Partizan Mozzart Bet",
+     "venue": "A",
+     "date": "11.10. 18:00",
+     "pf": 78,
+     "pa": 99
     },
     {
      "wl": "L",
@@ -3559,7 +3694,7 @@
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 14,
+   "rank": 11,
    "record": "4-7",
    "last5": [
     {
@@ -3671,6 +3806,42 @@
      "date": "26.10. 19:00",
      "pf": 98,
      "pa": 88
+    },
+    {
+     "wl": "L",
+     "score": "101:62",
+     "opponent": "Rostock",
+     "venue": "A",
+     "date": "10.10. 16:30",
+     "pf": 62,
+     "pa": 101
+    },
+    {
+     "wl": "W",
+     "score": "83:76",
+     "opponent": "Bonn",
+     "venue": "H",
+     "date": "02.10. 18:00",
+     "pf": 83,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "67:90",
+     "opponent": "Ulm",
+     "venue": "A",
+     "date": "27.09. 16:00",
+     "pf": 90,
+     "pa": 67
+    },
+    {
+     "wl": "L",
+     "score": "68:77",
+     "opponent": "Oldenburg",
+     "venue": "H",
+     "date": "25.09. 18:00",
+     "pf": 68,
+     "pa": 77
     }
    ],
    "next": {
@@ -4076,6 +4247,15 @@
     },
     {
      "wl": "W",
+     "score": "70:66",
+     "opponent": "TFT Skopje",
+     "venue": "H",
+     "date": "16.10. 16:00",
+     "pf": 70,
+     "pa": 66
+    },
+    {
+     "wl": "W",
      "score": "73:81",
      "opponent": "Kozuv",
      "venue": "A",
@@ -4103,7 +4283,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 6,
    "record": "6-4",
    "last5": [
@@ -4256,7 +4436,7 @@
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 11,
+   "rank": 12,
    "record": "4-6",
    "last5": [
     {
