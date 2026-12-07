@@ -342,19 +342,26 @@ def load_previous(out):
 
 
 def league_results(page, league_href, cache, expected=0):
-    """Visos lygos sezono rungtynės iš lygos rezultatų puslapio (viena antraštė -> patikimas priskyrimas lygai)."""
+    """Visos lygos sezono rungtynės iš lygos rezultatų puslapio (viena antraštė -> patikimas priskyrimas lygai).
+    Lygos 'results' puslapis rodo tik dabartinį sezoną, todėl datos filtras taikomas tik jei eilučių akivaizdžiai per daug."""
     if league_href not in cache:
         url = BASE + league_href.rstrip("/") + "/results/"
-        rows = []
-        for attempt, wait in enumerate((5000, 15000)):  # antras bandymas - su ilgesniu laukimu
-            rows = [m for m in get_matches(page, url, wait_ms=wait) if season_ok(m["time"])]
-            if not expected or len(rows) >= expected:
+        raw = []
+        for wait in (5000, 15000):  # antras bandymas - su ilgesniu laukimu
+            raw = get_matches(page, url, wait_ms=wait)
+            if not expected or len(raw) >= expected:
                 break
-            print(f"  [liga] {league_href}: {len(rows)} iš ~{expected} - kartoju")
+            print(f"  [liga] {league_href}: {len(raw)} iš ~{expected} - kartoju")
+        ok = [m for m in raw if season_ok(m["time"])]
+        bad = [m["time"] for m in raw if not season_ok(m["time"])]
+        if expected and len(raw) > expected * 1.3:
+            rows = ok  # puslapyje yra ir senų sezonų
+        else:
+            rows = raw
         cache[league_href] = rows
-        times = [m["time"] for m in rows]
-        print(f"  [liga] {league_href}: sezono rungtynių {len(rows)} (pagal lentelę ~{expected}); "
-              f"nuo {times[-1] if times else '-'} iki {times[0] if times else '-'}")
+        times = [m["time"] for m in rows if m["time"]]
+        print(f"  [liga] {league_href}: eilučių {len(raw)}, praėjo datos filtrą {len(ok)}, imama {len(rows)} "
+              f"(pagal lentelę ~{expected}); atmestų datų pavyzdžiai: {sorted(set(bad))[:6]}")
     return cache[league_href]
 
 
@@ -515,8 +522,13 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache):
 
 
 def main():
-    wanted = set(sys.argv[1:])
+    wanted = {w.lower().strip() for a in sys.argv[1:] for w in a.replace(",", " ").split() if w.strip()}
     comps = [c for c in COMPETITIONS if not wanted or c["key"] in wanted]
+    unknown = wanted - {c["key"] for c in COMPETITIONS}
+    if unknown:
+        print("Nežinomi turnyrai:", ", ".join(sorted(unknown)), "- galimi:", ", ".join(c["key"] for c in COMPETITIONS))
+    if not comps:
+        raise SystemExit("Nepasirinktas nė vienas turnyras")
     league_cache, country_cache, lres_cache = {}, {}, {}
     failed = []
     with sync_playwright() as p:
