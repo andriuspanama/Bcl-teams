@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-07 07:19",
+ "updated": "2026-12-07 18:27",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -111,6 +111,15 @@
      "date": "10.10. 18:00",
      "pf": 95,
      "pa": 75
+    },
+    {
+     "wl": "L",
+     "score": "116:107",
+     "opponent": "Basketball Braunschweig",
+     "venue": "A",
+     "date": "19.09. 16:30",
+     "pf": 107,
+     "pa": 116
     }
    ],
    "next": {
@@ -767,8 +776,8 @@
     }
    ],
    "next": {
-    "date": "07.12. 17:00",
-    "opponent": "Olomoucko"
+    "date": "13.12. 16:00",
+    "opponent": "Plzen"
    },
    "note": ""
   },
@@ -1044,7 +1053,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/cc3eb03ee169.png",
+   "league_logo": "logos/f0a5f6fa9273.png",
    "rank": 4,
    "record": "6-3",
    "last5": [
@@ -2465,7 +2474,7 @@
     }
    ],
    "next": {
-    "date": "13.12. 16:00",
+    "date": "14.12. 16:00",
     "opponent": "Shumen"
    },
    "note": ""
@@ -2486,7 +2495,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 10,
    "record": "4-6",
    "last5": [
@@ -2525,6 +2534,15 @@
      "date": "07.11. 17:30",
      "pf": 77,
      "pa": 79
+    },
+    {
+     "wl": "L",
+     "score": "73:78",
+     "opponent": "Paris",
+     "venue": "H",
+     "date": "27.09. 14:30",
+     "pf": 73,
+     "pa": 78
     }
    ],
    "games": [
@@ -2563,6 +2581,15 @@
      "date": "07.11. 17:30",
      "pf": 77,
      "pa": 79
+    },
+    {
+     "wl": "L",
+     "score": "73:78",
+     "opponent": "Paris",
+     "venue": "H",
+     "date": "27.09. 14:30",
+     "pf": 73,
+     "pa": 78
     }
    ],
    "next": {
@@ -2873,6 +2900,15 @@
      "date": "16.11. 19:00",
      "pf": 87,
      "pa": 79
+    },
+    {
+     "wl": "L",
+     "score": "84:95",
+     "opponent": "Cluj-Napoca",
+     "venue": "H",
+     "date": "03.10. 15:00",
+     "pf": 84,
+     "pa": 95
     }
    ],
    "games": [
@@ -2902,6 +2938,15 @@
      "date": "16.11. 19:00",
      "pf": 87,
      "pa": 79
+    },
+    {
+     "wl": "L",
+     "score": "84:95",
+     "opponent": "Cluj-Napoca",
+     "venue": "H",
+     "date": "03.10. 15:00",
+     "pf": 84,
+     "pa": 95
     }
    ],
    "next": {
@@ -3206,6 +3251,15 @@
      "date": "03.10. 15:00",
      "pf": 78,
      "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "76:73",
+     "opponent": "BK Liepaja",
+     "venue": "H",
+     "date": "26.09. 14:00",
+     "pf": 76,
+     "pa": 73
     }
    ],
    "next": {
@@ -3504,7 +3558,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 14,
    "record": "4-7",
    "last5": [
@@ -4019,6 +4073,24 @@
      "date": "29.10. 17:30",
      "pf": 79,
      "pa": 87
+    },
+    {
+     "wl": "W",
+     "score": "73:81",
+     "opponent": "Kozuv",
+     "venue": "A",
+     "date": "10.10. 17:00",
+     "pf": 81,
+     "pa": 73
+    },
+    {
+     "wl": "W",
+     "score": "85:77",
+     "opponent": "MKK Kumanovo",
+     "venue": "H",
+     "date": "02.10. 17:00",
+     "pf": 85,
+     "pa": 77
     }
    ],
    "next": {
@@ -4031,7 +4103,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 6,
    "record": "6-4",
    "last5": [
@@ -5602,6 +5674,15 @@
      "date": "03.10. 17:00",
      "pf": 104,
      "pa": 77
+    },
+    {
+     "wl": "W",
+     "score": "97:79",
+     "opponent": "BKM Lucenec",
+     "venue": "H",
+     "date": "27.09. 16:00",
+     "pf": 97,
+     "pa": 79
     }
    ],
    "next": {
@@ -6082,7 +6163,7 @@
     }
    ],
    "next": {
-    "date": "12.12. 16:00",
+    "date": "12.12. 17:00",
     "opponent": "BC Steaua Bucuresti"
    },
    "note": ""
