@@ -1,13 +1,13 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-07 05:33",
+ "updated": "2026-12-07 07:05",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
    "logo": "logos/51d8808ecdfb.png",
    "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
+   "league_logo": "logos/07d3791c1460.png",
    "rank": 1,
    "record": "8-0",
    "last5": [
@@ -658,7 +658,7 @@
    "name": "Rostock",
    "logo": "logos/19774df61812.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -1523,7 +1523,7 @@
    "name": "Frankfurt",
    "logo": "logos/b60aab033f7d.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 4,
    "record": "7-3",
    "last5": [
@@ -2067,7 +2067,7 @@
    "name": "Chemnitz",
    "logo": "logos/1ea604e32ed2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 15,
    "record": "4-7",
    "last5": [
@@ -2932,7 +2932,7 @@
    "name": "Ulm",
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 11,
    "record": "4-6",
    "last5": [
