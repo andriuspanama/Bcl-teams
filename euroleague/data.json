@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-08 06:17",
- "comp_logo": "logos/a4426d3c0e5a.png",
+ "updated": "2026-12-08 17:50",
+ "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -597,7 +597,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
    "record": "8-1",
    "last5": [
@@ -883,8 +883,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 16:00",
-    "opponent": "Leyma Coruna"
+    "date": "12.12. 20:00",
+    "opponent": "Breogan"
    },
    "note": ""
   },
@@ -892,7 +892,7 @@
    "name": "Partizan Mozzart Bet",
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "8-1",
    "last5": [
@@ -1196,7 +1196,7 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "7-2",
    "last5": [
@@ -1341,8 +1341,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 5,
-   "record": "6-4",
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
     {
      "wl": "L",
      "score": "91:84",
@@ -1378,18 +1387,18 @@
      "date": "08.11. 11:00",
      "pf": 99,
      "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "89:92",
-     "opponent": "Unicaja",
-     "venue": "A",
-     "date": "01.11. 18:00",
-     "pf": 92,
-     "pa": 89
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
     {
      "wl": "L",
      "score": "91:84",
@@ -1482,8 +1491,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 11:00",
-    "opponent": "Forca Lleida"
+    "date": "13.12. 18:00",
+    "opponent": "San Pablo Burgos"
    },
    "note": ""
   },
@@ -1661,7 +1670,7 @@
    "name": "Hapoel Tel Aviv",
    "logo": "logos/fb32ddc6ad65.png",
    "league": "Super League",
-   "league_logo": "logos/07d3791c1460.png",
+   "league_logo": "logos/7af634241793.png",
    "rank": 2,
    "record": "6-2",
    "last5": [
@@ -2564,7 +2573,7 @@
    "name": "Maccabi Tel Aviv",
    "logo": "logos/06951b3cfab7.png",
    "league": "Super League",
-   "league_logo": "logos/07d3791c1460.png",
+   "league_logo": "logos/7af634241793.png",
    "rank": 5,
    "record": "4-3",
    "last5": [
@@ -2843,8 +2852,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
-   "record": "6-4",
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:77",
+     "opponent": "Obradoiro CAB",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 86,
+     "pa": 77
+    },
     {
      "wl": "W",
      "score": "99:97",
@@ -2880,18 +2898,18 @@
      "date": "07.11. 20:00",
      "pf": 98,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "106:83",
-     "opponent": "Manresa",
-     "venue": "H",
-     "date": "01.11. 16:00",
-     "pf": 106,
-     "pa": 83
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "86:77",
+     "opponent": "Obradoiro CAB",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 86,
+     "pa": 77
+    },
     {
      "wl": "W",
      "score": "99:97",
@@ -2984,8 +3002,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 11:00",
-    "opponent": "Obradoiro CAB"
+    "date": "13.12. 11:30",
+    "opponent": "Leyma Coruna"
    },
    "note": ""
   }
