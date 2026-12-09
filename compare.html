@@ -3,200 +3,241 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0c0f1a">
+<meta name="theme-color" content="#090B10">
 <meta name="color-scheme" content="dark">
 <title>Europos turnyrų komandos savo lygose</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+/* =====================================================================
+   2027 Dark Glassmorphism
+   Fonai: obsidian #090B10 + išsklaidyti švytėjimo „orb“ elementai
+   Kortelės: bg-white/[0.03] + backdrop-blur-xl + „apšviestas“ viršutinis kraštas
+   Šriftai: Plus Jakarta Sans (tekstas), Space Grotesk tabular-nums (skaičiai)
+   ===================================================================== */
 :root{
   color-scheme:dark;
-  --bg:#0c0f1a; --s1:#121728; --s2:#1a2036; --s3:#242c49; --line:#283050;
-  --tx:#eef1fb; --mu:#9aa3c7; --mu2:#6f789c;
-  --w:#46e0a1; --l:#ff6b81;
-  --f-ui:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-hd:"Bricolage Grotesque","Manrope",system-ui,sans-serif;
+  --bg:#090B10;
+  --tx:#F1F5F9; --mu:#94A3B8; --mu2:#64748B;      /* slate-100 / 400 / 500 */
+  --w:#34D399; --l:#FB7185;                         /* emerald-400 / rose-400 */
+  --amber:#F59E0B; --cyan:#38BDF8; --indigo:#818CF8;
+  --f-ui:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-num:"Space Grotesk","Plus Jakarta Sans",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--tx);font:400 15px/1.5 var(--f-ui);font-variant-numeric:tabular-nums;
-  padding-bottom:env(safe-area-inset-bottom)}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 14.5px/1.5 var(--f-ui);padding-bottom:env(safe-area-inset-bottom)}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--tx);outline-offset:2px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px 56px}
+:focus-visible{outline:2px solid rgba(255,255,255,.7);outline-offset:2px}
+.num,.big,.kp b,.facts dd,.mx-cell b,.mx-cell .r,.mx-cell small,.dv-val,.split span,td.n{
+  font-family:var(--f-num);font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.wrap{position:relative;max-width:1100px;margin:0 auto;padding:0 16px 56px}
 
-/* prekės ženklo juosta: keturių turnyrų spalvos */
-#rule{display:flex;height:4px}
-#rule i{flex:1}
+/* ---------- stiklo paviršius ---------- */
+.panel,.blk,.kpis,.tabs,details.filters,.seg,.msg,.ghost{
+  background:rgba(255,255,255,.03);
+  -webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);
+  border:1px solid rgba(255,255,255,.06);
+  border-top-color:rgba(255,255,255,.15);
+  border-bottom-color:rgba(255,255,255,.02);
+  box-shadow:0 12px 40px -14px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.03)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .panel,.blk,.kpis,.tabs,details.filters,.seg,.msg,.ghost{background:rgba(22,26,36,.92)}}
 
-header.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:22px 0 14px}
-h1{font:700 clamp(1.5rem,4.6vw,2.1rem)/1.1 var(--f-hd);letter-spacing:-.02em;margin:0}
-.sub{margin:6px 0 0;color:var(--mu);font-size:.88rem;max-width:56ch}
-.ghost{background:none;border:1px solid var(--line);color:var(--mu);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:.82rem;font-weight:600;white-space:nowrap}
-.ghost:hover{color:var(--tx);border-color:var(--mu2)}
+/* ---------- antraštė ---------- */
+header.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:26px 0 16px}
+h1{font:800 clamp(1.55rem,4.6vw,2.2rem)/1.08 var(--f-ui);letter-spacing:-.03em;margin:0}
+.sub{margin:7px 0 0;color:var(--mu);font-size:.85rem;max-width:58ch}
+.ghost{border-radius:999px;padding:9px 16px;cursor:pointer;font-size:.8rem;font-weight:600;color:var(--mu);white-space:nowrap;transition:color .2s,background .2s,border-color .2s}
+.ghost:hover{color:var(--tx);background:rgba(255,255,255,.07);border-top-color:rgba(255,255,255,.25)}
 
-/* skirtukai */
-.tabs{position:sticky;top:8px;z-index:5;display:flex;gap:2px;padding:4px;margin-bottom:14px;background:color-mix(in srgb,var(--s1) 92%,transparent);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;overflow-x:auto;scrollbar-width:none}
+/* ---------- skirtukai ---------- */
+.tabs{position:sticky;top:10px;z-index:20;display:flex;gap:4px;padding:5px;margin-bottom:16px;border-radius:999px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;display:flex;align-items:center;gap:8px;min-height:42px;padding:0 14px;border:0;background:none;color:var(--mu);font-weight:600;font-size:.9rem;border-radius:12px;cursor:pointer;white-space:nowrap}
+.tab{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:999px;background:transparent;
+  color:var(--mu);font-weight:600;font-size:.86rem;cursor:pointer;white-space:nowrap;transition:color .2s,background .25s,border-color .25s,box-shadow .25s}
 .tab img{height:20px;width:20px;object-fit:contain;background:#fff;border-radius:50%;padding:2px}
-.tab:hover{color:var(--tx)}
-.tab[aria-selected=true]{background:var(--s3);color:var(--tx);box-shadow:inset 0 -2px 0 var(--c,var(--tx))}
+.tab:hover{color:var(--tx);background:rgba(255,255,255,.05)}
+.tab[aria-selected=true]{color:#fff;background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.20);box-shadow:0 0 15px rgba(255,255,255,.08)}
 
-/* porų pasirinkimas */
-.pair{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;color:var(--mu);font-size:.9rem}
-.seg{display:flex;gap:3px;padding:3px;background:var(--s1);border:1px solid var(--line);border-radius:13px;overflow-x:auto;max-width:100%;scrollbar-width:none}
-.seg button{flex:none;display:flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid transparent;border-radius:10px;background:none;color:var(--mu);font-weight:600;font-size:.86rem;cursor:pointer}
+/* ---------- porų pasirinkimas ---------- */
+.pair{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px;color:var(--mu);font-size:.88rem}
+.seg{display:flex;gap:3px;padding:3px;border-radius:999px;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.seg button{flex:none;display:flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid transparent;border-radius:999px;background:none;
+  color:var(--mu);font-weight:600;font-size:.84rem;cursor:pointer;transition:color .2s,background .2s,border-color .2s,box-shadow .2s}
 .seg button img{height:18px;width:18px;object-fit:contain;background:#fff;border-radius:50%;padding:2px}
-.seg button[aria-pressed=true]{color:var(--tx);background:color-mix(in srgb,var(--c) 22%,var(--s1));border-color:color-mix(in srgb,var(--c) 70%,transparent)}
+.seg button:hover{color:var(--tx);background:rgba(255,255,255,.05)}
+.seg button[aria-pressed=true]{color:#fff;background:color-mix(in srgb,var(--c) 20%,rgba(255,255,255,.04));border-color:color-mix(in srgb,var(--c) 60%,transparent);box-shadow:0 0 16px color-mix(in srgb,var(--c) 25%,transparent)}
 
-/* filtrai */
-details.filters{margin-bottom:14px;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:0 14px}
-details.filters summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:.9rem;color:var(--mu);list-style:none}
+/* ---------- filtrai ---------- */
+details.filters{margin-bottom:16px;border-radius:18px;padding:0 16px}
+details.filters summary{cursor:pointer;padding:13px 0;font-weight:600;font-size:.86rem;color:var(--mu);list-style:none;transition:color .2s}
+details.filters summary:hover{color:var(--tx)}
 details.filters summary::-webkit-details-marker{display:none}
 details.filters summary::after{content:"+";float:right;color:var(--mu2)}
 details.filters[open] summary::after{content:"–"}
 .fgrp{padding:0 0 14px}
-.fgrp h3{margin:0 0 8px;font-size:.8rem;font-weight:600;color:var(--mu)}
+.fgrp h3{margin:0 0 8px;font-size:.76rem;font-weight:600;color:var(--mu)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips label{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;font-size:.82rem;color:var(--mu)}
-.chips label:has(input:checked){color:var(--tx);border-color:var(--mu2)}
+.chips label{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.8rem;color:var(--mu);transition:color .2s,background .2s,border-color .2s}
+.chips label:hover{background:rgba(255,255,255,.06)}
+.chips label:has(input:checked){color:var(--tx);border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
 .chips input{accent-color:var(--w);margin:0}
 .chips img{height:16px;width:16px;object-fit:contain;background:#fff;border-radius:50%;padding:1px}
 .tools{display:flex;gap:6px;margin-top:8px}
-.tools button{background:none;border:1px solid var(--line);color:var(--mu);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:.78rem}
+.tools button{background:none;border:1px solid rgba(255,255,255,.1);color:var(--mu);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:.76rem;transition:color .2s,background .2s}
+.tools button:hover{color:var(--tx);background:rgba(255,255,255,.06)}
 
-/* bendri blokai */
-.panel{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:14px;min-width:0}
-.panel>h2{margin:0;font:700 1.2rem/1.2 var(--f-hd);letter-spacing:-.01em}
-.panel>p.lead{margin:6px 0 16px;color:var(--mu);font-size:.88rem;max-width:68ch}
-.panel h3.sec{margin:22px 0 8px;font:700 1rem/1.2 var(--f-hd)}
-.note{color:var(--mu2);font-size:.78rem;margin:10px 0 0}
+/* ---------- bendri blokai ---------- */
+.panel{border-radius:24px;padding:20px;margin-bottom:16px;min-width:0}
+.panel>h2,.hd h2{margin:0;font:800 1.15rem/1.2 var(--f-ui);letter-spacing:-.02em}
+.panel>p.lead,.hd p.lead{margin:6px 0 16px;color:var(--mu);font-size:.86rem;max-width:68ch}
+.hd{margin:4px 2px 14px}
+.panel h3.sec{margin:24px 0 8px;font:700 .98rem/1.2 var(--f-ui);letter-spacing:-.01em}
+.note{color:var(--mu2);font-size:.76rem;margin:10px 0 0}
 .up{color:var(--w)} .dn{color:var(--l)}
-.msg{padding:14px 16px;border-radius:12px;background:var(--s1);border:1px solid var(--line);color:var(--mu);margin-bottom:14px;font-size:.88rem}
+.msg{padding:14px 16px;border-radius:16px;color:var(--mu);margin-bottom:16px;font-size:.86rem}
 .msg.err{color:var(--l)}
 .sc{overflow-x:auto}
 
-/* viršutinė santrauka */
-.strip{display:grid;grid-template-columns:repeat(4,1fr);margin:0 -20px -20px;border-top:1px solid var(--line)}
-.blk{position:relative;padding:18px 18px 20px;border-left:1px solid var(--line);min-width:0}
-.blk:first-child{border-left:0}
-.blk::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:var(--c)}
-.blk-h{display:flex;align-items:center;gap:10px;min-height:40px}
-.blk-h img{height:34px;width:34px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;flex:none}
-.blk-h b{display:block;font-weight:700;font-size:.95rem;line-height:1.15}
+/* ---------- viršutinė santrauka: 2×2 stiklo kortelės ---------- */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.cw{position:relative;min-width:0}
+.orb{position:absolute;z-index:0;width:300px;height:300px;top:-50px;left:-40px;border-radius:50%;background:var(--g);opacity:.15;filter:blur(100px);pointer-events:none}
+.orb.r{left:auto;right:-40px}
+.blk{position:relative;z-index:1;display:flex;flex-direction:column;border-radius:24px;padding:20px;height:100%;
+  transition:transform .35s var(--ease),border-color .3s,background .3s,box-shadow .3s}
+.blk:hover{transform:translateY(-3px);background:rgba(255,255,255,.045);border-top-color:rgba(255,255,255,.28);box-shadow:0 18px 50px -14px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05)}
+.blk-h{display:flex;align-items:center;gap:12px}
+.blk-h img{height:38px;width:38px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;flex:none}
+.blk-h b{display:block;font-weight:700;font-size:.96rem;line-height:1.15;letter-spacing:-.01em}
 .blk-h span{color:var(--mu);font-size:.76rem}
-.big{font:700 clamp(2.3rem,6vw,3.2rem)/1 var(--f-hd);letter-spacing:-.03em;margin:16px 0 10px}
-.big small{font-size:.45em;color:var(--mu);margin-left:2px;letter-spacing:0}
-.bar{height:6px;border-radius:99px;background:var(--s3);overflow:hidden}
-.bar i{display:block;height:100%;width:var(--v);background:var(--c);border-radius:99px}
-.first .bar i{animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.lead-tag{margin-left:auto;flex:none;font-size:.68rem;font-weight:700;color:#FCD34D;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.32);border-radius:999px;padding:3px 10px;box-shadow:0 0 14px rgba(245,158,11,.15)}
+.big{font-weight:700;font-size:clamp(3.2rem,9vw,4.4rem);line-height:1;letter-spacing:-.045em;margin:22px 0 14px}
+.big small{font-size:.38em;font-weight:600;color:var(--mu);margin-left:3px;letter-spacing:0}
+.bar{height:4px;border-radius:99px;background:rgba(255,255,255,.07)}
+.bar i{display:block;height:100%;width:var(--v);border-radius:99px;
+  background:linear-gradient(90deg,#22D3EE,#6366F1);box-shadow:0 0 12px rgba(56,189,248,.55)}
+.blk.warm .bar i{background:linear-gradient(90deg,#F59E0B,#FB7185);box-shadow:0 0 12px rgba(245,158,11,.6)}
+.first .bar i{animation:grow .9s var(--ease) both}
 @keyframes grow{from{width:0}}
-.facts{margin:14px 0 0;display:grid;gap:8px}
-.facts div{display:flex;justify-content:space-between;gap:8px;font-size:.84rem}
-.facts dt{color:var(--mu)} .facts dd{margin:0;font-weight:700}
-.lead-tag{display:inline-block;margin-top:2px;font-size:.7rem;font-weight:700;color:var(--bg);background:var(--c);border-radius:6px;padding:1px 7px}
+.foot{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,255,255,.07)}
+.foot>div{display:flex;flex-direction:column;justify-content:space-between;gap:4px;min-width:0}
+.foot dt{font-size:11px;line-height:1.25;color:#94A3B8}
+.foot dd{margin:0;font-weight:600;font-size:.95rem;white-space:nowrap}
 
-/* turnyrų matrica */
-.mx{display:grid;grid-template-columns:minmax(58px,auto) repeat(var(--n),minmax(0,1fr));gap:6px}
-.mx-ch,.mx-rh{display:flex;align-items:center;gap:7px;font-weight:700;font-size:.82rem;min-width:0}
-.mx-ch{justify-content:center;flex-direction:column;gap:4px;text-align:center;padding-bottom:4px}
+/* ---------- turnyrų matrica: stiklo „heatmap“ ---------- */
+.mx{display:grid;grid-template-columns:minmax(58px,auto) repeat(var(--n),minmax(0,1fr));gap:8px}
+.mx-ch,.mx-rh{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.8rem;min-width:0}
+.mx-ch{justify-content:center;flex-direction:column;gap:5px;text-align:center;padding-bottom:4px}
 .mx-ch img,.mx-rh img{height:26px;width:26px;object-fit:contain;background:#fff;border-radius:50%;padding:2px;flex:none}
 .mx-rh span,.mx-ch span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
-.mx-cell{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;min-height:78px;padding:8px 4px;border:1px solid var(--line);
-  border-radius:14px;cursor:pointer;color:var(--tx);text-align:center;
-  background:color-mix(in oklab,var(--c) var(--k),var(--s2));
-  border-color:color-mix(in oklab,var(--c) calc(var(--k) + 18%),var(--line))}
-.mx-cell:hover{border-color:var(--tx)}
-.mx-cell b{font:700 clamp(1.05rem,3.6vw,1.45rem)/1.1 var(--f-hd);letter-spacing:-.01em}
-.mx-cell .r{display:flex;justify-content:center;gap:6px;font-size:.76rem;color:color-mix(in srgb,var(--tx) 82%,transparent)}
-.mx-cell .r span+span::before{content:"·";margin-right:6px}
+.mx-cell{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;min-height:82px;padding:10px 4px;border-radius:18px;cursor:pointer;color:var(--tx);text-align:center;
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.07);border-top-color:rgba(255,255,255,.14);
+  transition:transform .3s var(--ease),border-color .25s,box-shadow .25s,background .25s,opacity .25s}
+.mx-cell b{font-weight:700;font-size:clamp(1.1rem,3.6vw,1.5rem);line-height:1.1;letter-spacing:-.02em}
+.mx-cell .r{display:flex;justify-content:center;gap:6px;font-size:.76rem;color:rgba(241,245,249,.8)}
+.mx-cell .r span+span::before{content:"·";margin-right:6px;color:var(--mu2)}
+.mx-cell small{font-size:.68rem;color:var(--mu)}
+.mx-cell:hover{transform:translateY(-2px)}
+/* aukšti rodikliai: smaragdinis stiklas */
+.mx-cell.hi{background:rgba(16,185,129,var(--a,.15));border-color:rgba(52,211,153,.30);box-shadow:0 0 26px -6px rgba(16,185,129,.35),inset 0 1px 0 rgba(110,231,183,.18)}
+.mx-cell.hi:hover{border-color:rgba(110,231,183,.6);box-shadow:0 0 34px -4px rgba(16,185,129,.5),inset 0 1px 0 rgba(110,231,183,.25)}
+/* vidutiniai: neutralus matinis stiklas */
+.mx-cell.mid{background:rgba(255,255,255,.05)}
+.mx-cell.mid:hover{background:rgba(255,255,255,.085);border-color:rgba(255,255,255,.22)}
+/* žemi: įgilintas tamsus stiklas */
+.mx-cell.lo{background:rgba(0,0,0,.30);opacity:.75;border-color:rgba(255,255,255,.04);box-shadow:inset 0 2px 10px rgba(0,0,0,.45)}
+.mx-cell.lo:hover{opacity:1;border-color:rgba(251,113,133,.35)}
+.mx-cell.none{background:transparent;border-style:dashed;border-color:rgba(255,255,255,.1);color:var(--mu2);cursor:default;box-shadow:none;transform:none}
 .mx-cell.none span{font-size:.72rem}
-.mx-cell small{font-size:.68rem;color:color-mix(in srgb,var(--tx) 58%,transparent)}
-.mx-cell.none{background:transparent;border-style:dashed;color:var(--mu2);cursor:default}
-.mx-self{border-radius:14px;min-height:78px;background:repeating-linear-gradient(135deg,transparent 0 6px,var(--s2) 6px 7px)}
-.mx-legend{display:flex;align-items:center;gap:8px;margin-top:12px;color:var(--mu2);font-size:.76rem}
-.mx-legend i{display:block;width:64px;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--s2),color-mix(in srgb,var(--tx) 45%,var(--s2)))}
+.mx-self{border-radius:18px;min-height:82px;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(255,255,255,.04) 6px 7px)}
+.mx-legend{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;margin-top:14px;color:var(--mu2);font-size:.76rem}
+.mx-legend span{display:inline-flex;align-items:center;gap:7px}
+.mx-legend i{display:inline-block;width:14px;height:14px;border-radius:5px;border:1px solid rgba(255,255,255,.12)}
+.mx-legend .k-hi{background:rgba(16,185,129,.28);border-color:rgba(52,211,153,.4)}
+.mx-legend .k-mid{background:rgba(255,255,255,.08)}
+.mx-legend .k-lo{background:rgba(0,0,0,.5)}
 
-/* rodikliai */
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
-.kp{padding:12px 14px;border-left:1px solid var(--line);min-width:0}
+/* ---------- rodikliai ---------- */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-radius:18px;overflow:hidden;margin-bottom:16px;box-shadow:none}
+.kp{padding:14px 16px;border-left:1px solid rgba(255,255,255,.07);min-width:0}
 .kp:first-child{border-left:0}
-.kp>span{display:block;color:var(--mu);font-size:.76rem}
-.kp b{display:block;font:700 1.45rem/1.2 var(--f-hd);letter-spacing:-.01em;white-space:nowrap}
+.kp>span{display:block;color:#94A3B8;font-size:11px}
+.kp b{display:block;font-weight:700;font-size:1.5rem;line-height:1.25;letter-spacing:-.03em;white-space:nowrap}
 .kp small{display:block;color:var(--mu);font-size:.76rem}
-.split{display:flex;height:30px;border-radius:10px;overflow:hidden;font-weight:700;font-size:.85rem;color:var(--bg)}
+.split{display:flex;height:30px;border-radius:99px;overflow:hidden;font-weight:700;font-size:.84rem;color:#090B10;box-shadow:0 0 22px -6px rgba(255,255,255,.15)}
 .split span{display:flex;align-items:center;justify-content:center;min-width:30px}
 
-/* centruota juosta */
-.dv{display:grid;gap:10px}
-.dv-row{display:grid;grid-template-columns:minmax(80px,150px) 1fr 52px;gap:10px;align-items:center;font-size:.86rem}
+/* ---------- centruotos juostos ---------- */
+.dv{display:grid;gap:12px}
+.dv-row{display:grid;grid-template-columns:minmax(80px,150px) 1fr 54px;gap:12px;align-items:center;font-size:.85rem}
 .dv-row small{display:block;color:var(--mu2);font-size:.72rem}
-.dv-bar{position:relative;height:14px;background:var(--s2);border-radius:99px;overflow:hidden}
-.dv-bar::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--mu2)}
+.dv-bar{position:relative;height:10px;background:rgba(255,255,255,.05);border-radius:99px;overflow:hidden}
+.dv-bar::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,.25)}
 .dv-bar i{position:absolute;top:0;bottom:0;border-radius:99px}
-.dv-val{text-align:right;font-weight:700}
+.dv-val{text-align:right;font-weight:600}
 
-/* lentelės */
-table{width:100%;border-collapse:collapse;font-size:.88rem}
-th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+/* ---------- lentelės ---------- */
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.06);text-align:right;vertical-align:middle}
 th:first-child,td:first-child{text-align:left}
-th{color:var(--mu);font-weight:600;font-size:.78rem;white-space:nowrap}
-th[data-sort]{cursor:pointer;user-select:none}
+th{color:#94A3B8;font-weight:600;font-size:11.5px;white-space:nowrap}
+th[data-sort]{cursor:pointer;user-select:none;transition:color .2s}
 th[data-sort]:hover{color:var(--tx)}
+tbody tr,table tr{transition:background .2s}
+table tr:not(:first-child):hover{background:rgba(255,255,255,.035)}
 tr:last-child td{border-bottom:0}
 .tm{display:flex;align-items:center;gap:10px;min-width:0}
 .tm img{height:28px;width:28px;object-fit:contain;background:#fff;border-radius:50%;padding:2px;flex:none}
 .tm b{display:block;font-weight:700;line-height:1.2}
 .tm small{display:block;color:var(--mu);font-size:.74rem;line-height:1.3}
-.mini{display:block;height:3px;border-radius:9px;margin-top:4px;margin-left:auto;background:var(--c)}
-.vs{width:100%}
-.vs td{font-size:.86rem}
-.vs td.sc2{text-align:center;font-weight:700;white-space:nowrap}
+.mini{display:block;height:3px;border-radius:9px;margin-top:4px;margin-left:auto;background:var(--c);box-shadow:0 0 8px var(--c)}
+.vs td{font-size:.84rem}
+.vs td.sc2{text-align:center;font-weight:700;white-space:nowrap;font-family:var(--f-num);font-variant-numeric:tabular-nums}
 .vs td.dt{color:var(--mu);font-size:.76rem;white-space:nowrap}
-.vs td.dt small{display:block;color:var(--mu2);white-space:normal;line-height:1.25}
-.vs td:nth-child(2){text-align:left}
+.vs td.dt small{display:block;color:var(--mu2);white-space:normal;line-height:1.25;font-family:var(--f-ui)}
+.vs td:nth-child(2),.vs th:nth-child(2){text-align:left}
 .vs td:nth-child(4),.vs th:nth-child(4){text-align:right}
-.vs th:nth-child(2){text-align:left}
 .side-h{white-space:nowrap}
 
 @media(max-width:820px){
-  .strip{grid-template-columns:repeat(2,1fr)}
-  .blk:nth-child(3){border-left:0}
-  .blk:nth-child(n+3){border-top:1px solid var(--line)}
-  .blk:nth-child(n+3)::before{top:-1px}
-  .facts div{flex-direction:column;gap:0}
-  .facts dd{font-size:.95rem}
   .kpis{grid-template-columns:repeat(2,1fr)}
   .kp:nth-child(3){border-left:0}
-  .kp:nth-child(n+3){border-top:1px solid var(--line)}
+  .kp:nth-child(n+3){border-top:1px solid rgba(255,255,255,.07)}
 }
-@media(max-width:520px){
+@media(max-width:559px){
   .wrap{padding:0 12px 48px}
-  .panel{padding:16px;border-radius:18px}
-  .strip{margin:0 -16px -16px}
-  .blk{padding:16px 14px 18px}
-  .mx{gap:5px;grid-template-columns:minmax(46px,auto) repeat(var(--n),minmax(0,1fr))}
+  .cards{grid-template-columns:1fr}
+  .blk{padding:18px;border-radius:22px}
+  .panel{padding:16px;border-radius:22px}
+  .mx{gap:6px;grid-template-columns:minmax(46px,auto) repeat(var(--n),minmax(0,1fr))}
   .mx-rh span{display:none}
-  .mx-cell{min-height:70px;border-radius:12px}
+  .mx-cell{min-height:72px;border-radius:14px}
   .mx-cell .r{flex-direction:column;gap:0}
   .mx-cell .r span+span::before{content:none}
   .mx-ch span{font-size:.7rem}
+  .dv-row{grid-template-columns:96px 1fr 48px;gap:8px}
   th,td{padding:9px 4px}
+  table{font-size:.82rem}
+  .tm{gap:8px}.tm img{height:24px;width:24px}
   .hm{display:none}
-  .vs td{font-size:.82rem}
-  table{font-size:.84rem}
-  .tm{gap:8px}
-  .tm img{height:24px;width:24px}
-  .dv-row{grid-template-columns:96px 1fr 46px;gap:8px}
+  .vs td{font-size:.8rem}
+  .side-h{white-space:normal;line-height:1.15;word-break:break-word}
+  td.n{font-size:.8rem}
 }
-@media(prefers-reduced-motion:reduce){.first .bar i{animation:none}}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+  .first .bar i{animation:none}
+  .blk:hover,.mx-cell:hover{transform:none}
+}
 </style>
 </head>
 <body>
-<div id="rule"></div>
 <div class="wrap">
   <header class="top">
     <div>
@@ -222,10 +263,10 @@ tr:last-child td{border-bottom:0}
 /* ===== KONFIGŪRACIJA ===== */
 /* Visi turnyrai gyvena tame pačiame repozitorijuje (aplankai bcl/, eurocup/, ...). Turnyro logotipas imamas iš data.json lauko comp_logo */
 const COMP = {
-  bcl: {name:'FIBA Champions League', short:'BCL',        color:'#5b8cff', url:'bcl/data.json',        logo:''},
-  eu:  {name:'EuroCup',               short:'EuroCup',    color:'#f4c430', url:'eurocup/data.json',    logo:''},
-  el:  {name:'EuroLeague',            short:'EuroLeague', color:'#ff8a3d', url:'euroleague/data.json', logo:''},
-  fe:  {name:'FIBA Europe Cup',       short:'FEC',        color:'#b48cff', url:'fiba/data.json',       logo:''}
+  bcl: {name:'FIBA Champions League', short:'BCL',        color:'#818CF8', glow:'#818CF8', url:'bcl/data.json',        logo:''},
+  eu:  {name:'EuroCup',               short:'EuroCup',    color:'#38BDF8', glow:'#38BDF8', url:'eurocup/data.json',    logo:''},
+  el:  {name:'EuroLeague',            short:'EuroLeague', color:'#F59E0B', glow:'#F59E0B', url:'euroleague/data.json', logo:'', warm:true},
+  fe:  {name:'FIBA Europe Cup',       short:'FEC',        color:'#E879F9', glow:null,      url:'fiba/data.json',       logo:''}
 };
 
 /* ===== FORMATAVIMAS ===== */
@@ -234,6 +275,7 @@ const D1 = new Intl.NumberFormat('lt-LT', {minimumFractionDigits:1, maximumFract
 const P0 = v => Math.round(v) + '%';
 const cls = v => v > 0 ? 'up' : v < 0 ? 'dn' : '';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num = x => `<span class="num">${x}</span>`;
 const $ = id => document.getElementById(id);
 const pc = (a, b) => a + b ? 100 * a / (a + b) : 0;
 
@@ -315,15 +357,19 @@ const flip = h => ({n:h.n, w:h.l, l:h.w, pct:h.n ? 100 - h.pct : 0, d:-h.d, avg:
 function overviewHtml(){
   const ks = loaded();
   const rows = ks.map(c => ({c, s:sum(vis(c)), teams:vis(c).length})).sort((a, b) => b.s.pct - a.s.pct);
-  const strip = rows.map((r, i) => `<article class="blk" style="--c:${COMP[r.c].color}">
-      <div class="blk-h">${logo(r.c)}<div><b>${esc(COMP[r.c].name)}</b><span>${r.teams} komandų</span>${i === 0 && rows.length > 1 ? '<br><span class="lead-tag">Pirmauja</span>' : ''}</div></div>
-      <div class="big">${r.s.w + r.s.l ? Math.round(r.s.pct) : '–'}<small>%</small></div>
-      <div class="bar"><i style="--v:${r.s.pct}%"></i></div>
-      <dl class="facts">
-        <div><dt>Taškų skirtumas / rung.</dt><dd class="${cls(r.s.diff)}">${r.s.n ? D1.format(r.s.diff) : '–'}</dd></div>
-        <div><dt>Pelnyta / praleista</dt><dd>${r.s.n ? N1.format(r.s.apf) + ' / ' + N1.format(r.s.apa) : '–'}</dd></div>
-        <div><dt>Bilansas</dt><dd>${r.s.w}–${r.s.l}</dd></div>
-      </dl></article>`).join('');
+  const cards = rows.map((r, i) => {
+    const o = COMP[r.c], right = i % 2 === 1;
+    return `<div class="cw">${o.glow ? `<i class="orb ${right ? 'r' : ''}" style="--g:${o.glow}"></i>` : ''}
+      <article class="blk ${o.warm ? 'warm' : ''}">
+        <div class="blk-h">${logo(r.c)}<div><b>${esc(o.name)}</b><span>${num(r.teams)} komandų</span></div>${i === 0 && rows.length > 1 ? '<span class="lead-tag">Pirmauja</span>' : ''}</div>
+        <div class="big">${r.s.w + r.s.l ? Math.round(r.s.pct) : '–'}<small>%</small></div>
+        <div class="bar"><i style="--v:${r.s.pct}%"></i></div>
+        <dl class="foot">
+          <div><dt>Taškų skirtumas / rung.</dt><dd class="${cls(r.s.diff)}">${r.s.n ? D1.format(r.s.diff) : '–'}</dd></div>
+          <div><dt>Pelnyta / praleista</dt><dd>${r.s.n ? N1.format(r.s.apf) + ' / ' + N1.format(r.s.apa) : '–'}</dd></div>
+          <div><dt>Bilansas</dt><dd>${r.s.w}–${r.s.l}</dd></div>
+        </dl></article></div>`;
+  }).join('');
   let mx = '';
   if (ks.length > 1) {
     const cache = {};
@@ -333,19 +379,20 @@ function overviewHtml(){
     const body = ks.map(a => `<div class="mx-rh">${logo(a)}<span>${esc(COMP[a].short)}</span></div>` + ks.map(b => {
       if (a === b) return '<div class="mx-self"></div>';
       const h = get(a, b);
-      if (!h || !h.n) return `<div class="mx-cell none" style="--c:${COMP[a].color};--k:0%"><span>nėra rungtynių</span></div>`;
-      const k = h.pct > 50 ? Math.min(45, 10 + (h.pct - 50) * 0.8) : 0;
-      return `<button class="mx-cell" data-pair="${a}:${b}" style="--c:${COMP[a].color};--k:${k}%" title="${esc(COMP[a].short)} prieš ${esc(COMP[b].short)}: ${h.w}–${h.l}, ${h.n} rungt.">
+      if (!h || !h.n) return '<div class="mx-cell none"><span>nėra rungtynių</span></div>';
+      const tier = h.pct >= 70 ? 'hi' : h.pct <= 30 ? 'lo' : 'mid';
+      const alpha = tier === 'hi' ? (0.12 + (h.pct - 70) / 30 * 0.08).toFixed(3) : '';
+      return `<button class="mx-cell ${tier}" data-pair="${a}:${b}" ${alpha ? `style="--a:${alpha}"` : ''} title="${esc(COMP[a].short)} prieš ${esc(COMP[b].short)}: ${h.w}–${h.l}, ${h.n} rungt.">
         <b>${h.w}–${h.l}</b><div class="r"><span>${P0(h.pct)}</span><span>${D1.format(h.avg)}</span></div><small>${h.n} rungt.</small></button>`;
     }).join('')).join('');
     mx = `<section class="panel"><h2>Turnyrai vienas prieš kitą</h2>
       <p class="lead">Eilutės turnyro komandų bilansas prieš stulpelio turnyro komandas, kai jos žaidžia toje pačioje lygoje. Pirmas skaičius – pergalės, antras – pralaimėjimai, žemiau – pergalių dalis ir vidutinis taškų skirtumas. Spustelėk langelį, kad pamatytum visas rungtynes.</p>
       <div class="mx" style="--n:${ks.length}"><div></div>${head}${body}</div>
-      <div class="mx-legend"><i></i>Ryškesnė spalva – eilutės turnyras laimi dažniau</div></section>`;
+      <div class="mx-legend"><span><i class="k-hi"></i>Eilutės turnyras laimi dažniau</span><span><i class="k-mid"></i>Panašiai</span><span><i class="k-lo"></i>Laimi rečiau</span></div></section>`;
   }
-  return `<section class="panel"><h2>Kurio turnyro komandos stipresnės savo lygose?</h2>
-    <p class="lead">Visų komandų rungtynės jų nacionalinėse lygose. Lygos skiriasi stiprumu, todėl sąžiningiausias palyginimas yra tiesioginiai susidūrimai žemiau.</p>
-    <div class="strip">${strip}</div></section>${mx}`;
+  return `<div class="hd"><h2>Kurio turnyro komandos stipresnės savo lygose?</h2>
+    <p class="lead">Visų komandų rungtynės jų nacionalinėse lygose. Lygos skiriasi stiprumu, todėl sąžiningiausias palyginimas yra tiesioginiai susidūrimai žemiau.</p></div>
+    <div class="cards">${cards}</div>${mx}`;
 }
 
 /* ===== TURNYRO SKILTIS ===== */
@@ -357,12 +404,12 @@ function tournamentHtml(c){
   const mx = Math.max(1e-9, ...ts.map(r => Math.abs(r.diff || 0)));
   const th = (key, name) => `<th data-sort="${key}">${name}${k === key ? (d > 0 ? ' ▲' : ' ▼') : ''}</th>`;
   return `<section class="panel" style="--c:${COMP[c].color}"><h2>${esc(COMP[c].name)}</h2>
-    <p class="lead">${vis(c).length} komandų savo nacionalinėse lygose: ${s.w}–${s.l} (${P0(s.pct)} pergalių), taškų skirtumas ${s.n ? D1.format(s.diff) : '–'} per rungtynes. Spausk stulpelio pavadinimą, kad rūšiuotum.</p>
+    <p class="lead">${num(vis(c).length)} komandų savo nacionalinėse lygose: ${num(s.w + '–' + s.l)} (${num(P0(s.pct))} pergalių), taškų skirtumas ${s.n ? num(D1.format(s.diff)) : '–'} per rungtynes. Spausk stulpelio pavadinimą, kad rūšiuotum.</p>
     <div class="sc"><table><tr>${th('name', 'Komanda')}${th('w', 'Bilansas')}${th('pct', 'Perg. %')}${th('diff', 'Skirt.')}</tr>
     ${ts.map(r => `<tr><td><div class="tm">${r.t.logo ? `<img src="${esc(r.t.logo)}" alt="">` : ''}<div><b>${esc(r.t.name)}</b>
-        <small>${esc(r.t.league)}${r.t.rank ? ` · ${r.t.rank}${r.t.lsize ? '/' + r.t.lsize : ''} vieta` : ''}</small></div></div></td>
-      <td>${r.t.w}–${r.t.l}</td><td>${P0(r.pct)}</td>
-      <td class="${cls(r.diff)}">${r.diff == null ? '–' : D1.format(r.diff)}${r.diff ? `<i class="mini" style="width:${Math.max(6, 46 * Math.abs(r.diff) / mx)}px;--c:${r.diff > 0 ? 'var(--w)' : 'var(--l)'}"></i>` : ''}</td></tr>`).join('')}
+        <small>${esc(r.t.league)}${r.t.rank ? ` · ${num(r.t.rank + (r.t.lsize ? '/' + r.t.lsize : ''))} vieta` : ''}</small></div></div></td>
+      <td class="n">${r.t.w}–${r.t.l}</td><td class="n">${P0(r.pct)}</td>
+      <td class="n ${cls(r.diff)}">${r.diff == null ? '–' : D1.format(r.diff)}${r.diff ? `<i class="mini" style="width:${Math.max(6, 46 * Math.abs(r.diff) / mx)}px;--c:${r.diff > 0 ? 'var(--w)' : 'var(--l)'}"></i>` : ''}</td></tr>`).join('')}
     </table></div></section>`;
 }
 
@@ -383,35 +430,35 @@ function h2hHtml(){
   const mxd = Math.max(1e-9, ...lr.map(r => Math.abs(r.avg)));
   const kp = (lab, val, cap) => `<div class="kp"><span>${lab}</span><b>${val}</b><small>${cap}</small></div>`;
   const face = faceRows(A, B);
-  const better = (x, y) => x > y ? 'font-weight:800' : '';
+  const better = (x, y) => x > y ? 'font-weight:700;color:var(--tx)' : '';
   return `<section class="panel"><h2>${na} ir ${nb}: tiesioginiai susidūrimai</h2>
     <p class="lead">Rungtynės tarp ${na} ir ${nb} komandų, kurios žaidžia toje pačioje lygoje. Visi skaičiai – ${na} komandų požiūriu.</p>
     <div class="kpis">${kp('Rungtynės', t.n, 'šį sezoną')}
       ${kp('Pergalės', `<span style="color:${ca}">${t.w}</span> – <span style="color:${cb}">${t.l}</span>`, na + ' – ' + nb)}
-      ${kp(na + ' pergalių dalis', P0(t.pct), nb + ' ' + P0(100 - t.pct))}
-      ${kp('Taškų skirtumas', `<span class="${cls(t.d)}">${D1.format(t.d)}</span>`, 'vid. ' + D1.format(t.avg) + ' / rung.')}</div>
+      ${kp(na + ' pergalių dalis', P0(t.pct), nb + ' ' + num(P0(100 - t.pct)))}
+      ${kp('Taškų skirtumas', `<span class="${cls(t.d)}">${D1.format(t.d)}</span>`, 'vid. ' + num(D1.format(t.avg)) + ' / rung.')}</div>
     <div class="split"><span style="width:${t.pct}%;background:${ca}">${t.w}</span><span style="flex:1;background:${cb}">${t.l}</span></div>
 
     <h3 class="sec">Vidutinis skirtumas pagal lygas</h3>
-    <div class="dv">${lr.map(r => { const w = 50 * Math.abs(r.avg) / mxd; return `<div class="dv-row"><div>${esc(r.lg)}<small>${r.n} rungt. · ${r.w}–${r.l}</small></div>
-      <div class="dv-bar"><i style="${r.avg >= 0 ? `left:50%;width:${w}%;background:${ca}` : `right:50%;width:${w}%;background:${cb}`}"></i></div>
+    <div class="dv">${lr.map(r => { const w = 50 * Math.abs(r.avg) / mxd; return `<div class="dv-row"><div>${esc(r.lg)}<small>${num(r.n)} rungt. · ${num(r.w + '–' + r.l)}</small></div>
+      <div class="dv-bar"><i style="${r.avg >= 0 ? `left:50%;width:${w}%;background:${ca};box-shadow:0 0 10px ${ca}` : `right:50%;width:${w}%;background:${cb};box-shadow:0 0 10px ${cb}`}"></i></div>
       <div class="dv-val ${cls(r.avg)}">${D1.format(r.avg)}</div></div>`; }).join('')}</div>
     <p class="note">Į dešinę – stipresnės ${na} komandos, į kairę – ${nb}.</p>
 
     ${face.length ? `<h3 class="sec">Visas sezonas toje pačioje lygoje</h3>
     <p class="note" style="margin:0 0 8px">Abiejų turnyrų komandų rezultatai prieš visus savo lygos oponentus, ne tik tarpusavyje.</p>
     <div class="sc"><table><tr><th>Lyga</th><th class="side-h" style="color:${ca}">${na} perg.</th><th class="side-h" style="color:${cb}">${nb} perg.</th><th class="side-h" style="color:${ca}">${na} skirt.</th><th class="side-h" style="color:${cb}">${nb} skirt.</th></tr>
-    ${face.map(r => `<tr><td>${esc(r.name)}<small style="display:block;color:var(--mu2);font-size:.72rem">${r.na} prieš ${r.nb} komandų</small></td>
-      <td style="${better(r.a.pct, r.b.pct)}">${P0(r.a.pct)}</td><td style="${better(r.b.pct, r.a.pct)}">${P0(r.b.pct)}</td>
-      <td class="${cls(r.a.diff)}" style="${better(r.a.diff, r.b.diff)}">${D1.format(r.a.diff)}</td><td class="${cls(r.b.diff)}" style="${better(r.b.diff, r.a.diff)}">${D1.format(r.b.diff)}</td></tr>`).join('')}
+    ${face.map(r => `<tr><td>${esc(r.name)}<small style="display:block;color:var(--mu2);font-size:.72rem">${num(r.na)} prieš ${num(r.nb)} komandų</small></td>
+      <td class="n" style="${better(r.a.pct, r.b.pct)}">${P0(r.a.pct)}</td><td class="n" style="${better(r.b.pct, r.a.pct)}">${P0(r.b.pct)}</td>
+      <td class="n ${cls(r.a.diff)}" style="${better(r.a.diff, r.b.diff)}">${D1.format(r.a.diff)}</td><td class="n ${cls(r.b.diff)}" style="${better(r.b.diff, r.a.diff)}">${D1.format(r.b.diff)}</td></tr>`).join('')}
     </table></div>` : ''}
 
     <h3 class="sec">Visos rungtynės</h3>
     <div class="sc"><table class="vs"><tr><th>Data</th><th>${na} komanda</th><th style="text-align:center">Rezultatas</th><th>${nb} komanda</th></tr>
-    ${m.map(x => `<tr><td class="dt">${(() => { const [dd, ...tt] = (x.d || '').split(' '); return esc(dd) || '–'; })()}<span class="hm"> ${esc((x.d || '').split(' ').slice(1).join(' '))}</span><small>${esc(x.lg)}</small></td>
+    ${m.map(x => { const [dd, ...tt] = (x.d || '').split(' '); return `<tr><td class="dt">${num(esc(dd) || '–')}<span class="hm"> ${num(esc(tt.join(' ')))}</span><small>${esc(x.lg)}</small></td>
       <td>${esc(x.a.name)}${x.v ? ` <small style="color:var(--mu2)">${x.v === 'H' ? 'N' : 'I'}</small>` : ''}</td>
       <td class="sc2" style="color:${x.pf > x.pa ? ca : cb}">${x.pf}:${x.pa}<small style="display:block;font-weight:600;color:var(--mu2)">${D1.format(x.pf - x.pa)}</small></td>
-      <td>${esc(x.b.name)}</td></tr>`).join('')}
+      <td>${esc(x.b.name)}</td></tr>`; }).join('')}
     </table></div>
     <p class="note">N – ${na} komanda žaidė namuose, I – išvykoje. Varžovai atpažįstami pagal pavadinimą, todėl dviprasmiški pavadinimai praleidžiami.</p></section>`;
 }
@@ -419,8 +466,8 @@ function h2hHtml(){
 /* ===== SKIRTUKAI, PORA, FILTRAI ===== */
 function drawTabs(){
   const ks = loaded(), two = ks.length > 1;
-  const tab = (v, inner, c) => `<button class="tab" role="tab" aria-selected="${S.view === v}" data-v="${v}" ${c ? `style="--c:${c}"` : ''}>${inner}</button>`;
-  $('tabs').innerHTML = (two ? tab('ov', 'Apžvalga') : '') + ks.map(c => tab(c, logo(c) + esc(COMP[c].short), COMP[c].color)).join('') + (two ? tab('h2h', 'Tiesioginiai susidūrimai') : '');
+  const tab = (v, inner) => `<button class="tab" role="tab" aria-selected="${S.view === v}" data-v="${v}">${inner}</button>`;
+  $('tabs').innerHTML = (two ? tab('ov', 'Apžvalga') : '') + ks.map(c => tab(c, logo(c) + esc(COMP[c].short))).join('') + (two ? tab('h2h', 'Tiesioginiai susidūrimai') : '');
   const grp = x => `<div class="seg">${ks.map(k => `<button aria-pressed="${k === S.pair[x]}" data-pb="${x}:${k}" style="--c:${COMP[k].color}">${logo(k)}${esc(COMP[k].short)}</button>`).join('')}</div>`;
   $('pair').innerHTML = S.view === 'h2h' ? `Lyginame ${grp(0)} prieš ${grp(1)}` : '';
 }
@@ -482,7 +529,6 @@ document.addEventListener('change', e => {
 window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (v && v !== S.view) { S.view = v === 'cmp' ? 'ov' : v; render(); } });
 
 /* ===== DUOMENŲ ĮKĖLIMAS ===== */
-$('rule').innerHTML = Object.values(COMP).map(o => `<i style="background:${o.color}"></i>`).join('');
 Promise.all(Object.entries(COMP).map(([c, o]) =>
   fetch(o.url + '?t=' + Date.now()).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(j => {
