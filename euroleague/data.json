@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-08 17:50",
+ "updated": "2026-12-09 03:26",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -293,10 +293,19 @@
    "name": "Valencia",
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 2,
-   "record": "8-2",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "92:84",
+     "opponent": "Joventut Badalona",
+     "venue": "A",
+     "date": "08.12. 18:00",
+     "pf": 84,
+     "pa": 92
+    },
     {
      "wl": "W",
      "score": "87:101",
@@ -332,18 +341,18 @@
      "date": "08.11. 11:30",
      "pf": 100,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "79:111",
-     "opponent": "MoraBanc Andorra",
-     "venue": "A",
-     "date": "01.11. 17:00",
-     "pf": 111,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "92:84",
+     "opponent": "Joventut Badalona",
+     "venue": "A",
+     "date": "08.12. 18:00",
+     "pf": 84,
+     "pa": 92
+    },
     {
      "wl": "W",
      "score": "87:101",
@@ -436,8 +445,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 18:00",
-    "opponent": "Joventut Badalona"
+    "date": "13.12. 17:00",
+    "opponent": "Manresa"
    },
    "note": ""
   },
@@ -740,10 +749,19 @@
    "name": "Real Madrid",
    "logo": "logos/f377a388f5c4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 1,
-   "record": "10-0",
+   "record": "11-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "116:78",
@@ -779,18 +797,18 @@
      "date": "08.11. 18:00",
      "pf": 90,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "90:79",
-     "opponent": "San Pablo Burgos",
-     "venue": "H",
-     "date": "01.11. 11:30",
-     "pf": 90,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "116:78",
@@ -1339,7 +1357,7 @@
    "name": "Barcelona",
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 5,
    "record": "7-4",
    "last5": [
@@ -2850,7 +2868,7 @@
    "name": "Baskonia",
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 4,
    "record": "7-4",
    "last5": [
