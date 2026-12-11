@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-10 12:03",
+ "updated": "2026-12-11 08:45",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -654,7 +654,7 @@
    "name": "Cibona",
    "logo": "logos/e29523e50e3b.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 7,
    "record": "4-5",
    "last5": [
@@ -950,9 +950,18 @@
    "logo": "logos/b3e78bcc47c2.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 11,
-   "record": "4-5",
+   "rank": 7,
+   "record": "5-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "85:82",
+     "opponent": "GTK Gliwice",
+     "venue": "H",
+     "date": "10.12. 18:00",
+     "pf": 85,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "77:73",
@@ -988,18 +997,18 @@
      "date": "08.11. 11:30",
      "pf": 60,
      "pa": 67
-    },
-    {
-     "wl": "L",
-     "score": "77:92",
-     "opponent": "Dziki Warszawa",
-     "venue": "H",
-     "date": "31.10. 16:30",
-     "pf": 77,
-     "pa": 92
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "85:82",
+     "opponent": "GTK Gliwice",
+     "venue": "H",
+     "date": "10.12. 18:00",
+     "pf": 85,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "77:73",
@@ -1083,8 +1092,8 @@
     }
    ],
    "next": {
-    "date": "10.12. 18:00",
-    "opponent": "GTK Gliwice"
+    "date": "19.12. 14:00",
+    "opponent": "Torun"
    },
    "note": ""
   },
@@ -1871,9 +1880,18 @@
    "logo": "logos/7e9a6e57e78b.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 12,
-   "record": "4-6",
+   "rank": 10,
+   "record": "5-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "85:77",
+     "opponent": "Unicaja",
+     "venue": "H",
+     "date": "10.12. 20:00",
+     "pf": 85,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "99:97",
@@ -1909,18 +1927,18 @@
      "date": "08.11. 18:00",
      "pf": 71,
      "pa": 90
-    },
-    {
-     "wl": "W",
-     "score": "125:98",
-     "opponent": "Forca Lleida",
-     "venue": "H",
-     "date": "31.10. 18:30",
-     "pf": 125,
-     "pa": 98
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "85:77",
+     "opponent": "Unicaja",
+     "venue": "H",
+     "date": "10.12. 20:00",
+     "pf": 85,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "99:97",
@@ -2013,8 +2031,8 @@
     }
    ],
    "next": {
-    "date": "10.12. 20:00",
-    "opponent": "Unicaja"
+    "date": "13.12. 15:30",
+    "opponent": "MoraBanc Andorra"
    },
    "note": ""
   },
@@ -2337,8 +2355,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 9,
-   "record": "5-5",
+   "record": "5-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "85:77",
+     "opponent": "Murcia",
+     "venue": "A",
+     "date": "10.12. 20:00",
+     "pf": 77,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "87:101",
@@ -2374,18 +2401,18 @@
      "date": "08.11. 16:00",
      "pf": 91,
      "pa": 96
-    },
-    {
-     "wl": "L",
-     "score": "89:92",
-     "opponent": "Barcelona",
-     "venue": "H",
-     "date": "01.11. 18:00",
-     "pf": 89,
-     "pa": 92
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "85:77",
+     "opponent": "Murcia",
+     "venue": "A",
+     "date": "10.12. 20:00",
+     "pf": 77,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "87:101",
@@ -2478,8 +2505,8 @@
     }
    ],
    "next": {
-    "date": "10.12. 20:00",
-    "opponent": "Murcia"
+    "date": "13.12. 11:30",
+    "opponent": "Forca Lleida"
    },
    "note": ""
   },
@@ -3015,7 +3042,7 @@
    "name": "Spartak Subotica",
    "logo": "logos/3e1e7c9cc3b4.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 4,
    "record": "5-4",
    "last5": [
@@ -3615,9 +3642,18 @@
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 8,
-   "record": "6-4",
+   "rank": 7,
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "95:100",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "10.12. 19:00",
+     "pf": 100,
+     "pa": 95
+    },
     {
      "wl": "W",
      "score": "102:116",
@@ -3653,18 +3689,18 @@
      "date": "07.11. 18:30",
      "pf": 87,
      "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "78:81",
-     "opponent": "Joventut Badalona",
-     "venue": "A",
-     "date": "01.11. 11:00",
-     "pf": 81,
-     "pa": 78
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "95:100",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "10.12. 19:00",
+     "pf": 100,
+     "pa": 95
+    },
     {
      "wl": "W",
      "score": "102:116",
@@ -3757,8 +3793,8 @@
     }
    ],
    "next": {
-    "date": "10.12. 19:00",
-    "opponent": "Breogan"
+    "date": "13.12. 11:00",
+    "opponent": "Basket Zaragoza"
    },
    "note": ""
   },
@@ -3927,7 +3963,7 @@
    "name": "Igokea",
    "logo": "logos/0abf3f361f89.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 6,
    "record": "4-5",
    "last5": [
@@ -4072,8 +4108,17 @@
    "league": "NBL",
    "league_logo": "logos/d187bee6c341.png",
    "rank": 1,
-   "record": "14-1",
+   "record": "15-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "95:53",
+     "opponent": "Hradec Kralove",
+     "venue": "H",
+     "date": "10.12. 17:00",
+     "pf": 95,
+     "pa": 53
+    },
     {
      "wl": "W",
      "score": "76:100",
@@ -4109,18 +4154,18 @@
      "date": "06.11. 17:00",
      "pf": 114,
      "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "89:78",
-     "opponent": "Decin",
-     "venue": "H",
-     "date": "04.11. 17:00",
-     "pf": 89,
-     "pa": 78
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "95:53",
+     "opponent": "Hradec Kralove",
+     "venue": "H",
+     "date": "10.12. 17:00",
+     "pf": 95,
+     "pa": 53
+    },
     {
      "wl": "W",
      "score": "76:100",
@@ -4258,8 +4303,8 @@
     }
    ],
    "next": {
-    "date": "10.12. 17:00",
-    "opponent": "Hradec Kralove"
+    "date": "14.12. 17:00",
+    "opponent": "NH Ostrava"
    },
    "note": ""
   },
@@ -4268,7 +4313,7 @@
    "logo": "logos/c9120d2409c8.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 11,
+   "rank": 12,
    "record": "4-7",
    "last5": [
     {

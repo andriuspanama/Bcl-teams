@@ -1,7 +1,7 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-10 12:17",
- "comp_logo": "logos/06da6f1249f0.png",
+ "updated": "2026-12-11 08:58",
+ "comp_logo": "logos/1eded2c92fe0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
@@ -758,7 +758,7 @@
    "name": "Cedevita Olimpija",
    "logo": "logos/033e24fd5a8f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 3,
    "record": "6-3",
    "last5": [
@@ -2323,7 +2323,7 @@
    "name": "Cluj-Napoca",
    "logo": "logos/f7d62c645121.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 7,
    "record": "3-6",
    "last5": [
@@ -2770,7 +2770,7 @@
    "name": "Buducnost",
    "logo": "logos/de310ea8139a.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
    "record": "7-2",
    "last5": [
@@ -4478,7 +4478,7 @@
    "name": "KK Bosna",
    "logo": "logos/d5a2eeb63c29.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 3,
    "record": "7-2",
    "last5": [
