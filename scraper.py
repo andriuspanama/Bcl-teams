@@ -199,7 +199,7 @@ def read_rows_scrolling(page, step=800, max_steps=400):
     return list(acc.values())
 
 
-def get_matches(page, url, expand=True, wait_ms=5000):
+def get_matches(page, url, expand=True, wait_ms=5000, max_clicks=80):
     open_page(page, url)
     try:
         page.wait_for_selector(".event__match", timeout=8000)
@@ -208,7 +208,7 @@ def get_matches(page, url, expand=True, wait_ms=5000):
     if not expand:
         return page.evaluate(JS_MATCHES)
     n0 = page.locator(".event__match").count()
-    clicks = expand_all(page, wait_ms=wait_ms)
+    clicks = expand_all(page, max_clicks=max_clicks, wait_ms=wait_ms)
     n1 = page.locator(".event__match").count()
     rows = read_rows_scrolling(page)
     print(f"  [expand] {url.replace(BASE, '')}: paspausta {clicks}, eilučių {n0} -> {n1}, nuskaityta skrolinant {len(rows)}")
@@ -424,7 +424,80 @@ def sofa_key(name, sofa):
     return next((k for k in sofa if k in n), None)
 
 
-def run_competition(page, cfg, league_cache, country_cache, lres_cache):
+# ---------- ateinančių rungtynių tvarkaraštis ----------
+def utcnow():
+    return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+
+
+def parse_fx(tstr):
+    """'13.12. 18:00' arba '02.01.2027 18:00' -> naive datetime (laikas toks, kokį rodo Flashscore; naršyklė paleista UTC)."""
+    m = re.match(r"\s*(\d{1,2})\.(\d{1,2})\.(\d{2,4})?\s*(?:(\d{1,2}):(\d{2}))?", tstr or "")
+    if not m:
+        return None
+    now = utcnow()
+    y = now.year
+    if m.group(3):
+        y = int(m.group(3)); y = y + 2000 if y < 100 else y
+    try:
+        dt = datetime.datetime(y, int(m.group(2)), int(m.group(1)), int(m.group(4) or 12), int(m.group(5) or 0))
+    except ValueError:
+        return None
+    if not m.group(3) and dt < now - datetime.timedelta(days=180):
+        dt = dt.replace(year=dt.year + 1)  # pvz. gruodį rodomas sausio tvarkaraštis
+    return dt
+
+
+def league_fixtures(page, league_href, cache):
+    """Lygos būsimų rungtynių sąrašas (pirmas šaltinis). Pakanka kelių paspaudimų: reikia tik artimiausių dienų."""
+    if league_href not in cache:
+        try:
+            rows = get_matches(page, BASE + league_href.rstrip("/") + "/fixtures/", max_clicks=2)
+        except Exception as e:
+            print(f"  [tvarkaraštis] {league_href}: klaida {type(e).__name__}")
+            rows = []
+        rows = [m for m in rows if m.get("time") and not (m.get("hs") or m.get("as"))]
+        cache[league_href] = rows
+        print(f"  [tvarkaraštis] {league_href}: būsimų rungtynių {len(rows)}")
+    return cache[league_href]
+
+
+def upcoming_for(rows, name, exact=True, days=14):
+    now = utcnow()
+    lo, hi = now - datetime.timedelta(hours=3), now + datetime.timedelta(days=days)
+    n = name.lower().strip()
+    out = []
+    for m in rows:
+        h, a = m["home"].lower().strip(), m["away"].lower().strip()
+        if exact:
+            if n not in (h, a):
+                continue
+            home = h == n
+        else:
+            if same(m["home"], name):
+                home = True
+            elif same(m["away"], name):
+                home = False
+            else:
+                continue
+        dt = parse_fx(m["time"])
+        if not dt or dt < lo or dt > hi:
+            continue
+        out.append({"date": m["time"], "ts": dt.strftime("%Y-%m-%dT%H:%M"),
+                    "opponent": m["away"] if home else m["home"], "venue": "H" if home else "A"})
+    return out
+
+
+def merge_fixtures(*lists):
+    seen, out = set(), []
+    for lst in lists:  # pirmenybė lygos puslapiui, komandos puslapis - atsarginis šaltinis
+        for g in lst:
+            k = (g["ts"][:10], g["opponent"].lower())
+            if k not in seen:
+                seen.add(k); out.append(g)
+    return sorted(out, key=lambda g: g["ts"])
+
+
+def run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cache):
     out = ROOT / cfg["dir"]
     logos = out / "logos"
     logos.mkdir(parents=True, exist_ok=True)
@@ -453,7 +526,7 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache):
     for t in teams:
         entry = {"name": t["name"], "logo": save_logo(page, t["logo"], logos),
                  "league": None, "league_logo": "", "rank": None,
-                 "record": "", "last5": [], "games": [], "next": None, "note": ""}
+                 "record": "", "last5": [], "games": [], "fixtures": [], "next": None, "note": ""}
         try:
             sk = sofa_key(t["name"], cfg["sofa"])
             if sk:
@@ -536,6 +609,13 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache):
             lg_games = team_games_from_league(league_results(page, league_href, lres_cache, expected), lname)
             entry["games"] = merge_games(entry["games"], lg_games)
             entry["last5"] = entry["games"][:5]
+            try:  # ateinančios 14 dienų: lygos tvarkaraštis + atsarginis šaltinis (komandos tvarkaraštis)
+                from_league = upcoming_for(league_fixtures(page, league_href, lfx_cache), lname)
+                team_rows = [m for m in fx_m if m["comp"] and m["comp"]["href"] == league_href] or fx_m
+                from_team = upcoming_for(team_rows, t["name"], exact=False)
+                entry["fixtures"] = merge_fixtures(from_league, from_team)
+            except Exception as e:
+                print(f"  [tvarkaraštis] {entry['name']}: {type(e).__name__}")
             if row:
                 entry["rank"] = int(re.sub(r"\D", "", row["rank"]) or 0) or None
                 c = row["cells"]
@@ -575,14 +655,14 @@ def main():
         print("Nežinomi turnyrai:", ", ".join(sorted(unknown)), "- galimi:", ", ".join(c["key"] for c in COMPETITIONS))
     if not comps:
         raise SystemExit("Nepasirinktas nė vienas turnyras")
-    league_cache, country_cache, lres_cache = {}, {}, {}
+    league_cache, country_cache, lres_cache, lfx_cache = {}, {}, {}, {}
     failed = []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_context(locale="en-US").new_page()
+        page = browser.new_context(locale="en-US", timezone_id="UTC").new_page()
         for cfg in comps:
             try:  # vieno turnyro klaida nesustabdo kitų
-                run_competition(page, cfg, league_cache, country_cache, lres_cache)
+                run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cache)
             except Exception as e:
                 failed.append(cfg["key"])
                 print(f"[KLAIDA] {cfg['title']}: {type(e).__name__}: {e}")
