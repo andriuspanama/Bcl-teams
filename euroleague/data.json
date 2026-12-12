@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-11 09:07",
+ "updated": "2026-12-12 05:10",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -746,6 +746,149 @@
    "note": ""
   },
   {
+   "name": "Partizan Mozzart Bet",
+   "logo": "logos/b85eb70fe82f.png",
+   "league": "Adrijos lyga",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 1,
+   "record": "8-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "78:76",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "22.11. 18:30",
+     "pf": 78,
+     "pa": 76
+    },
+    {
+     "wl": "L",
+     "score": "81:74",
+     "opponent": "Zadar",
+     "venue": "A",
+     "date": "14.11. 17:30",
+     "pf": 74,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "92:80",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "08.11. 12:00",
+     "pf": 92,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "97:77",
+     "opponent": "Cluj-Napoca",
+     "venue": "H",
+     "date": "02.11. 12:00",
+     "pf": 97,
+     "pa": 77
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "78:76",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "22.11. 18:30",
+     "pf": 78,
+     "pa": 76
+    },
+    {
+     "wl": "L",
+     "score": "81:74",
+     "opponent": "Zadar",
+     "venue": "A",
+     "date": "14.11. 17:30",
+     "pf": 74,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "92:80",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "08.11. 12:00",
+     "pf": 92,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "97:77",
+     "opponent": "Cluj-Napoca",
+     "venue": "H",
+     "date": "02.11. 12:00",
+     "pf": 97,
+     "pa": 77
+    },
+    {
+     "wl": "W",
+     "score": "80:82",
+     "opponent": "Spartak Subotica",
+     "venue": "A",
+     "date": "24.10. 18:30",
+     "pf": 82,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "84:89",
+     "opponent": "KK Bosna",
+     "venue": "A",
+     "date": "18.10. 12:00",
+     "pf": 89,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "99:78",
+     "opponent": "Vienna Basket",
+     "venue": "H",
+     "date": "11.10. 18:00",
+     "pf": 99,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "83:59",
+     "opponent": "Mega Basket",
+     "venue": "H",
+     "date": "05.10. 16:30",
+     "pf": 83,
+     "pa": 59
+    }
+   ],
+   "next": {
+    "date": "13.12. 18:00",
+    "opponent": "Spartak Subotica"
+   },
+   "note": ""
+  },
+  {
    "name": "Paris",
    "logo": "logos/32485d516fe0.png",
    "league": "LNB",
@@ -903,149 +1046,6 @@
    "next": {
     "date": "13.12. 18:00",
     "opponent": "Lyon-Villeurbanne"
-   },
-   "note": ""
-  },
-  {
-   "name": "Partizan Mozzart Bet",
-   "logo": "logos/b85eb70fe82f.png",
-   "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
-   "rank": 1,
-   "record": "8-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "81:74",
-     "opponent": "Zadar",
-     "venue": "A",
-     "date": "14.11. 17:30",
-     "pf": 74,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "92:80",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "08.11. 12:00",
-     "pf": 92,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "97:77",
-     "opponent": "Cluj-Napoca",
-     "venue": "H",
-     "date": "02.11. 12:00",
-     "pf": 97,
-     "pa": 77
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "81:74",
-     "opponent": "Zadar",
-     "venue": "A",
-     "date": "14.11. 17:30",
-     "pf": 74,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "92:80",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "08.11. 12:00",
-     "pf": 92,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "97:77",
-     "opponent": "Cluj-Napoca",
-     "venue": "H",
-     "date": "02.11. 12:00",
-     "pf": 97,
-     "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "80:82",
-     "opponent": "Spartak Subotica",
-     "venue": "A",
-     "date": "24.10. 18:30",
-     "pf": 82,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "84:89",
-     "opponent": "KK Bosna",
-     "venue": "A",
-     "date": "18.10. 12:00",
-     "pf": 89,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "99:78",
-     "opponent": "Vienna Basket",
-     "venue": "H",
-     "date": "11.10. 18:00",
-     "pf": 99,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "83:59",
-     "opponent": "Mega Basket",
-     "venue": "H",
-     "date": "05.10. 16:30",
-     "pf": 83,
-     "pa": 59
-    }
-   ],
-   "next": {
-    "date": "13.12. 18:00",
-    "opponent": "Spartak Subotica"
    },
    "note": ""
   },
@@ -1354,6 +1354,140 @@
    "note": ""
   },
   {
+   "name": "Hapoel Tel Aviv",
+   "logo": "logos/fb32ddc6ad65.png",
+   "league": "Super League",
+   "league_logo": "logos/7af634241793.png",
+   "rank": 2,
+   "record": "6-2",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "92:85",
+     "opponent": "Ironi Eilat",
+     "venue": "A",
+     "date": "07.12. 16:30",
+     "pf": 85,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "67:73",
+     "opponent": "Nes Ziona",
+     "venue": "A",
+     "date": "05.12. 17:15",
+     "pf": 73,
+     "pa": 67
+    },
+    {
+     "wl": "W",
+     "score": "85:60",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "21.11. 16:30",
+     "pf": 85,
+     "pa": 60
+    },
+    {
+     "wl": "W",
+     "score": "78:71",
+     "opponent": "Bnei Herzliya",
+     "venue": "H",
+     "date": "14.11. 16:30",
+     "pf": 78,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "87:105",
+     "opponent": "Maccabi Tel Aviv",
+     "venue": "A",
+     "date": "01.11. 18:55",
+     "pf": 105,
+     "pa": 87
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "92:85",
+     "opponent": "Ironi Eilat",
+     "venue": "A",
+     "date": "07.12. 16:30",
+     "pf": 85,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "67:73",
+     "opponent": "Nes Ziona",
+     "venue": "A",
+     "date": "05.12. 17:15",
+     "pf": 73,
+     "pa": 67
+    },
+    {
+     "wl": "W",
+     "score": "85:60",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "21.11. 16:30",
+     "pf": 85,
+     "pa": 60
+    },
+    {
+     "wl": "W",
+     "score": "78:71",
+     "opponent": "Bnei Herzliya",
+     "venue": "H",
+     "date": "14.11. 16:30",
+     "pf": 78,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "87:105",
+     "opponent": "Maccabi Tel Aviv",
+     "venue": "A",
+     "date": "01.11. 18:55",
+     "pf": 105,
+     "pa": 87
+    },
+    {
+     "wl": "L",
+     "score": "60:70",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "25.10. 18:55",
+     "pf": 60,
+     "pa": 70
+    },
+    {
+     "wl": "W",
+     "score": "81:67",
+     "opponent": "Maccabi Ashdod",
+     "venue": "H",
+     "date": "18.10. 15:30",
+     "pf": 81,
+     "pa": 67
+    },
+    {
+     "wl": "W",
+     "score": "82:95",
+     "opponent": "Hapoel Beer Sheva",
+     "venue": "A",
+     "date": "11.10. 15:30",
+     "pf": 95,
+     "pa": 82
+    }
+   ],
+   "next": {
+    "date": "12.12. 17:15",
+    "opponent": "Hapoel HaEmek"
+   },
+   "note": ""
+  },
+  {
    "name": "Barcelona",
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
@@ -1511,140 +1645,6 @@
    "next": {
     "date": "13.12. 18:00",
     "opponent": "San Pablo Burgos"
-   },
-   "note": ""
-  },
-  {
-   "name": "Hapoel Tel Aviv",
-   "logo": "logos/fb32ddc6ad65.png",
-   "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
-   "rank": 2,
-   "record": "6-2",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "92:85",
-     "opponent": "Ironi Eilat",
-     "venue": "A",
-     "date": "07.12. 16:30",
-     "pf": 85,
-     "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "67:73",
-     "opponent": "Nes Ziona",
-     "venue": "A",
-     "date": "05.12. 17:15",
-     "pf": 73,
-     "pa": 67
-    },
-    {
-     "wl": "W",
-     "score": "85:60",
-     "opponent": "Ironi Kiryat Ata",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 85,
-     "pa": 60
-    },
-    {
-     "wl": "W",
-     "score": "78:71",
-     "opponent": "Bnei Herzliya",
-     "venue": "H",
-     "date": "14.11. 16:30",
-     "pf": 78,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "87:105",
-     "opponent": "Maccabi Tel Aviv",
-     "venue": "A",
-     "date": "01.11. 18:55",
-     "pf": 105,
-     "pa": 87
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "92:85",
-     "opponent": "Ironi Eilat",
-     "venue": "A",
-     "date": "07.12. 16:30",
-     "pf": 85,
-     "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "67:73",
-     "opponent": "Nes Ziona",
-     "venue": "A",
-     "date": "05.12. 17:15",
-     "pf": 73,
-     "pa": 67
-    },
-    {
-     "wl": "W",
-     "score": "85:60",
-     "opponent": "Ironi Kiryat Ata",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 85,
-     "pa": 60
-    },
-    {
-     "wl": "W",
-     "score": "78:71",
-     "opponent": "Bnei Herzliya",
-     "venue": "H",
-     "date": "14.11. 16:30",
-     "pf": 78,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "87:105",
-     "opponent": "Maccabi Tel Aviv",
-     "venue": "A",
-     "date": "01.11. 18:55",
-     "pf": 105,
-     "pa": 87
-    },
-    {
-     "wl": "L",
-     "score": "60:70",
-     "opponent": "Hapoel Jerusalem",
-     "venue": "H",
-     "date": "25.10. 18:55",
-     "pf": 60,
-     "pa": 70
-    },
-    {
-     "wl": "W",
-     "score": "81:67",
-     "opponent": "Maccabi Ashdod",
-     "venue": "H",
-     "date": "18.10. 15:30",
-     "pf": 81,
-     "pa": 67
-    },
-    {
-     "wl": "W",
-     "score": "82:95",
-     "opponent": "Hapoel Beer Sheva",
-     "venue": "A",
-     "date": "11.10. 15:30",
-     "pf": 95,
-     "pa": 82
-    }
-   ],
-   "next": {
-    "date": "12.12. 17:15",
-    "opponent": "Hapoel HaEmek"
    },
    "note": ""
   },
@@ -1971,158 +1971,6 @@
    "note": ""
   },
   {
-   "name": "Besiktas",
-   "logo": "logos/2c1420f05f20.png",
-   "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
-   "rank": 6,
-   "record": "6-4",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "80:87",
-     "opponent": "Bordo Bandirma",
-     "venue": "A",
-     "date": "07.12. 16:00",
-     "pf": 87,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "92:88",
-     "opponent": "Fenerbahce",
-     "venue": "H",
-     "date": "22.11. 17:30",
-     "pf": 92,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "76:71",
-     "opponent": "Bursaspor",
-     "venue": "H",
-     "date": "15.11. 15:00",
-     "pf": 76,
-     "pa": 71
-    },
-    {
-     "wl": "L",
-     "score": "84:83",
-     "opponent": "Karsiyaka",
-     "venue": "A",
-     "date": "09.11. 16:00",
-     "pf": 83,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "93:76",
-     "opponent": "Cayirova",
-     "venue": "H",
-     "date": "02.11. 17:30",
-     "pf": 93,
-     "pa": 76
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "80:87",
-     "opponent": "Bordo Bandirma",
-     "venue": "A",
-     "date": "07.12. 16:00",
-     "pf": 87,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "92:88",
-     "opponent": "Fenerbahce",
-     "venue": "H",
-     "date": "22.11. 17:30",
-     "pf": 92,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "76:71",
-     "opponent": "Bursaspor",
-     "venue": "H",
-     "date": "15.11. 15:00",
-     "pf": 76,
-     "pa": 71
-    },
-    {
-     "wl": "L",
-     "score": "84:83",
-     "opponent": "Karsiyaka",
-     "venue": "A",
-     "date": "09.11. 16:00",
-     "pf": 83,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "93:76",
-     "opponent": "Cayirova",
-     "venue": "H",
-     "date": "02.11. 17:30",
-     "pf": 93,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "100:96",
-     "opponent": "Bahcesehir Kol.",
-     "venue": "A",
-     "date": "24.10. 17:30",
-     "pf": 96,
-     "pa": 100
-    },
-    {
-     "wl": "W",
-     "score": "83:80",
-     "opponent": "Galatasaray",
-     "venue": "H",
-     "date": "18.10. 17:30",
-     "pf": 83,
-     "pa": 80
-    },
-    {
-     "wl": "L",
-     "score": "88:63",
-     "opponent": "Turk Telekom",
-     "venue": "A",
-     "date": "11.10. 15:00",
-     "pf": 63,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "90:81",
-     "opponent": "Trabzonspor",
-     "venue": "H",
-     "date": "05.10. 16:00",
-     "pf": 90,
-     "pa": 81
-    },
-    {
-     "wl": "L",
-     "score": "95:81",
-     "opponent": "Anadolu Efes",
-     "venue": "A",
-     "date": "27.09. 17:30",
-     "pf": 81,
-     "pa": 95
-    }
-   ],
-   "next": {
-    "date": "13.12. 15:00",
-    "opponent": "Denizli Basket"
-   },
-   "note": ""
-  },
-  {
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
@@ -2427,127 +2275,154 @@
    "note": ""
   },
   {
-   "name": "Maccabi Tel Aviv",
-   "logo": "logos/06951b3cfab7.png",
-   "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
-   "rank": 5,
-   "record": "4-3",
+   "name": "Besiktas",
+   "logo": "logos/2c1420f05f20.png",
+   "league": "Super Lig",
+   "league_logo": "logos/883974099325.png",
+   "rank": 7,
+   "record": "6-4",
    "last5": [
     {
      "wl": "W",
-     "score": "76:91",
-     "opponent": "Maccabi Ashdod",
+     "score": "80:87",
+     "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "07.12. 18:55",
-     "pf": 91,
-     "pa": 76
+     "date": "07.12. 16:00",
+     "pf": 87,
+     "pa": 80
     },
     {
      "wl": "W",
-     "score": "93:58",
-     "opponent": "Hapoel Holon",
+     "score": "92:88",
+     "opponent": "Fenerbahce",
      "venue": "H",
-     "date": "21.11. 18:55",
-     "pf": 93,
-     "pa": 58
+     "date": "22.11. 17:30",
+     "pf": 92,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Bursaspor",
+     "venue": "H",
+     "date": "15.11. 15:00",
+     "pf": 76,
+     "pa": 71
     },
     {
      "wl": "L",
-     "score": "77:82",
-     "opponent": "Hapoel Jerusalem",
-     "venue": "H",
-     "date": "14.11. 18:55",
-     "pf": 77,
-     "pa": 82
-    },
-    {
-     "wl": "L",
-     "score": "87:105",
-     "opponent": "Hapoel Tel Aviv",
-     "venue": "H",
-     "date": "01.11. 18:55",
-     "pf": 87,
-     "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "93:90",
-     "opponent": "Maccabi Rishon",
+     "score": "84:83",
+     "opponent": "Karsiyaka",
      "venue": "A",
-     "date": "24.10. 16:25",
-     "pf": 90,
-     "pa": 93
+     "date": "09.11. 16:00",
+     "pf": 83,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "93:76",
+     "opponent": "Cayirova",
+     "venue": "H",
+     "date": "02.11. 17:30",
+     "pf": 93,
+     "pa": 76
     }
    ],
    "games": [
     {
      "wl": "W",
-     "score": "76:91",
-     "opponent": "Maccabi Ashdod",
+     "score": "80:87",
+     "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "07.12. 18:55",
-     "pf": 91,
+     "date": "07.12. 16:00",
+     "pf": 87,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "92:88",
+     "opponent": "Fenerbahce",
+     "venue": "H",
+     "date": "22.11. 17:30",
+     "pf": 92,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Bursaspor",
+     "venue": "H",
+     "date": "15.11. 15:00",
+     "pf": 76,
+     "pa": 71
+    },
+    {
+     "wl": "L",
+     "score": "84:83",
+     "opponent": "Karsiyaka",
+     "venue": "A",
+     "date": "09.11. 16:00",
+     "pf": 83,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "93:76",
+     "opponent": "Cayirova",
+     "venue": "H",
+     "date": "02.11. 17:30",
+     "pf": 93,
      "pa": 76
     },
     {
-     "wl": "W",
-     "score": "93:58",
-     "opponent": "Hapoel Holon",
-     "venue": "H",
-     "date": "21.11. 18:55",
-     "pf": 93,
-     "pa": 58
-    },
-    {
      "wl": "L",
-     "score": "77:82",
-     "opponent": "Hapoel Jerusalem",
-     "venue": "H",
-     "date": "14.11. 18:55",
-     "pf": 77,
-     "pa": 82
-    },
-    {
-     "wl": "L",
-     "score": "87:105",
-     "opponent": "Hapoel Tel Aviv",
-     "venue": "H",
-     "date": "01.11. 18:55",
-     "pf": 87,
-     "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "93:90",
-     "opponent": "Maccabi Rishon",
+     "score": "100:96",
+     "opponent": "Bahcesehir Kol.",
      "venue": "A",
-     "date": "24.10. 16:25",
+     "date": "24.10. 17:30",
+     "pf": 96,
+     "pa": 100
+    },
+    {
+     "wl": "W",
+     "score": "83:80",
+     "opponent": "Galatasaray",
+     "venue": "H",
+     "date": "18.10. 17:30",
+     "pf": 83,
+     "pa": 80
+    },
+    {
+     "wl": "L",
+     "score": "88:63",
+     "opponent": "Turk Telekom",
+     "venue": "A",
+     "date": "11.10. 15:00",
+     "pf": 63,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "90:81",
+     "opponent": "Trabzonspor",
+     "venue": "H",
+     "date": "05.10. 16:00",
      "pf": 90,
-     "pa": 93
+     "pa": 81
     },
     {
-     "wl": "W",
-     "score": "116:89",
-     "opponent": "Ironi Kiryat Ata",
-     "venue": "H",
-     "date": "18.10. 17:55",
-     "pf": 116,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "120:93",
-     "opponent": "Galil Elyon",
-     "venue": "H",
-     "date": "10.10. 17:15",
-     "pf": 120,
-     "pa": 93
+     "wl": "L",
+     "score": "95:81",
+     "opponent": "Anadolu Efes",
+     "venue": "A",
+     "date": "27.09. 17:30",
+     "pf": 81,
+     "pa": 95
     }
    ],
    "next": {
-    "date": "13.12. 18:55",
-    "opponent": "Maccabi Ironi Ramat Gan"
+    "date": "13.12. 15:00",
+    "opponent": "Denizli Basket"
    },
    "note": ""
   },
@@ -2870,6 +2745,131 @@
    "next": {
     "date": "13.12. 11:30",
     "opponent": "Leyma Coruna"
+   },
+   "note": ""
+  },
+  {
+   "name": "Maccabi Tel Aviv",
+   "logo": "logos/06951b3cfab7.png",
+   "league": "Super League",
+   "league_logo": "logos/7af634241793.png",
+   "rank": 5,
+   "record": "4-3",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "76:91",
+     "opponent": "Maccabi Ashdod",
+     "venue": "A",
+     "date": "07.12. 18:55",
+     "pf": 91,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "93:58",
+     "opponent": "Hapoel Holon",
+     "venue": "H",
+     "date": "21.11. 18:55",
+     "pf": 93,
+     "pa": 58
+    },
+    {
+     "wl": "L",
+     "score": "77:82",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "14.11. 18:55",
+     "pf": 77,
+     "pa": 82
+    },
+    {
+     "wl": "L",
+     "score": "87:105",
+     "opponent": "Hapoel Tel Aviv",
+     "venue": "H",
+     "date": "01.11. 18:55",
+     "pf": 87,
+     "pa": 105
+    },
+    {
+     "wl": "L",
+     "score": "93:90",
+     "opponent": "Maccabi Rishon",
+     "venue": "A",
+     "date": "24.10. 16:25",
+     "pf": 90,
+     "pa": 93
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "76:91",
+     "opponent": "Maccabi Ashdod",
+     "venue": "A",
+     "date": "07.12. 18:55",
+     "pf": 91,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "93:58",
+     "opponent": "Hapoel Holon",
+     "venue": "H",
+     "date": "21.11. 18:55",
+     "pf": 93,
+     "pa": 58
+    },
+    {
+     "wl": "L",
+     "score": "77:82",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "14.11. 18:55",
+     "pf": 77,
+     "pa": 82
+    },
+    {
+     "wl": "L",
+     "score": "87:105",
+     "opponent": "Hapoel Tel Aviv",
+     "venue": "H",
+     "date": "01.11. 18:55",
+     "pf": 87,
+     "pa": 105
+    },
+    {
+     "wl": "L",
+     "score": "93:90",
+     "opponent": "Maccabi Rishon",
+     "venue": "A",
+     "date": "24.10. 16:25",
+     "pf": 90,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "116:89",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "18.10. 17:55",
+     "pf": 116,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "120:93",
+     "opponent": "Galil Elyon",
+     "venue": "H",
+     "date": "10.10. 17:15",
+     "pf": 120,
+     "pa": 93
+    }
+   ],
+   "next": {
+    "date": "13.12. 18:55",
+    "opponent": "Maccabi Ironi Ramat Gan"
    },
    "note": ""
   },

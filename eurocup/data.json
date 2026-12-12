@@ -1,7 +1,7 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-11 08:58",
- "comp_logo": "logos/1eded2c92fe0.png",
+ "updated": "2026-12-12 05:01",
+ "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
@@ -1064,8 +1064,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 16,
-   "record": "3-7",
+   "record": "3-8",
    "last5": [
+    {
+     "wl": "L",
+     "score": "101:99",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "11.12. 19:00",
+     "pf": 99,
+     "pa": 101
+    },
     {
      "wl": "W",
      "score": "86:78",
@@ -1101,18 +1110,18 @@
      "date": "08.11. 11:30",
      "pf": 93,
      "pa": 100
-    },
-    {
-     "wl": "L",
-     "score": "90:79",
-     "opponent": "Real Madrid",
-     "venue": "A",
-     "date": "01.11. 11:30",
-     "pf": 79,
-     "pa": 90
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "101:99",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "11.12. 19:00",
+     "pf": 99,
+     "pa": 101
+    },
     {
      "wl": "W",
      "score": "86:78",
@@ -1205,8 +1214,8 @@
     }
    ],
    "next": {
-    "date": "11.12. 19:00",
-    "opponent": "Basquet Girona"
+    "date": "13.12. 18:00",
+    "opponent": "Barcelona"
    },
    "note": ""
   },
@@ -1216,8 +1225,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 3,
-   "record": "8-2",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "91:97",
+     "opponent": "Manresa",
+     "venue": "H",
+     "date": "11.12. 20:00",
+     "pf": 91,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "78:92",
@@ -1253,18 +1271,18 @@
      "date": "08.11. 12:00",
      "pf": 80,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "93:89",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "31.10. 20:00",
-     "pf": 89,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "91:97",
+     "opponent": "Manresa",
+     "venue": "H",
+     "date": "11.12. 20:00",
+     "pf": 91,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "78:92",
@@ -1357,8 +1375,8 @@
     }
    ],
    "next": {
-    "date": "11.12. 20:00",
-    "opponent": "Manresa"
+    "date": "13.12. 17:00",
+    "opponent": "Basquet Girona"
    },
    "note": ""
   },
@@ -1670,7 +1688,7 @@
    "name": "London Lions",
    "logo": "logos/4fd864cb00b2.png",
    "league": "SLB",
-   "league_logo": "logos/f777b3e960be.png",
+   "league_logo": "logos/bfd4ead64284.png",
    "rank": 1,
    "record": "11-2",
    "last5": [
@@ -2619,7 +2637,7 @@
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 9,
+   "rank": 10,
    "record": "4-6",
    "last5": [
     {
@@ -3996,9 +4014,18 @@
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 13,
-   "record": "4-6",
+   "rank": 12,
+   "record": "5-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "91:97",
+     "opponent": "Tenerife",
+     "venue": "A",
+     "date": "11.12. 20:00",
+     "pf": 97,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "104:83",
@@ -4034,18 +4061,18 @@
      "date": "07.11. 17:00",
      "pf": 100,
      "pa": 99
-    },
-    {
-     "wl": "L",
-     "score": "106:83",
-     "opponent": "Baskonia",
-     "venue": "A",
-     "date": "01.11. 16:00",
-     "pf": 83,
-     "pa": 106
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "91:97",
+     "opponent": "Tenerife",
+     "venue": "A",
+     "date": "11.12. 20:00",
+     "pf": 97,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "104:83",
@@ -4138,8 +4165,8 @@
     }
    ],
    "next": {
-    "date": "11.12. 20:00",
-    "opponent": "Tenerife"
+    "date": "13.12. 17:00",
+    "opponent": "Valencia"
    },
    "note": ""
   },
@@ -4774,9 +4801,18 @@
    "logo": "logos/1e1135789674.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 4,
-   "record": "6-1",
+   "rank": 1,
+   "record": "7-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "70:75",
+     "opponent": "Cherno More",
+     "venue": "A",
+     "date": "11.12. 16:00",
+     "pf": 75,
+     "pa": 70
+    },
     {
      "wl": "L",
      "score": "76:90",
@@ -4812,18 +4848,18 @@
      "date": "30.10. 16:00",
      "pf": 94,
      "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "73:84",
-     "opponent": "Yambol",
-     "venue": "A",
-     "date": "23.10. 15:00",
-     "pf": 84,
-     "pa": 73
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "70:75",
+     "opponent": "Cherno More",
+     "venue": "A",
+     "date": "11.12. 16:00",
+     "pf": 75,
+     "pa": 70
+    },
     {
      "wl": "L",
      "score": "76:90",
@@ -4889,8 +4925,8 @@
     }
    ],
    "next": {
-    "date": "11.12. 16:00",
-    "opponent": "Cherno More"
+    "date": "18.12. 17:00",
+    "opponent": "Beroe"
    },
    "note": ""
   }
