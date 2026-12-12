@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-12 20:07",
+ "updated": "2026-12-12 21:16",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -207,7 +207,7 @@
    "name": "Trabzonspor",
    "logo": "logos/d3bb36600b97.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 14,
    "record": "4-6",
    "last5": [
@@ -379,10 +379,19 @@
    "name": "Nanterre",
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 3,
-   "record": "7-3",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "95:79",
+     "opponent": "Limoges",
+     "venue": "H",
+     "date": "12.12. 19:30",
+     "pf": 95,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "77:113",
@@ -418,18 +427,18 @@
      "date": "07.11. 17:30",
      "pf": 93,
      "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "98:101",
-     "opponent": "JL Bourg",
-     "venue": "A",
-     "date": "31.10. 19:30",
-     "pf": 101,
-     "pa": 98
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "95:79",
+     "opponent": "Limoges",
+     "venue": "H",
+     "date": "12.12. 19:30",
+     "pf": 95,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "77:113",
@@ -545,7 +554,7 @@
    "name": "Strasbourg",
    "logo": "logos/139b466a9a85.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 8,
    "record": "6-6",
    "last5": [
@@ -889,7 +898,7 @@
    "name": "Galatasaray",
    "logo": "logos/777e971c1e5c.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 6,
    "record": "6-5",
    "last5": [
@@ -1064,7 +1073,7 @@
    "name": "Legia",
    "logo": "logos/b3e78bcc47c2.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 10,
    "record": "5-5",
    "last5": [
@@ -1588,8 +1597,17 @@
    "league": "BNXT lyga",
    "league_logo": "logos/f0a5f6fa9273.png",
    "rank": 1,
-   "record": "8-1",
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "89:99",
+     "opponent": "Leiden",
+     "venue": "A",
+     "date": "12.12. 19:00",
+     "pf": 99,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "86:82",
@@ -1625,18 +1643,18 @@
      "date": "08.11. 14:00",
      "pf": 82,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "88:80",
-     "opponent": "Limburg",
-     "venue": "H",
-     "date": "31.10. 19:00",
-     "pf": 88,
-     "pa": 80
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "89:99",
+     "opponent": "Leiden",
+     "venue": "A",
+     "date": "12.12. 19:00",
+     "pf": 99,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "86:82",
@@ -2416,7 +2434,7 @@
    "name": "Bamberg",
    "logo": "logos/75017b7879a2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 7,
    "record": "6-5",
    "last5": [
@@ -3493,7 +3511,7 @@
    "name": "Vechta",
    "logo": "logos/fc078fb0f685.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 10,
    "record": "5-6",
    "last5": [
@@ -3668,7 +3686,7 @@
    "name": "Cholet",
    "logo": "logos/6b3e0a389e1e.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 9,
    "record": "6-6",
    "last5": [
@@ -4169,7 +4187,7 @@
    "name": "Alba Berlin",
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 9,
    "record": "6-5",
    "last5": [
@@ -4899,7 +4917,7 @@
    "name": "Bonn",
    "logo": "logos/53eba8f126e3.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 6,
    "record": "7-4",
    "last5": [

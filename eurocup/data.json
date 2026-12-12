@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-12 20:25",
+ "updated": "2026-12-12 21:35",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -315,7 +315,7 @@
    "name": "Le Mans",
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 2,
    "record": "9-2",
    "last5": [
@@ -492,8 +492,17 @@
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
    "rank": 12,
-   "record": "4-6",
+   "record": "4-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "89:86",
+     "opponent": "Trento",
+     "venue": "A",
+     "date": "12.12. 19:00",
+     "pf": 86,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "92:73",
@@ -529,18 +538,18 @@
      "date": "08.11. 16:30",
      "pf": 87,
      "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "86:77",
-     "opponent": "Udine",
-     "venue": "A",
-     "date": "01.11. 16:00",
-     "pf": 77,
-     "pa": 86
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "89:86",
+     "opponent": "Trento",
+     "venue": "A",
+     "date": "12.12. 19:00",
+     "pf": 86,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "92:73",
@@ -1000,7 +1009,7 @@
    "name": "Rostock",
    "logo": "logos/19774df61812.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -2056,7 +2065,7 @@
    "name": "Frankfurt",
    "logo": "logos/b60aab033f7d.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 4,
    "record": "7-3",
    "last5": [
@@ -2222,7 +2231,7 @@
    "name": "Turk Telekom",
    "logo": "logos/1ad3ffdcd02e.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 5,
    "record": "7-3",
    "last5": [
@@ -2904,7 +2913,7 @@
    "name": "Tofas",
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 11,
    "record": "4-7",
    "last5": [
@@ -3239,7 +3248,7 @@
    "name": "Chemnitz",
    "logo": "logos/1ea604e32ed2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 15,
    "record": "4-7",
    "last5": [
@@ -3414,7 +3423,7 @@
    "name": "JL Bourg",
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 11,
    "record": "4-7",
    "last5": [
@@ -3584,9 +3593,18 @@
    "logo": "logos/67bf33709c98.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 11,
-   "record": "4-6",
+   "rank": 10,
+   "record": "5-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "89:86",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "12.12. 19:00",
+     "pf": 89,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "106:102",
@@ -3622,18 +3640,18 @@
      "date": "08.11. 16:00",
      "pf": 86,
      "pa": 88
-    },
-    {
-     "wl": "L",
-     "score": "62:88",
-     "opponent": "Maxima Roma",
-     "venue": "H",
-     "date": "01.11. 15:00",
-     "pf": 62,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "89:86",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "12.12. 19:00",
+     "pf": 89,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "106:102",
@@ -3930,7 +3948,7 @@
    "name": "Slask Wroclaw",
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 5,
    "record": "6-5",
    "last5": [
@@ -4105,7 +4123,7 @@
    "name": "Bahcesehir Kol.",
    "logo": "logos/71000f166d36.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -4612,7 +4630,7 @@
    "name": "Ulm",
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 14,
    "record": "4-7",
    "last5": [
@@ -5133,6 +5151,15 @@
    "record": "3-7",
    "last5": [
     {
+     "wl": "L",
+     "score": "69:79",
+     "opponent": "Basket Napoli",
+     "venue": "H",
+     "date": "12.12. 19:30",
+     "pf": 69,
+     "pa": 79
+    },
+    {
      "wl": "W",
      "score": "106:102",
      "opponent": "Trento",
@@ -5167,18 +5194,18 @@
      "date": "08.11. 11:00",
      "pf": 100,
      "pa": 116
-    },
-    {
-     "wl": "W",
-     "score": "103:90",
-     "opponent": "Scafati",
-     "venue": "H",
-     "date": "31.10. 19:00",
-     "pf": 103,
-     "pa": 90
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "69:79",
+     "opponent": "Basket Napoli",
+     "venue": "H",
+     "date": "12.12. 19:30",
+     "pf": 69,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "106:102",
