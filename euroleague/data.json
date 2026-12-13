@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-12 21:45",
+ "updated": "2026-12-13 11:17",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -142,21 +142,21 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 11:00",
-     "ts": "2026-12-13T11:00",
-     "opponent": "PAOK",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 11:00",
      "ts": "2026-12-20T11:00",
      "opponent": "AEK Athens",
      "venue": "A"
+    },
+    {
+     "date": "27.12. 11:00",
+     "ts": "2026-12-27T11:00",
+     "opponent": "Mykonos",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "13.12. 11:00",
-    "opponent": "PAOK"
+    "date": "20.12. 11:00",
+    "opponent": "AEK Athens"
    },
    "note": ""
   },
@@ -672,9 +672,18 @@
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 2,
-   "record": "8-1",
+   "rank": 1,
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:72",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "H",
+     "date": "13.12. 09:00",
+     "pf": 86,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "80:82",
@@ -710,18 +719,18 @@
      "date": "09.11. 19:00",
      "pf": 98,
      "pa": 87
-    },
-    {
-     "wl": "W",
-     "score": "89:75",
-     "opponent": "Zadar",
-     "venue": "H",
-     "date": "02.11. 15:30",
-     "pf": 89,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "86:72",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "H",
+     "date": "13.12. 09:00",
+     "pf": 86,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "80:82",
@@ -806,12 +815,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 09:00",
-     "ts": "2026-12-13T09:00",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 17:00",
      "ts": "2026-12-20T17:00",
      "opponent": "Vienna Basket",
@@ -825,8 +828,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 09:00",
-    "opponent": "Perspektiva Ilirija"
+    "date": "20.12. 17:00",
+    "opponent": "Vienna Basket"
    },
    "note": ""
   },
@@ -835,7 +838,7 @@
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 1,
+   "rank": 2,
    "record": "8-1",
    "last5": [
     {
@@ -991,7 +994,7 @@
    "name": "Paris",
    "logo": "logos/32485d516fe0.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -1174,8 +1177,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 1,
-   "record": "11-0",
+   "record": "12-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
     {
      "wl": "W",
      "score": "83:104",
@@ -1211,18 +1223,18 @@
      "date": "15.11. 18:00",
      "pf": 98,
      "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "90:71",
-     "opponent": "Murcia",
-     "venue": "H",
-     "date": "08.11. 18:00",
-     "pf": 90,
-     "pa": 71
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
     {
      "wl": "W",
      "score": "83:104",
@@ -1824,7 +1836,7 @@
    "name": "Zalgiris Kaunas",
    "logo": "logos/207f4b8cf1bd.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 1,
    "record": "13-0",
    "last5": [
@@ -2508,12 +2520,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 11:00",
-     "ts": "2026-12-13T11:00",
-     "opponent": "Reggiana",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 15:00",
      "ts": "2026-12-20T15:00",
      "opponent": "Venezia",
@@ -2521,8 +2527,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 11:00",
-    "opponent": "Reggiana"
+    "date": "20.12. 15:00",
+    "opponent": "Venezia"
    },
    "note": ""
   },
@@ -2702,7 +2708,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -3040,6 +3046,12 @@
      "ts": "2026-12-20T11:30",
      "opponent": "MoraBanc Andorra",
      "venue": "H"
+    },
+    {
+     "date": "27.12. 11:00",
+     "ts": "2026-12-27T11:00",
+     "opponent": "Breogan",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3197,7 +3209,7 @@
    "name": "Lyon-Villeurbanne",
    "logo": "logos/59cea8016204.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 5,
    "record": "7-3",
    "last5": [

@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-12 21:50",
+ "updated": "2026-12-13 11:22",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -1018,6 +1018,12 @@
      "ts": "2026-12-20T12:00",
      "opponent": "Margveti",
      "venue": "H"
+    },
+    {
+     "date": "27.12. 10:00",
+     "ts": "2026-12-27T10:00",
+     "opponent": "Black Fortress",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1194,7 +1200,7 @@
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
    "league_logo": "logos/f0a5f6fa9273.png",
-   "rank": 2,
+   "rank": 3,
    "record": "7-3",
    "last5": [
     {
@@ -1881,7 +1887,7 @@
    "name": "Dinamo Bucharest",
    "logo": "logos/74b5646195b2.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 4,
    "record": "7-2",
    "last5": [
@@ -2359,7 +2365,7 @@
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 5,
+   "rank": 7,
    "record": "5-5",
    "last5": [
     {
@@ -2518,7 +2524,7 @@
    "name": "SCM Craiova",
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 13,
    "record": "4-3",
    "last5": [
@@ -2824,7 +2830,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 10,
    "record": "4-7",
    "last5": [
@@ -4119,7 +4125,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 11,
    "record": "4-7",
    "last5": [
@@ -4617,7 +4623,7 @@
    "name": "MZT Skopje",
    "logo": "logos/0fc661c718c4.png",
    "league": "Super League",
-   "league_logo": "logos/7bfc98f20b70.png",
+   "league_logo": "logos/e8b6c8277c1e.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -4952,7 +4958,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 7,
    "record": "6-5",
    "last5": [
@@ -6877,6 +6883,12 @@
      "ts": "2026-12-19T14:00",
      "opponent": "AS Karditsas",
      "venue": "H"
+    },
+    {
+     "date": "27.12. 11:00",
+     "ts": "2026-12-27T11:00",
+     "opponent": "Olympiacos",
+     "venue": "A"
     }
    ],
    "next": {
@@ -7082,7 +7094,7 @@
    "name": "CSM Oradea",
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 6,
    "record": "6-3",
    "last5": [

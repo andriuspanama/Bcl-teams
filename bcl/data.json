@@ -1,13 +1,13 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-12 21:16",
+ "updated": "2026-12-13 10:49",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
    "name": "Rytas",
    "logo": "logos/da8b9d9ee9c8.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 3,
    "record": "8-5",
    "last5": [
@@ -351,12 +351,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 10:00",
-     "ts": "2026-12-13T10:00",
-     "opponent": "Turk Telekom",
-     "venue": "A"
-    },
-    {
      "date": "18.12. 16:00",
      "ts": "2026-12-18T16:00",
      "opponent": "Galatasaray",
@@ -370,8 +364,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 10:00",
-    "opponent": "Turk Telekom"
+    "date": "18.12. 16:00",
+    "opponent": "Galatasaray"
    },
    "note": ""
   },
@@ -379,7 +373,7 @@
    "name": "Nanterre",
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -554,7 +548,7 @@
    "name": "Strasbourg",
    "logo": "logos/139b466a9a85.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 8,
    "record": "6-6",
    "last5": [
@@ -2434,7 +2428,7 @@
    "name": "Bamberg",
    "logo": "logos/75017b7879a2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 7,
    "record": "6-5",
    "last5": [
@@ -2779,7 +2773,7 @@
    "logo": "logos/3c44fdec0508.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 14,
+   "rank": 13,
    "record": "3-7",
    "last5": [
     {
@@ -2944,7 +2938,7 @@
    "name": "Juventus",
    "logo": "logos/a5e67dc17035.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 8,
    "record": "4-9",
    "last5": [
@@ -3511,7 +3505,7 @@
    "name": "Vechta",
    "logo": "logos/fc078fb0f685.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 10,
    "record": "5-6",
    "last5": [
@@ -3686,7 +3680,7 @@
    "name": "Cholet",
    "logo": "logos/6b3e0a389e1e.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 9,
    "record": "6-6",
    "last5": [
@@ -4165,12 +4159,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 11:00",
-     "ts": "2026-12-13T11:00",
-     "opponent": "Basket Zaragoza",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 16:00",
      "ts": "2026-12-20T16:00",
      "opponent": "Barcelona",
@@ -4178,8 +4166,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 11:00",
-    "opponent": "Basket Zaragoza"
+    "date": "20.12. 16:00",
+    "opponent": "Barcelona"
    },
    "note": ""
   },
@@ -4187,7 +4175,7 @@
    "name": "Alba Berlin",
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 9,
    "record": "6-5",
    "last5": [
@@ -4895,21 +4883,21 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 11:00",
-     "ts": "2026-12-13T11:00",
-     "opponent": "Obradoiro CAB",
-     "venue": "H"
-    },
-    {
      "date": "19.12. 18:30",
      "ts": "2026-12-19T18:30",
      "opponent": "Unicaja",
      "venue": "A"
+    },
+    {
+     "date": "27.12. 11:00",
+     "ts": "2026-12-27T11:00",
+     "opponent": "Manresa",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "13.12. 11:00",
-    "opponent": "Obradoiro CAB"
+    "date": "19.12. 18:30",
+    "opponent": "Unicaja"
    },
    "note": ""
   },
@@ -4917,7 +4905,7 @@
    "name": "Bonn",
    "logo": "logos/53eba8f126e3.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 6,
    "record": "7-4",
    "last5": [
