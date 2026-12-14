@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-13 11:17",
+ "updated": "2026-12-14 03:23",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -8,9 +8,18 @@
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 6,
-   "record": "8-1",
+   "rank": 3,
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:61",
+     "opponent": "PAOK",
+     "venue": "H",
+     "date": "13.12. 11:00",
+     "pf": 76,
+     "pa": 61
+    },
     {
      "wl": "W",
      "score": "69:88",
@@ -46,18 +55,18 @@
      "date": "08.11. 15:30",
      "pf": 83,
      "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "91:62",
-     "opponent": "Peristeri",
-     "venue": "H",
-     "date": "01.11. 11:00",
-     "pf": 91,
-     "pa": 62
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:61",
+     "opponent": "PAOK",
+     "venue": "H",
+     "date": "13.12. 11:00",
+     "pf": 76,
+     "pa": 61
+    },
     {
      "wl": "W",
      "score": "69:88",
@@ -165,9 +174,18 @@
    "logo": "logos/9c75fb783005.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 2,
-   "record": "8-1",
+   "rank": 1,
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "100:93",
+     "opponent": "Iraklis",
+     "venue": "H",
+     "date": "13.12. 14:00",
+     "pf": 100,
+     "pa": 93
+    },
     {
      "wl": "W",
      "score": "72:89",
@@ -203,18 +221,18 @@
      "date": "08.11. 11:00",
      "pf": 83,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "101:91",
-     "opponent": "Aris",
-     "venue": "A",
-     "date": "01.11. 15:00",
-     "pf": 91,
-     "pa": 101
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "100:93",
+     "opponent": "Iraklis",
+     "venue": "H",
+     "date": "13.12. 14:00",
+     "pf": 100,
+     "pa": 93
+    },
     {
      "wl": "W",
      "score": "72:89",
@@ -299,21 +317,21 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 14:00",
-     "ts": "2026-12-13T14:00",
-     "opponent": "Iraklis",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 18:00",
      "ts": "2026-12-20T18:00",
      "opponent": "Doxa Lefkadas",
      "venue": "H"
+    },
+    {
+     "date": "27.12. 15:30",
+     "ts": "2026-12-27T15:30",
+     "opponent": "PAOK",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "13.12. 14:00",
-    "opponent": "Iraklis"
+    "date": "20.12. 18:00",
+    "opponent": "Doxa Lefkadas"
    },
    "note": ""
   },
@@ -321,8 +339,8 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
-   "rank": 2,
+   "league_logo": "logos/577d84baf758.png",
+   "rank": 3,
    "record": "8-3",
    "last5": [
     {
@@ -498,8 +516,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 2,
-   "record": "8-3",
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:106",
+     "opponent": "Manresa",
+     "venue": "A",
+     "date": "13.12. 17:00",
+     "pf": 106,
+     "pa": 76
+    },
     {
      "wl": "L",
      "score": "92:84",
@@ -535,18 +562,18 @@
      "date": "15.11. 11:00",
      "pf": 111,
      "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "93:100",
-     "opponent": "San Pablo Burgos",
-     "venue": "A",
-     "date": "08.11. 11:30",
-     "pf": 100,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:106",
+     "opponent": "Manresa",
+     "venue": "A",
+     "date": "13.12. 17:00",
+     "pf": 106,
+     "pa": 76
+    },
     {
      "wl": "L",
      "score": "92:84",
@@ -649,21 +676,21 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 17:00",
-     "ts": "2026-12-13T17:00",
-     "opponent": "Manresa",
-     "venue": "A"
-    },
-    {
      "date": "20.12. 11:30",
      "ts": "2026-12-20T11:30",
      "opponent": "Tenerife",
      "venue": "H"
+    },
+    {
+     "date": "27.12. 18:00",
+     "ts": "2026-12-27T18:00",
+     "opponent": "Basquet Girona",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "13.12. 17:00",
-    "opponent": "Manresa"
+    "date": "20.12. 11:30",
+    "opponent": "Tenerife"
    },
    "note": ""
   },
@@ -996,8 +1023,17 @@
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
    "rank": 1,
-   "record": "10-1",
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "89:108",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 108,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "82:87",
@@ -1033,18 +1069,18 @@
      "date": "08.11. 15:30",
      "pf": 107,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "94:90",
-     "opponent": "Cholet",
-     "venue": "A",
-     "date": "03.11. 18:30",
-     "pf": 90,
-     "pa": 94
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "89:108",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 108,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "82:87",
@@ -1147,12 +1183,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 18:00",
-     "ts": "2026-12-13T18:00",
-     "opponent": "Lyon-Villeurbanne",
-     "venue": "A"
-    },
-    {
      "date": "20.12. 18:00",
      "ts": "2026-12-20T18:00",
      "opponent": "Dijon",
@@ -1166,8 +1196,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 18:00",
-    "opponent": "Lyon-Villeurbanne"
+    "date": "20.12. 18:00",
+    "opponent": "Dijon"
    },
    "note": ""
   },
@@ -1341,6 +1371,12 @@
      "ts": "2026-12-20T18:00",
      "opponent": "Basket Zaragoza",
      "venue": "A"
+    },
+    {
+     "date": "27.12. 20:00",
+     "ts": "2026-12-27T20:00",
+     "opponent": "Barcelona",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1492,6 +1528,12 @@
      "ts": "2026-12-20T12:00",
      "opponent": "FMP Beograd",
      "venue": "H"
+    },
+    {
+     "date": "27.12. 17:00",
+     "ts": "2026-12-27T17:00",
+     "opponent": "Slovan Bratislava",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1662,9 +1704,18 @@
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 5,
-   "record": "7-4",
+   "rank": 3,
+   "record": "8-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "82:112",
+     "opponent": "San Pablo Burgos",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 112,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "105:75",
@@ -1700,18 +1751,18 @@
      "date": "15.11. 16:00",
      "pf": 108,
      "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "99:91",
-     "opponent": "Breogan",
-     "venue": "H",
-     "date": "08.11. 11:00",
-     "pf": 99,
-     "pa": 91
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "82:112",
+     "opponent": "San Pablo Burgos",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 112,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "105:75",
@@ -1814,21 +1865,21 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 18:00",
-     "ts": "2026-12-13T18:00",
-     "opponent": "San Pablo Burgos",
-     "venue": "A"
-    },
-    {
      "date": "20.12. 16:00",
      "ts": "2026-12-20T16:00",
      "opponent": "Bilbao",
      "venue": "A"
+    },
+    {
+     "date": "27.12. 20:00",
+     "ts": "2026-12-27T20:00",
+     "opponent": "Real Madrid",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "13.12. 18:00",
-    "opponent": "San Pablo Burgos"
+    "date": "20.12. 16:00",
+    "opponent": "Bilbao"
    },
    "note": ""
   },
@@ -1836,7 +1887,7 @@
    "name": "Zalgiris Kaunas",
    "logo": "logos/207f4b8cf1bd.png",
    "league": "LKL",
-   "league_logo": "logos/e5d4a9d7c1bb.png",
+   "league_logo": "logos/c5eddc9adb50.png",
    "rank": 1,
    "record": "13-0",
    "last5": [
@@ -2031,8 +2082,17 @@
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
    "rank": 1,
-   "record": "9-1",
+   "record": "10-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "90:78",
+     "opponent": "Udine",
+     "venue": "H",
+     "date": "13.12. 17:15",
+     "pf": 90,
+     "pa": 78
+    },
     {
      "wl": "W",
      "score": "80:100",
@@ -2068,18 +2128,18 @@
      "date": "09.11. 19:00",
      "pf": 95,
      "pa": 81
-    },
-    {
-     "wl": "L",
-     "score": "93:100",
-     "opponent": "Trieste",
-     "venue": "H",
-     "date": "02.11. 19:00",
-     "pf": 93,
-     "pa": 100
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "90:78",
+     "opponent": "Udine",
+     "venue": "H",
+     "date": "13.12. 17:15",
+     "pf": 90,
+     "pa": 78
+    },
     {
      "wl": "W",
      "score": "80:100",
@@ -2173,12 +2233,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 17:15",
-     "ts": "2026-12-13T17:15",
-     "opponent": "Udine",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 18:30",
      "ts": "2026-12-20T18:30",
      "opponent": "Reggiana",
@@ -2192,8 +2246,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 17:15",
-    "opponent": "Udine"
+    "date": "20.12. 18:30",
+    "opponent": "Reggiana"
    },
    "note": ""
   },
@@ -2201,8 +2255,8 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
-   "rank": 3,
+   "league_logo": "logos/577d84baf758.png",
+   "rank": 2,
    "record": "8-3",
    "last5": [
     {
@@ -2378,8 +2432,17 @@
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
    "rank": 3,
-   "record": "7-3",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "79:64",
+     "opponent": "Reggiana",
+     "venue": "H",
+     "date": "13.12. 11:00",
+     "pf": 79,
+     "pa": 64
+    },
     {
      "wl": "W",
      "score": "95:77",
@@ -2415,18 +2478,18 @@
      "date": "08.11. 16:00",
      "pf": 88,
      "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "82:95",
-     "opponent": "Cantu",
-     "venue": "A",
-     "date": "02.11. 19:30",
-     "pf": 95,
-     "pa": 82
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "79:64",
+     "opponent": "Reggiana",
+     "venue": "H",
+     "date": "13.12. 11:00",
+     "pf": 79,
+     "pa": 64
+    },
     {
      "wl": "W",
      "score": "95:77",
@@ -2524,6 +2587,12 @@
      "ts": "2026-12-20T15:00",
      "opponent": "Venezia",
      "venue": "A"
+    },
+    {
+     "date": "27.12. 15:00",
+     "ts": "2026-12-27T15:00",
+     "opponent": "Maxima Roma",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2536,10 +2605,19 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
-   "rank": 7,
-   "record": "6-4",
+   "league_logo": "logos/577d84baf758.png",
+   "rank": 5,
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Denizli Basket",
+     "venue": "H",
+     "date": "13.12. 15:00",
+     "pf": 76,
+     "pa": 71
+    },
     {
      "wl": "W",
      "score": "80:87",
@@ -2575,18 +2653,18 @@
      "date": "09.11. 16:00",
      "pf": 83,
      "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "93:76",
-     "opponent": "Cayirova",
-     "venue": "H",
-     "date": "02.11. 17:30",
-     "pf": 93,
-     "pa": 76
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Denizli Basket",
+     "venue": "H",
+     "date": "13.12. 15:00",
+     "pf": 76,
+     "pa": 71
+    },
     {
      "wl": "W",
      "score": "80:87",
@@ -2680,12 +2758,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 15:00",
-     "ts": "2026-12-13T15:00",
-     "opponent": "Denizli Basket",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 17:30",
      "ts": "2026-12-20T17:30",
      "opponent": "Esenler Erokspor",
@@ -2699,8 +2771,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 15:00",
-    "opponent": "Denizli Basket"
+    "date": "20.12. 17:30",
+    "opponent": "Esenler Erokspor"
    },
    "note": ""
   },
@@ -2708,7 +2780,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -2885,8 +2957,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
-   "record": "7-4",
+   "record": "8-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "91:99",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "13.12. 11:30",
+     "pf": 99,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "86:77",
@@ -2922,18 +3003,18 @@
      "date": "15.11. 18:00",
      "pf": 84,
      "pa": 98
-    },
-    {
-     "wl": "W",
-     "score": "93:98",
-     "opponent": "Forca Lleida",
-     "venue": "A",
-     "date": "07.11. 20:00",
-     "pf": 98,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "91:99",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "13.12. 11:30",
+     "pf": 99,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "86:77",
@@ -3036,12 +3117,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 11:30",
-     "ts": "2026-12-13T11:30",
-     "opponent": "Leyma Coruna",
-     "venue": "A"
-    },
-    {
      "date": "20.12. 11:30",
      "ts": "2026-12-20T11:30",
      "opponent": "MoraBanc Andorra",
@@ -3055,8 +3130,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 11:30",
-    "opponent": "Leyma Coruna"
+    "date": "20.12. 11:30",
+    "opponent": "MoraBanc Andorra"
    },
    "note": ""
   },
@@ -3065,9 +3140,18 @@
    "logo": "logos/06951b3cfab7.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 5,
-   "record": "4-3",
+   "rank": 4,
+   "record": "5-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:83",
+     "opponent": "Maccabi Ironi Ramat Gan",
+     "venue": "A",
+     "date": "13.12. 18:55",
+     "pf": 83,
+     "pa": 76
+    },
     {
      "wl": "W",
      "score": "76:91",
@@ -3103,18 +3187,18 @@
      "date": "01.11. 18:55",
      "pf": 87,
      "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "93:90",
-     "opponent": "Maccabi Rishon",
-     "venue": "A",
-     "date": "24.10. 16:25",
-     "pf": 90,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:83",
+     "opponent": "Maccabi Ironi Ramat Gan",
+     "venue": "A",
+     "date": "13.12. 18:55",
+     "pf": 83,
+     "pa": 76
+    },
     {
      "wl": "W",
      "score": "76:91",
@@ -3181,12 +3265,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 18:55",
-     "ts": "2026-12-13T18:55",
-     "opponent": "Maccabi Ironi Ramat Gan",
-     "venue": "A"
-    },
-    {
      "date": "20.12. 16:30",
      "ts": "2026-12-20T16:30",
      "opponent": "Hapoel HaEmek",
@@ -3200,8 +3278,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 18:55",
-    "opponent": "Maccabi Ironi Ramat Gan"
+    "date": "20.12. 16:30",
+    "opponent": "Hapoel HaEmek"
    },
    "note": ""
   },
@@ -3211,8 +3289,17 @@
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
    "rank": 5,
-   "record": "7-3",
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "89:108",
+     "opponent": "Paris",
+     "venue": "H",
+     "date": "13.12. 18:00",
+     "pf": 89,
+     "pa": 108
+    },
     {
      "wl": "W",
      "score": "87:90",
@@ -3248,18 +3335,18 @@
      "date": "07.11. 19:30",
      "pf": 106,
      "pa": 97
-    },
-    {
-     "wl": "L",
-     "score": "99:94",
-     "opponent": "Saint Quentin",
-     "venue": "A",
-     "date": "01.11. 15:30",
-     "pf": 94,
-     "pa": 99
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "89:108",
+     "opponent": "Paris",
+     "venue": "H",
+     "date": "13.12. 18:00",
+     "pf": 89,
+     "pa": 108
+    },
     {
      "wl": "W",
      "score": "87:90",
@@ -3353,12 +3440,6 @@
    ],
    "fixtures": [
     {
-     "date": "13.12. 18:00",
-     "ts": "2026-12-13T18:00",
-     "opponent": "Paris",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 15:30",
      "ts": "2026-12-20T15:30",
      "opponent": "Nanterre",
@@ -3372,8 +3453,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 18:00",
-    "opponent": "Paris"
+    "date": "20.12. 15:30",
+    "opponent": "Nanterre"
    },
    "note": ""
   }
