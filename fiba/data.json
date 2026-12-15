@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-15 00:27",
+ "updated": "2026-12-15 18:12",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -161,6 +161,12 @@
      "ts": "2026-12-26T15:30",
      "opponent": "Ulm",
      "venue": "A"
+    },
+    {
+     "date": "29.12. 17:30",
+     "ts": "2026-12-29T17:30",
+     "opponent": "Syntainics MBC",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1054,6 +1060,12 @@
      "ts": "2026-12-27T10:00",
      "opponent": "Black Fortress",
      "venue": "A"
+    },
+    {
+     "date": "29.12. 12:00",
+     "ts": "2026-12-29T12:00",
+     "opponent": "Iverioni",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1398,7 +1410,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 8,
    "record": "7-5",
    "last5": [
@@ -3400,6 +3412,12 @@
      "ts": "2026-12-27T17:00",
      "opponent": "Apoel BC",
      "venue": "H"
+    },
+    {
+     "date": "29.12. 17:00",
+     "ts": "2026-12-29T17:00",
+     "opponent": "AEL",
+     "venue": "A"
     }
    ],
    "next": {
@@ -4568,6 +4586,12 @@
      "ts": "2026-12-27T17:00",
      "opponent": "Morphou",
      "venue": "H"
+    },
+    {
+     "date": "29.12. 17:00",
+     "ts": "2026-12-29T17:00",
+     "opponent": "Anorthosis",
+     "venue": "A"
     }
    ],
    "next": {
@@ -4923,14 +4947,14 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 16:00",
-     "ts": "2026-12-19T16:00",
+     "date": "20.12. 16:00",
+     "ts": "2026-12-20T16:00",
      "opponent": "Kozuv",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "19.12. 16:00",
+    "date": "20.12. 16:00",
     "opponent": "Kozuv"
    },
    "note": ""
@@ -7583,6 +7607,12 @@
      "ts": "2026-12-20T16:00",
      "opponent": "Botev 2012",
      "venue": "A"
+    },
+    {
+     "date": "29.12. 16:00",
+     "ts": "2026-12-29T16:00",
+     "opponent": "Levski",
+     "venue": "H"
     }
    ],
    "next": {

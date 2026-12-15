@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-14 23:54",
+ "updated": "2026-12-15 17:40",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -903,8 +903,8 @@
      "venue": "A"
     },
     {
-     "date": "27.12. 17:00",
-     "ts": "2026-12-27T17:00",
+     "date": "27.12. 12:00",
+     "ts": "2026-12-27T12:00",
      "opponent": "KK Krka Novo mesto",
      "venue": "A"
     }
@@ -2132,7 +2132,7 @@
    "name": "Murcia",
    "logo": "logos/7e9a6e57e78b.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 9,
    "record": "6-6",
    "last5": [
@@ -2666,7 +2666,7 @@
    "name": "Unicaja",
    "logo": "logos/13f74fd364a6.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 11,
    "record": "5-7",
    "last5": [
@@ -4120,7 +4120,7 @@
    "name": "Bilbao",
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 6,
    "record": "8-4",
    "last5": [
@@ -4880,7 +4880,7 @@
    "name": "Joventut Badalona",
    "logo": "logos/c9120d2409c8.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 14,
    "record": "4-8",
    "last5": [
