@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-14 03:23",
+ "updated": "2026-12-15 00:22",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -339,7 +339,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -2255,7 +2255,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "8-3",
    "last5": [
@@ -2605,7 +2605,7 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 5,
    "record": "7-4",
    "last5": [
@@ -2943,6 +2943,12 @@
      "ts": "2026-12-26T14:00",
      "opponent": "Phoenix Hagen",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 19:00",
+     "ts": "2026-12-28T19:00",
+     "opponent": "Ludwigsburg",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3450,6 +3456,12 @@
      "ts": "2026-12-26T19:30",
      "opponent": "Dijon",
      "venue": "H"
+    },
+    {
+     "date": "28.12. 17:30",
+     "ts": "2026-12-28T17:30",
+     "opponent": "Chalon/Saone",
+     "venue": "A"
     }
    ],
    "next": {

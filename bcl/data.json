@@ -1,7 +1,7 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-14 02:56",
- "comp_logo": "logos/736a7e173080.png",
+ "updated": "2026-12-14 23:54",
+ "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
    "name": "Rytas",
@@ -213,7 +213,7 @@
    "name": "Trabzonspor",
    "logo": "logos/d3bb36600b97.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 13,
    "record": "4-7",
    "last5": [
@@ -919,7 +919,7 @@
    "name": "Galatasaray",
    "logo": "logos/777e971c1e5c.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 7,
    "record": "6-5",
    "last5": [
@@ -1094,7 +1094,7 @@
    "name": "Legia",
    "logo": "logos/b3e78bcc47c2.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 11,
    "record": "5-5",
    "last5": [
@@ -1610,6 +1610,12 @@
      "ts": "2026-12-18T16:30",
      "opponent": "Honka",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 16:30",
+     "ts": "2026-12-28T16:30",
+     "opponent": "KTP Kotka Basket",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3958,9 +3964,18 @@
    "logo": "logos/2844daeea498.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 9,
-   "record": "3-5",
+   "rank": 8,
+   "record": "4-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "87:94",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "A",
+     "date": "14.12. 18:15",
+     "pf": 94,
+     "pa": 87
+    },
     {
      "wl": "W",
      "score": "79:98",
@@ -3996,18 +4011,18 @@
      "date": "06.11. 11:00",
      "pf": 101,
      "pa": 110
-    },
-    {
-     "wl": "L",
-     "score": "70:78",
-     "opponent": "Maccabi Rishon",
-     "venue": "H",
-     "date": "02.11. 18:15",
-     "pf": 70,
-     "pa": 78
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "87:94",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "A",
+     "date": "14.12. 18:15",
+     "pf": 94,
+     "pa": 87
+    },
     {
      "wl": "W",
      "score": "79:98",
@@ -4083,21 +4098,21 @@
    ],
    "fixtures": [
     {
-     "date": "14.12. 18:15",
-     "ts": "2026-12-14T18:15",
-     "opponent": "Ironi Kiryat Ata",
-     "venue": "A"
-    },
-    {
      "date": "18.12. 11:00",
      "ts": "2026-12-18T11:00",
      "opponent": "Maccabi Ashdod",
      "venue": "H"
+    },
+    {
+     "date": "28.12. 17:55",
+     "ts": "2026-12-28T17:55",
+     "opponent": "Bnei Herzliya",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "14.12. 18:15",
-    "opponent": "Ironi Kiryat Ata"
+    "date": "18.12. 11:00",
+    "opponent": "Maccabi Ashdod"
    },
    "note": ""
   },
@@ -4638,8 +4653,17 @@
    "league": "NBL",
    "league_logo": "logos/d187bee6c341.png",
    "rank": 1,
-   "record": "15-1",
+   "record": "15-2",
    "last5": [
+    {
+     "wl": "L",
+     "score": "92:97",
+     "opponent": "NH Ostrava",
+     "venue": "H",
+     "date": "14.12. 17:00",
+     "pf": 92,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "95:53",
@@ -4675,18 +4699,18 @@
      "date": "15.11. 11:00",
      "pf": 97,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "114:82",
-     "opponent": "Plzen",
-     "venue": "H",
-     "date": "06.11. 17:00",
-     "pf": 114,
-     "pa": 82
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "92:97",
+     "opponent": "NH Ostrava",
+     "venue": "H",
+     "date": "14.12. 17:00",
+     "pf": 92,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "95:53",
@@ -4834,12 +4858,6 @@
    ],
    "fixtures": [
     {
-     "date": "14.12. 17:00",
-     "ts": "2026-12-14T17:00",
-     "opponent": "NH Ostrava",
-     "venue": "H"
-    },
-    {
      "date": "19.12. 16:30",
      "ts": "2026-12-19T16:30",
      "opponent": "Pardubice",
@@ -4853,8 +4871,8 @@
     }
    ],
    "next": {
-    "date": "14.12. 17:00",
-    "opponent": "NH Ostrava"
+    "date": "19.12. 16:30",
+    "opponent": "Pardubice"
    },
    "note": ""
   },
@@ -5382,7 +5400,7 @@
    "logo": "logos/09e78b0bda6d.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 11,
+   "rank": 12,
    "record": "3-6",
    "last5": [
     {
@@ -5520,6 +5538,12 @@
      "ts": "2026-12-21T17:45",
      "opponent": "Hapoel Beer Sheva",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 17:55",
+     "ts": "2026-12-28T17:55",
+     "opponent": "Hapoel Holon",
+     "venue": "H"
     }
    ],
    "next": {

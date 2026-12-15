@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-14 03:29",
+ "updated": "2026-12-15 00:27",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -928,7 +928,7 @@
    "logo": "logos/fd0c0922151f.png",
    "league": "Superleague",
    "league_logo": "logos/b07974095eca.png",
-   "rank": 5,
+   "rank": 6,
    "record": "5-2",
    "last5": [
     {
@@ -1066,7 +1066,7 @@
    "name": "Zielona Gora",
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 9,
    "record": "5-5",
    "last5": [
@@ -2074,6 +2074,12 @@
      "ts": "2026-12-19T16:00",
      "opponent": "Corona Brasov",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 16:00",
+     "ts": "2026-12-28T16:00",
+     "opponent": "Municipal Galati",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2086,7 +2092,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 11,
    "record": "4-7",
    "last5": [
@@ -2723,6 +2729,12 @@
      "ts": "2026-12-20T17:00",
      "opponent": "BC Steaua Bucuresti",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 16:00",
+     "ts": "2026-12-28T16:00",
+     "opponent": "Petrolul Ploiesti",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2749,9 +2761,18 @@
    "logo": "logos/9d7e8294c55f.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 5,
-   "record": "7-1",
+   "rank": 1,
+   "record": "8-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "105:83",
+     "opponent": "Shumen",
+     "venue": "H",
+     "date": "14.12. 16:00",
+     "pf": 105,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "76:90",
@@ -2787,18 +2808,18 @@
      "date": "07.11. 16:00",
      "pf": 95,
      "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "88:79",
-     "opponent": "Lok. Plovdiv",
-     "venue": "H",
-     "date": "31.10. 16:00",
-     "pf": 88,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "105:83",
+     "opponent": "Shumen",
+     "venue": "H",
+     "date": "14.12. 16:00",
+     "pf": 105,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "76:90",
@@ -2874,21 +2895,21 @@
    ],
    "fixtures": [
     {
-     "date": "14.12. 16:00",
-     "ts": "2026-12-14T16:00",
-     "opponent": "Shumen",
-     "venue": "H"
-    },
-    {
      "date": "19.12. 15:00",
      "ts": "2026-12-19T15:00",
      "opponent": "Botev Academic",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 15:00",
+     "ts": "2026-12-28T15:00",
+     "opponent": "Minyor",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "14.12. 16:00",
-    "opponent": "Shumen"
+    "date": "19.12. 15:00",
+    "opponent": "Botev Academic"
    },
    "note": ""
   },
@@ -3071,7 +3092,7 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -3907,7 +3928,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 5,
    "record": "7-3",
    "last5": [
@@ -4918,7 +4939,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 8,
    "record": "5-6",
    "last5": [
@@ -5256,6 +5277,12 @@
      "ts": "2026-12-26T17:30",
      "opponent": "Roanne",
      "venue": "A"
+    },
+    {
+     "date": "28.12. 17:30",
+     "ts": "2026-12-28T17:30",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "H"
     }
    ],
    "next": {
@@ -5838,7 +5865,7 @@
    "name": "Manchester Basketball",
    "logo": "logos/a2efec1b9ac2.png",
    "league": "SLB",
-   "league_logo": "logos/bfd4ead64284.png",
+   "league_logo": "logos/f777b3e960be.png",
    "rank": 7,
    "record": "6-8",
    "last5": [
@@ -6375,7 +6402,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 15,
    "record": "3-8",
    "last5": [
@@ -7408,6 +7435,12 @@
      "ts": "2026-12-19T16:00",
      "opponent": "Petrolul Ploiesti",
      "venue": "H"
+    },
+    {
+     "date": "28.12. 16:00",
+     "ts": "2026-12-28T16:00",
+     "opponent": "CSM Targu Mures",
+     "venue": "H"
     }
    ],
    "next": {
@@ -7421,7 +7454,7 @@
    "logo": "logos/c81d0ffece92.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 3,
+   "rank": 4,
    "record": "7-1",
    "last5": [
     {
