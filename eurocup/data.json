@@ -1,7 +1,7 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-16 08:34",
- "comp_logo": "logos/06da6f1249f0.png",
+ "updated": "2026-12-16 20:55",
+ "comp_logo": "logos/1eded2c92fe0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
@@ -327,199 +327,6 @@
    "note": ""
   },
   {
-   "name": "Rigas Zelli",
-   "logo": "logos/451119735746.png",
-   "league": "Lat-EST lyga",
-   "league_logo": "logos/f6b309e7508d.png",
-   "rank": 1,
-   "record": "13-0",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "117:84",
-     "opponent": "Ventspils",
-     "venue": "H",
-     "date": "12.12. 17:00",
-     "pf": 117,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "75:71",
-     "opponent": "VEF Riga",
-     "venue": "H",
-     "date": "06.12. 16:00",
-     "pf": 75,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "77:58",
-     "opponent": "Parnu",
-     "venue": "H",
-     "date": "02.12. 17:00",
-     "pf": 77,
-     "pa": 58
-    },
-    {
-     "wl": "W",
-     "score": "67:64",
-     "opponent": "Valmiera Glass Via",
-     "venue": "H",
-     "date": "21.11. 16:00",
-     "pf": 67,
-     "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "93:72",
-     "opponent": "Viimsi",
-     "venue": "H",
-     "date": "14.11. 15:00",
-     "pf": 93,
-     "pa": 72
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "117:84",
-     "opponent": "Ventspils",
-     "venue": "H",
-     "date": "12.12. 17:00",
-     "pf": 117,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "75:71",
-     "opponent": "VEF Riga",
-     "venue": "H",
-     "date": "06.12. 16:00",
-     "pf": 75,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "77:58",
-     "opponent": "Parnu",
-     "venue": "H",
-     "date": "02.12. 17:00",
-     "pf": 77,
-     "pa": 58
-    },
-    {
-     "wl": "W",
-     "score": "67:64",
-     "opponent": "Valmiera Glass Via",
-     "venue": "H",
-     "date": "21.11. 16:00",
-     "pf": 67,
-     "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "93:72",
-     "opponent": "Viimsi",
-     "venue": "H",
-     "date": "14.11. 15:00",
-     "pf": 93,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "92:66",
-     "opponent": "Tal Tech",
-     "venue": "H",
-     "date": "07.11. 17:00",
-     "pf": 92,
-     "pa": 66
-    },
-    {
-     "wl": "W",
-     "score": "87:93",
-     "opponent": "BC Kalev",
-     "venue": "A",
-     "date": "31.10. 16:00",
-     "pf": 93,
-     "pa": 87
-    },
-    {
-     "wl": "W",
-     "score": "103:70",
-     "opponent": "Keila KK",
-     "venue": "H",
-     "date": "24.10. 12:00",
-     "pf": 103,
-     "pa": 70
-    },
-    {
-     "wl": "W",
-     "score": "85:69",
-     "opponent": "BK Liepaja",
-     "venue": "H",
-     "date": "17.10. 15:00",
-     "pf": 85,
-     "pa": 69
-    },
-    {
-     "wl": "W",
-     "score": "74:94",
-     "opponent": "Tartu Ulikool",
-     "venue": "A",
-     "date": "09.10. 16:00",
-     "pf": 94,
-     "pa": 74
-    },
-    {
-     "wl": "W",
-     "score": "110:85",
-     "opponent": "BK Ogre",
-     "venue": "H",
-     "date": "03.10. 15:00",
-     "pf": 110,
-     "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "73:79",
-     "opponent": "Tal Tech",
-     "venue": "A",
-     "date": "26.09. 14:00",
-     "pf": 79,
-     "pa": 73
-    },
-    {
-     "wl": "W",
-     "score": "71:94",
-     "opponent": "Keila Coolbet",
-     "venue": "A",
-     "date": "25.09. 16:30",
-     "pf": 94,
-     "pa": 71
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "18.12. 17:00",
-     "ts": "2026-12-18T17:00",
-     "opponent": "BK Ogre",
-     "venue": "A"
-    },
-    {
-     "date": "26.12. 15:00",
-     "ts": "2026-12-26T15:00",
-     "opponent": "Tartu Ulikool",
-     "venue": "H"
-    }
-   ],
-   "next": {
-    "date": "18.12. 17:00",
-    "opponent": "BK Ogre"
-   },
-   "note": ""
-  },
-  {
    "name": "Le Mans",
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
@@ -697,6 +504,163 @@
    "next": {
     "date": "17.12. 19:00",
     "opponent": "Nanterre"
+   },
+   "note": ""
+  },
+  {
+   "name": "Cedevita Olimpija",
+   "logo": "logos/033e24fd5a8f.png",
+   "league": "Adrijos lyga",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 4,
+   "record": "6-3",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "78:77",
+     "opponent": "Crvena Zvezda Meridianbet",
+     "venue": "H",
+     "date": "06.12. 16:00",
+     "pf": 78,
+     "pa": 77
+    },
+    {
+     "wl": "W",
+     "score": "77:61",
+     "opponent": "Slovan Bratislava",
+     "venue": "H",
+     "date": "21.11. 16:30",
+     "pf": 77,
+     "pa": 61
+    },
+    {
+     "wl": "L",
+     "score": "94:83",
+     "opponent": "Crvena Zvezda Meridianbet",
+     "venue": "A",
+     "date": "15.11. 17:30",
+     "pf": 83,
+     "pa": 94
+    },
+    {
+     "wl": "W",
+     "score": "71:85",
+     "opponent": "Borac Mozzart",
+     "venue": "A",
+     "date": "07.11. 16:00",
+     "pf": 85,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "96:87",
+     "opponent": "FMP Beograd",
+     "venue": "H",
+     "date": "31.10. 16:00",
+     "pf": 96,
+     "pa": 87
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "78:77",
+     "opponent": "Crvena Zvezda Meridianbet",
+     "venue": "H",
+     "date": "06.12. 16:00",
+     "pf": 78,
+     "pa": 77
+    },
+    {
+     "wl": "W",
+     "score": "77:61",
+     "opponent": "Slovan Bratislava",
+     "venue": "H",
+     "date": "21.11. 16:30",
+     "pf": 77,
+     "pa": 61
+    },
+    {
+     "wl": "L",
+     "score": "94:83",
+     "opponent": "Crvena Zvezda Meridianbet",
+     "venue": "A",
+     "date": "15.11. 17:30",
+     "pf": 83,
+     "pa": 94
+    },
+    {
+     "wl": "W",
+     "score": "71:85",
+     "opponent": "Borac Mozzart",
+     "venue": "A",
+     "date": "07.11. 16:00",
+     "pf": 85,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "96:87",
+     "opponent": "FMP Beograd",
+     "venue": "H",
+     "date": "31.10. 16:00",
+     "pf": 96,
+     "pa": 87
+    },
+    {
+     "wl": "L",
+     "score": "81:95",
+     "opponent": "Buducnost",
+     "venue": "H",
+     "date": "24.10. 15:00",
+     "pf": 81,
+     "pa": 95
+    },
+    {
+     "wl": "W",
+     "score": "81:93",
+     "opponent": "Igokea",
+     "venue": "A",
+     "date": "17.10. 17:00",
+     "pf": 93,
+     "pa": 81
+    },
+    {
+     "wl": "L",
+     "score": "70:69",
+     "opponent": "Siroki Brijeg",
+     "venue": "A",
+     "date": "10.10. 19:00",
+     "pf": 69,
+     "pa": 70
+    },
+    {
+     "wl": "W",
+     "score": "89:76",
+     "opponent": "Cibona",
+     "venue": "H",
+     "date": "03.10. 15:00",
+     "pf": 89,
+     "pa": 76
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "19.12. 18:00",
+     "ts": "2026-12-19T18:00",
+     "opponent": "KK Krka Novo mesto",
+     "venue": "A"
+    },
+    {
+     "date": "27.12. 18:00",
+     "ts": "2026-12-27T18:00",
+     "opponent": "Siroki Brijeg",
+     "venue": "H"
+    }
+   ],
+   "next": {
+    "date": "19.12. 18:00",
+    "opponent": "KK Krka Novo mesto"
    },
    "note": ""
   },
@@ -1051,159 +1015,195 @@
    "note": ""
   },
   {
-   "name": "Cedevita Olimpija",
-   "logo": "logos/033e24fd5a8f.png",
-   "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
-   "rank": 4,
-   "record": "6-3",
+   "name": "Rigas Zelli",
+   "logo": "logos/451119735746.png",
+   "league": "Lat-EST lyga",
+   "league_logo": "logos/f6b309e7508d.png",
+   "rank": 1,
+   "record": "13-0",
    "last5": [
     {
      "wl": "W",
-     "score": "78:77",
-     "opponent": "Crvena Zvezda Meridianbet",
+     "score": "117:84",
+     "opponent": "Ventspils",
+     "venue": "H",
+     "date": "12.12. 17:00",
+     "pf": 117,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "75:71",
+     "opponent": "VEF Riga",
      "venue": "H",
      "date": "06.12. 16:00",
-     "pf": 78,
-     "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "77:61",
-     "opponent": "Slovan Bratislava",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 77,
-     "pa": 61
-    },
-    {
-     "wl": "L",
-     "score": "94:83",
-     "opponent": "Crvena Zvezda Meridianbet",
-     "venue": "A",
-     "date": "15.11. 17:30",
-     "pf": 83,
-     "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "71:85",
-     "opponent": "Borac Mozzart",
-     "venue": "A",
-     "date": "07.11. 16:00",
-     "pf": 85,
+     "pf": 75,
      "pa": 71
     },
     {
      "wl": "W",
-     "score": "96:87",
-     "opponent": "FMP Beograd",
+     "score": "77:58",
+     "opponent": "Parnu",
      "venue": "H",
-     "date": "31.10. 16:00",
-     "pf": 96,
-     "pa": 87
+     "date": "02.12. 17:00",
+     "pf": 77,
+     "pa": 58
+    },
+    {
+     "wl": "W",
+     "score": "67:64",
+     "opponent": "Valmiera Glass Via",
+     "venue": "H",
+     "date": "21.11. 16:00",
+     "pf": 67,
+     "pa": 64
+    },
+    {
+     "wl": "W",
+     "score": "93:72",
+     "opponent": "Viimsi",
+     "venue": "H",
+     "date": "14.11. 15:00",
+     "pf": 93,
+     "pa": 72
     }
    ],
    "games": [
     {
      "wl": "W",
-     "score": "78:77",
-     "opponent": "Crvena Zvezda Meridianbet",
+     "score": "117:84",
+     "opponent": "Ventspils",
+     "venue": "H",
+     "date": "12.12. 17:00",
+     "pf": 117,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "75:71",
+     "opponent": "VEF Riga",
      "venue": "H",
      "date": "06.12. 16:00",
-     "pf": 78,
-     "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "77:61",
-     "opponent": "Slovan Bratislava",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 77,
-     "pa": 61
-    },
-    {
-     "wl": "L",
-     "score": "94:83",
-     "opponent": "Crvena Zvezda Meridianbet",
-     "venue": "A",
-     "date": "15.11. 17:30",
-     "pf": 83,
-     "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "71:85",
-     "opponent": "Borac Mozzart",
-     "venue": "A",
-     "date": "07.11. 16:00",
-     "pf": 85,
+     "pf": 75,
      "pa": 71
     },
     {
      "wl": "W",
-     "score": "96:87",
-     "opponent": "FMP Beograd",
+     "score": "77:58",
+     "opponent": "Parnu",
      "venue": "H",
-     "date": "31.10. 16:00",
-     "pf": 96,
-     "pa": 87
-    },
-    {
-     "wl": "L",
-     "score": "81:95",
-     "opponent": "Buducnost",
-     "venue": "H",
-     "date": "24.10. 15:00",
-     "pf": 81,
-     "pa": 95
+     "date": "02.12. 17:00",
+     "pf": 77,
+     "pa": 58
     },
     {
      "wl": "W",
-     "score": "81:93",
-     "opponent": "Igokea",
-     "venue": "A",
-     "date": "17.10. 17:00",
-     "pf": 93,
-     "pa": 81
+     "score": "67:64",
+     "opponent": "Valmiera Glass Via",
+     "venue": "H",
+     "date": "21.11. 16:00",
+     "pf": 67,
+     "pa": 64
     },
     {
-     "wl": "L",
-     "score": "70:69",
-     "opponent": "Siroki Brijeg",
+     "wl": "W",
+     "score": "93:72",
+     "opponent": "Viimsi",
+     "venue": "H",
+     "date": "14.11. 15:00",
+     "pf": 93,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "92:66",
+     "opponent": "Tal Tech",
+     "venue": "H",
+     "date": "07.11. 17:00",
+     "pf": 92,
+     "pa": 66
+    },
+    {
+     "wl": "W",
+     "score": "87:93",
+     "opponent": "BC Kalev",
      "venue": "A",
-     "date": "10.10. 19:00",
-     "pf": 69,
+     "date": "31.10. 16:00",
+     "pf": 93,
+     "pa": 87
+    },
+    {
+     "wl": "W",
+     "score": "103:70",
+     "opponent": "Keila KK",
+     "venue": "H",
+     "date": "24.10. 12:00",
+     "pf": 103,
      "pa": 70
     },
     {
      "wl": "W",
-     "score": "89:76",
-     "opponent": "Cibona",
+     "score": "85:69",
+     "opponent": "BK Liepaja",
+     "venue": "H",
+     "date": "17.10. 15:00",
+     "pf": 85,
+     "pa": 69
+    },
+    {
+     "wl": "W",
+     "score": "74:94",
+     "opponent": "Tartu Ulikool",
+     "venue": "A",
+     "date": "09.10. 16:00",
+     "pf": 94,
+     "pa": 74
+    },
+    {
+     "wl": "W",
+     "score": "110:85",
+     "opponent": "BK Ogre",
      "venue": "H",
      "date": "03.10. 15:00",
-     "pf": 89,
-     "pa": 76
+     "pf": 110,
+     "pa": 85
+    },
+    {
+     "wl": "W",
+     "score": "73:79",
+     "opponent": "Tal Tech",
+     "venue": "A",
+     "date": "26.09. 14:00",
+     "pf": 79,
+     "pa": 73
+    },
+    {
+     "wl": "W",
+     "score": "71:94",
+     "opponent": "Keila Coolbet",
+     "venue": "A",
+     "date": "25.09. 16:30",
+     "pf": 94,
+     "pa": 71
     }
    ],
    "fixtures": [
     {
-     "date": "19.12. 18:00",
-     "ts": "2026-12-19T18:00",
-     "opponent": "KK Krka Novo mesto",
+     "date": "18.12. 17:00",
+     "ts": "2026-12-18T17:00",
+     "opponent": "BK Ogre",
      "venue": "A"
     },
     {
-     "date": "27.12. 18:00",
-     "ts": "2026-12-27T18:00",
-     "opponent": "Siroki Brijeg",
+     "date": "26.12. 15:00",
+     "ts": "2026-12-26T15:00",
+     "opponent": "Tartu Ulikool",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "19.12. 18:00",
-    "opponent": "KK Krka Novo mesto"
+    "date": "18.12. 17:00",
+    "opponent": "BK Ogre"
    },
    "note": ""
   },
@@ -1576,6 +1576,181 @@
    "note": ""
   },
   {
+   "name": "Venezia",
+   "logo": "logos/47266ad33e87.png",
+   "league": "Lega A",
+   "league_logo": "logos/a535f34abeaf.png",
+   "rank": 7,
+   "record": "6-5",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "97:94",
+     "opponent": "Scafati",
+     "venue": "A",
+     "date": "12.12. 19:45",
+     "pf": 94,
+     "pa": 97
+    },
+    {
+     "wl": "W",
+     "score": "92:73",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "05.12. 18:30",
+     "pf": 92,
+     "pa": 73
+    },
+    {
+     "wl": "L",
+     "score": "96:71",
+     "opponent": "Varese",
+     "venue": "A",
+     "date": "22.11. 18:00",
+     "pf": 71,
+     "pa": 96
+    },
+    {
+     "wl": "W",
+     "score": "88:81",
+     "opponent": "Maxima Roma",
+     "venue": "H",
+     "date": "15.11. 17:00",
+     "pf": 88,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "78:83",
+     "opponent": "Reggiana",
+     "venue": "A",
+     "date": "07.11. 19:00",
+     "pf": 83,
+     "pa": 78
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "97:94",
+     "opponent": "Scafati",
+     "venue": "A",
+     "date": "12.12. 19:45",
+     "pf": 94,
+     "pa": 97
+    },
+    {
+     "wl": "W",
+     "score": "92:73",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "05.12. 18:30",
+     "pf": 92,
+     "pa": 73
+    },
+    {
+     "wl": "L",
+     "score": "96:71",
+     "opponent": "Varese",
+     "venue": "A",
+     "date": "22.11. 18:00",
+     "pf": 71,
+     "pa": 96
+    },
+    {
+     "wl": "W",
+     "score": "88:81",
+     "opponent": "Maxima Roma",
+     "venue": "H",
+     "date": "15.11. 17:00",
+     "pf": 88,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "78:83",
+     "opponent": "Reggiana",
+     "venue": "A",
+     "date": "07.11. 19:00",
+     "pf": 83,
+     "pa": 78
+    },
+    {
+     "wl": "L",
+     "score": "99:81",
+     "opponent": "Basket Napoli",
+     "venue": "A",
+     "date": "01.11. 11:00",
+     "pf": 81,
+     "pa": 99
+    },
+    {
+     "wl": "L",
+     "score": "89:97",
+     "opponent": "Treviso",
+     "venue": "H",
+     "date": "25.10. 17:00",
+     "pf": 89,
+     "pa": 97
+    },
+    {
+     "wl": "W",
+     "score": "98:104",
+     "opponent": "BC Roma",
+     "venue": "A",
+     "date": "17.10. 14:00",
+     "pf": 104,
+     "pa": 98
+    },
+    {
+     "wl": "L",
+     "score": "86:93",
+     "opponent": "Virtus Bologna",
+     "venue": "H",
+     "date": "11.10. 17:00",
+     "pf": 86,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "82:87",
+     "opponent": "Trieste",
+     "venue": "A",
+     "date": "04.10. 15:30",
+     "pf": 87,
+     "pa": 82
+    },
+    {
+     "wl": "W",
+     "score": "85:73",
+     "opponent": "Cantu",
+     "venue": "H",
+     "date": "26.09. 18:00",
+     "pf": 85,
+     "pa": 73
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "20.12. 15:00",
+     "ts": "2026-12-20T15:00",
+     "opponent": "Olimpia Milano",
+     "venue": "H"
+    },
+    {
+     "date": "26.12. 19:30",
+     "ts": "2026-12-26T19:30",
+     "opponent": "Verona",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "20.12. 15:00",
+    "opponent": "Olimpia Milano"
+   },
+   "note": ""
+  },
+  {
    "name": "London Lions",
    "logo": "logos/4fd864cb00b2.png",
    "league": "SLB",
@@ -1774,181 +1949,6 @@
    "next": {
     "date": "18.12. 19:30",
     "opponent": "Manchester Basketball"
-   },
-   "note": ""
-  },
-  {
-   "name": "Venezia",
-   "logo": "logos/47266ad33e87.png",
-   "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
-   "rank": 7,
-   "record": "6-5",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "97:94",
-     "opponent": "Scafati",
-     "venue": "A",
-     "date": "12.12. 19:45",
-     "pf": 94,
-     "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "92:73",
-     "opponent": "Tortona",
-     "venue": "H",
-     "date": "05.12. 18:30",
-     "pf": 92,
-     "pa": 73
-    },
-    {
-     "wl": "L",
-     "score": "96:71",
-     "opponent": "Varese",
-     "venue": "A",
-     "date": "22.11. 18:00",
-     "pf": 71,
-     "pa": 96
-    },
-    {
-     "wl": "W",
-     "score": "88:81",
-     "opponent": "Maxima Roma",
-     "venue": "H",
-     "date": "15.11. 17:00",
-     "pf": 88,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "78:83",
-     "opponent": "Reggiana",
-     "venue": "A",
-     "date": "07.11. 19:00",
-     "pf": 83,
-     "pa": 78
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "97:94",
-     "opponent": "Scafati",
-     "venue": "A",
-     "date": "12.12. 19:45",
-     "pf": 94,
-     "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "92:73",
-     "opponent": "Tortona",
-     "venue": "H",
-     "date": "05.12. 18:30",
-     "pf": 92,
-     "pa": 73
-    },
-    {
-     "wl": "L",
-     "score": "96:71",
-     "opponent": "Varese",
-     "venue": "A",
-     "date": "22.11. 18:00",
-     "pf": 71,
-     "pa": 96
-    },
-    {
-     "wl": "W",
-     "score": "88:81",
-     "opponent": "Maxima Roma",
-     "venue": "H",
-     "date": "15.11. 17:00",
-     "pf": 88,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "78:83",
-     "opponent": "Reggiana",
-     "venue": "A",
-     "date": "07.11. 19:00",
-     "pf": 83,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "99:81",
-     "opponent": "Basket Napoli",
-     "venue": "A",
-     "date": "01.11. 11:00",
-     "pf": 81,
-     "pa": 99
-    },
-    {
-     "wl": "L",
-     "score": "89:97",
-     "opponent": "Treviso",
-     "venue": "H",
-     "date": "25.10. 17:00",
-     "pf": 89,
-     "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "98:104",
-     "opponent": "BC Roma",
-     "venue": "A",
-     "date": "17.10. 14:00",
-     "pf": 104,
-     "pa": 98
-    },
-    {
-     "wl": "L",
-     "score": "86:93",
-     "opponent": "Virtus Bologna",
-     "venue": "H",
-     "date": "11.10. 17:00",
-     "pf": 86,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "82:87",
-     "opponent": "Trieste",
-     "venue": "A",
-     "date": "04.10. 15:30",
-     "pf": 87,
-     "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "85:73",
-     "opponent": "Cantu",
-     "venue": "H",
-     "date": "26.09. 18:00",
-     "pf": 85,
-     "pa": 73
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "20.12. 15:00",
-     "ts": "2026-12-20T15:00",
-     "opponent": "Olimpia Milano",
-     "venue": "H"
-    },
-    {
-     "date": "26.12. 19:30",
-     "ts": "2026-12-26T19:30",
-     "opponent": "Verona",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "20.12. 15:00",
-    "opponent": "Olimpia Milano"
    },
    "note": ""
   },
@@ -2290,6 +2290,163 @@
    "next": {
     "date": "20.12. 14:00",
     "opponent": "Bonn"
+   },
+   "note": ""
+  },
+  {
+   "name": "Cluj-Napoca",
+   "logo": "logos/f7d62c645121.png",
+   "league": "Adrijos lyga",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 7,
+   "record": "3-6",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "101:100",
+     "opponent": "KK Bosna",
+     "venue": "A",
+     "date": "06.12. 19:00",
+     "pf": 100,
+     "pa": 101
+    },
+    {
+     "wl": "L",
+     "score": "75:81",
+     "opponent": "Zadar",
+     "venue": "H",
+     "date": "22.11. 15:30",
+     "pf": 75,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "77:71",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "H",
+     "date": "14.11. 11:00",
+     "pf": 77,
+     "pa": 71
+    },
+    {
+     "wl": "L",
+     "score": "91:93",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "08.11. 10:00",
+     "pf": 91,
+     "pa": 93
+    },
+    {
+     "wl": "L",
+     "score": "97:77",
+     "opponent": "Partizan Mozzart Bet",
+     "venue": "A",
+     "date": "02.11. 12:00",
+     "pf": 77,
+     "pa": 97
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "101:100",
+     "opponent": "KK Bosna",
+     "venue": "A",
+     "date": "06.12. 19:00",
+     "pf": 100,
+     "pa": 101
+    },
+    {
+     "wl": "L",
+     "score": "75:81",
+     "opponent": "Zadar",
+     "venue": "H",
+     "date": "22.11. 15:30",
+     "pf": 75,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "77:71",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "H",
+     "date": "14.11. 11:00",
+     "pf": 77,
+     "pa": 71
+    },
+    {
+     "wl": "L",
+     "score": "91:93",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "08.11. 10:00",
+     "pf": 91,
+     "pa": 93
+    },
+    {
+     "wl": "L",
+     "score": "97:77",
+     "opponent": "Partizan Mozzart Bet",
+     "venue": "A",
+     "date": "02.11. 12:00",
+     "pf": 77,
+     "pa": 97
+    },
+    {
+     "wl": "W",
+     "score": "100:78",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "23.10. 15:00",
+     "pf": 100,
+     "pa": 78
+    },
+    {
+     "wl": "L",
+     "score": "89:75",
+     "opponent": "Spartak Subotica",
+     "venue": "A",
+     "date": "18.10. 17:30",
+     "pf": 75,
+     "pa": 89
+    },
+    {
+     "wl": "L",
+     "score": "85:92",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "11.10. 10:00",
+     "pf": 85,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "84:95",
+     "opponent": "Vienna Basket",
+     "venue": "A",
+     "date": "03.10. 15:00",
+     "pf": 95,
+     "pa": 84
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "20.12. 16:00",
+     "ts": "2026-12-20T16:00",
+     "opponent": "Zadar",
+     "venue": "A"
+    },
+    {
+     "date": "26.12. 15:00",
+     "ts": "2026-12-26T15:00",
+     "opponent": "Partizan Mozzart Bet",
+     "venue": "H"
+    }
+   ],
+   "next": {
+    "date": "20.12. 16:00",
+    "opponent": "Zadar"
    },
    "note": ""
   },
@@ -2658,163 +2815,6 @@
    "next": {
     "date": "19.12. 17:10",
     "opponent": "Juventus"
-   },
-   "note": ""
-  },
-  {
-   "name": "Cluj-Napoca",
-   "logo": "logos/f7d62c645121.png",
-   "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
-   "rank": 7,
-   "record": "3-6",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "101:100",
-     "opponent": "KK Bosna",
-     "venue": "A",
-     "date": "06.12. 19:00",
-     "pf": 100,
-     "pa": 101
-    },
-    {
-     "wl": "L",
-     "score": "75:81",
-     "opponent": "Zadar",
-     "venue": "H",
-     "date": "22.11. 15:30",
-     "pf": 75,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "77:71",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "H",
-     "date": "14.11. 11:00",
-     "pf": 77,
-     "pa": 71
-    },
-    {
-     "wl": "L",
-     "score": "91:93",
-     "opponent": "KK Bosna",
-     "venue": "H",
-     "date": "08.11. 10:00",
-     "pf": 91,
-     "pa": 93
-    },
-    {
-     "wl": "L",
-     "score": "97:77",
-     "opponent": "Partizan Mozzart Bet",
-     "venue": "A",
-     "date": "02.11. 12:00",
-     "pf": 77,
-     "pa": 97
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "101:100",
-     "opponent": "KK Bosna",
-     "venue": "A",
-     "date": "06.12. 19:00",
-     "pf": 100,
-     "pa": 101
-    },
-    {
-     "wl": "L",
-     "score": "75:81",
-     "opponent": "Zadar",
-     "venue": "H",
-     "date": "22.11. 15:30",
-     "pf": 75,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "77:71",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "H",
-     "date": "14.11. 11:00",
-     "pf": 77,
-     "pa": 71
-    },
-    {
-     "wl": "L",
-     "score": "91:93",
-     "opponent": "KK Bosna",
-     "venue": "H",
-     "date": "08.11. 10:00",
-     "pf": 91,
-     "pa": 93
-    },
-    {
-     "wl": "L",
-     "score": "97:77",
-     "opponent": "Partizan Mozzart Bet",
-     "venue": "A",
-     "date": "02.11. 12:00",
-     "pf": 77,
-     "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "100:78",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "23.10. 15:00",
-     "pf": 100,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "89:75",
-     "opponent": "Spartak Subotica",
-     "venue": "A",
-     "date": "18.10. 17:30",
-     "pf": 75,
-     "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "85:92",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "11.10. 10:00",
-     "pf": 85,
-     "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "84:95",
-     "opponent": "Vienna Basket",
-     "venue": "A",
-     "date": "03.10. 15:00",
-     "pf": 95,
-     "pa": 84
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "20.12. 16:00",
-     "ts": "2026-12-20T16:00",
-     "opponent": "Zadar",
-     "venue": "A"
-    },
-    {
-     "date": "26.12. 15:00",
-     "ts": "2026-12-26T15:00",
-     "opponent": "Partizan Mozzart Bet",
-     "venue": "H"
-    }
-   ],
-   "next": {
-    "date": "20.12. 16:00",
-    "opponent": "Zadar"
    },
    "note": ""
   },
@@ -3314,8 +3314,24 @@
      "pa": 72
     }
    ],
-   "fixtures": [],
-   "next": null,
+   "fixtures": [
+    {
+     "date": "19.12. 16:00",
+     "ts": "2026-12-19T16:00",
+     "opponent": "Slovan Bratislava",
+     "venue": "A"
+    },
+    {
+     "date": "26.12. 17:30",
+     "ts": "2026-12-26T17:30",
+     "opponent": "FMP Beograd",
+     "venue": "H"
+    }
+   ],
+   "next": {
+    "date": "19.12. 16:00",
+    "opponent": "Slovan Bratislava"
+   },
    "note": ""
   },
   {
@@ -4553,6 +4569,181 @@
    "note": ""
   },
   {
+   "name": "Ulm",
+   "logo": "logos/659a07b7caaf.png",
+   "league": "BBL",
+   "league_logo": "logos/98572a4b17ba.png",
+   "rank": 14,
+   "record": "4-7",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "84:105",
+     "opponent": "Bamberg",
+     "venue": "H",
+     "date": "07.12. 19:00",
+     "pf": 84,
+     "pa": 105
+    },
+    {
+     "wl": "L",
+     "score": "89:72",
+     "opponent": "Bonn",
+     "venue": "A",
+     "date": "22.11. 17:30",
+     "pf": 72,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "97:78",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "14.11. 17:30",
+     "pf": 97,
+     "pa": 78
+    },
+    {
+     "wl": "L",
+     "score": "97:87",
+     "opponent": "Rostock",
+     "venue": "A",
+     "date": "07.11. 17:30",
+     "pf": 87,
+     "pa": 97
+    },
+    {
+     "wl": "W",
+     "score": "81:65",
+     "opponent": "Oldenburg",
+     "venue": "H",
+     "date": "31.10. 17:30",
+     "pf": 81,
+     "pa": 65
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "84:105",
+     "opponent": "Bamberg",
+     "venue": "H",
+     "date": "07.12. 19:00",
+     "pf": 84,
+     "pa": 105
+    },
+    {
+     "wl": "L",
+     "score": "89:72",
+     "opponent": "Bonn",
+     "venue": "A",
+     "date": "22.11. 17:30",
+     "pf": 72,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "97:78",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "14.11. 17:30",
+     "pf": 97,
+     "pa": 78
+    },
+    {
+     "wl": "L",
+     "score": "97:87",
+     "opponent": "Rostock",
+     "venue": "A",
+     "date": "07.11. 17:30",
+     "pf": 87,
+     "pa": 97
+    },
+    {
+     "wl": "W",
+     "score": "81:65",
+     "opponent": "Oldenburg",
+     "venue": "H",
+     "date": "31.10. 17:30",
+     "pf": 81,
+     "pa": 65
+    },
+    {
+     "wl": "L",
+     "score": "98:82",
+     "opponent": "Alba Berlin",
+     "venue": "A",
+     "date": "25.10. 17:00",
+     "pf": 82,
+     "pa": 98
+    },
+    {
+     "wl": "L",
+     "score": "97:92",
+     "opponent": "Vechta",
+     "venue": "A",
+     "date": "10.10. 18:00",
+     "pf": 92,
+     "pa": 97
+    },
+    {
+     "wl": "L",
+     "score": "89:72",
+     "opponent": "Syntainics MBC",
+     "venue": "A",
+     "date": "03.10. 18:00",
+     "pf": 72,
+     "pa": 89
+    },
+    {
+     "wl": "L",
+     "score": "67:90",
+     "opponent": "Wurzburg",
+     "venue": "H",
+     "date": "27.09. 16:00",
+     "pf": 67,
+     "pa": 90
+    },
+    {
+     "wl": "W",
+     "score": "78:93",
+     "opponent": "Phoenix Hagen",
+     "venue": "A",
+     "date": "25.09. 16:30",
+     "pf": 93,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "86:77",
+     "opponent": "Ludwigsburg",
+     "venue": "H",
+     "date": "20.09. 14:30",
+     "pf": 86,
+     "pa": 77
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "20.12. 17:00",
+     "ts": "2026-12-20T17:00",
+     "opponent": "Basketball Braunschweig",
+     "venue": "A"
+    },
+    {
+     "date": "26.12. 15:30",
+     "ts": "2026-12-26T15:30",
+     "opponent": "Trier",
+     "venue": "H"
+    }
+   ],
+   "next": {
+    "date": "20.12. 17:00",
+    "opponent": "Basketball Braunschweig"
+   },
+   "note": ""
+  },
+  {
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
@@ -4733,181 +4924,6 @@
    "next": {
     "date": "20.12. 11:00",
     "opponent": "Basquet Girona"
-   },
-   "note": ""
-  },
-  {
-   "name": "Ulm",
-   "logo": "logos/659a07b7caaf.png",
-   "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 14,
-   "record": "4-7",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "84:105",
-     "opponent": "Bamberg",
-     "venue": "H",
-     "date": "07.12. 19:00",
-     "pf": 84,
-     "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "89:72",
-     "opponent": "Bonn",
-     "venue": "A",
-     "date": "22.11. 17:30",
-     "pf": 72,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "97:78",
-     "opponent": "Jena",
-     "venue": "H",
-     "date": "14.11. 17:30",
-     "pf": 97,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "97:87",
-     "opponent": "Rostock",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 87,
-     "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "81:65",
-     "opponent": "Oldenburg",
-     "venue": "H",
-     "date": "31.10. 17:30",
-     "pf": 81,
-     "pa": 65
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "84:105",
-     "opponent": "Bamberg",
-     "venue": "H",
-     "date": "07.12. 19:00",
-     "pf": 84,
-     "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "89:72",
-     "opponent": "Bonn",
-     "venue": "A",
-     "date": "22.11. 17:30",
-     "pf": 72,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "97:78",
-     "opponent": "Jena",
-     "venue": "H",
-     "date": "14.11. 17:30",
-     "pf": 97,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "97:87",
-     "opponent": "Rostock",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 87,
-     "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "81:65",
-     "opponent": "Oldenburg",
-     "venue": "H",
-     "date": "31.10. 17:30",
-     "pf": 81,
-     "pa": 65
-    },
-    {
-     "wl": "L",
-     "score": "98:82",
-     "opponent": "Alba Berlin",
-     "venue": "A",
-     "date": "25.10. 17:00",
-     "pf": 82,
-     "pa": 98
-    },
-    {
-     "wl": "L",
-     "score": "97:92",
-     "opponent": "Vechta",
-     "venue": "A",
-     "date": "10.10. 18:00",
-     "pf": 92,
-     "pa": 97
-    },
-    {
-     "wl": "L",
-     "score": "89:72",
-     "opponent": "Syntainics MBC",
-     "venue": "A",
-     "date": "03.10. 18:00",
-     "pf": 72,
-     "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "67:90",
-     "opponent": "Wurzburg",
-     "venue": "H",
-     "date": "27.09. 16:00",
-     "pf": 67,
-     "pa": 90
-    },
-    {
-     "wl": "W",
-     "score": "78:93",
-     "opponent": "Phoenix Hagen",
-     "venue": "A",
-     "date": "25.09. 16:30",
-     "pf": 93,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "86:77",
-     "opponent": "Ludwigsburg",
-     "venue": "H",
-     "date": "20.09. 14:30",
-     "pf": 86,
-     "pa": 77
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "20.12. 17:00",
-     "ts": "2026-12-20T17:00",
-     "opponent": "Basketball Braunschweig",
-     "venue": "A"
-    },
-    {
-     "date": "26.12. 15:30",
-     "ts": "2026-12-26T15:30",
-     "opponent": "Trier",
-     "venue": "H"
-    }
-   ],
-   "next": {
-    "date": "20.12. 17:00",
-    "opponent": "Basketball Braunschweig"
    },
    "note": ""
   },
