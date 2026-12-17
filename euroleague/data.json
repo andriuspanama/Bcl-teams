@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-17 12:33",
+ "updated": "2026-12-17 22:06",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -348,7 +348,7 @@
    "name": "Valencia",
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 2,
    "record": "9-3",
    "last5": [
@@ -1359,190 +1359,6 @@
    "note": ""
   },
   {
-   "name": "Real Madrid",
-   "logo": "logos/f377a388f5c4.png",
-   "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 1,
-   "record": "12-0",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "104:126",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "12.12. 20:00",
-     "pf": 126,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "83:104",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "08.12. 16:00",
-     "pf": 104,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "116:78",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "06.12. 11:30",
-     "pf": 116,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "84:98",
-     "opponent": "Baskonia",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 98,
-     "pa": 84
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "104:126",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "12.12. 20:00",
-     "pf": 126,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "83:104",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "08.12. 16:00",
-     "pf": 104,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "116:78",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "06.12. 11:30",
-     "pf": 116,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "84:98",
-     "opponent": "Baskonia",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 98,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "90:71",
-     "opponent": "Murcia",
-     "venue": "H",
-     "date": "08.11. 18:00",
-     "pf": 90,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "90:79",
-     "opponent": "San Pablo Burgos",
-     "venue": "H",
-     "date": "01.11. 11:30",
-     "pf": 90,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "86:122",
-     "opponent": "Forca Lleida",
-     "venue": "A",
-     "date": "25.10. 18:00",
-     "pf": 122,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "119:84",
-     "opponent": "Bilbao",
-     "venue": "H",
-     "date": "18.10. 10:30",
-     "pf": 119,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "120:83",
-     "opponent": "Manresa",
-     "venue": "H",
-     "date": "11.10. 10:00",
-     "pf": 120,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "107:114",
-     "opponent": "Obradoiro CAB",
-     "venue": "A",
-     "date": "04.10. 10:30",
-     "pf": 114,
-     "pa": 107
-    },
-    {
-     "wl": "W",
-     "score": "89:87",
-     "opponent": "Unicaja",
-     "venue": "H",
-     "date": "27.09. 17:00",
-     "pf": 89,
-     "pa": 87
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "20.12. 18:00",
-     "ts": "2026-12-20T18:00",
-     "opponent": "Basket Zaragoza",
-     "venue": "A"
-    },
-    {
-     "date": "27.12. 20:00",
-     "ts": "2026-12-27T20:00",
-     "opponent": "Barcelona",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "20.12. 18:00",
-    "opponent": "Basket Zaragoza"
-   },
-   "note": ""
-  },
-  {
    "name": "Zalgiris Kaunas",
    "logo": "logos/207f4b8cf1bd.png",
    "league": "LKL",
@@ -1736,159 +1552,186 @@
    "note": ""
   },
   {
-   "name": "Hapoel Tel Aviv",
-   "logo": "logos/fb32ddc6ad65.png",
-   "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
-   "rank": 3,
-   "record": "6-3",
+   "name": "Real Madrid",
+   "logo": "logos/f377a388f5c4.png",
+   "league": "ACB",
+   "league_logo": "logos/cb9f1e398563.png",
+   "rank": 1,
+   "record": "12-0",
    "last5": [
     {
-     "wl": "L",
-     "score": "74:72",
-     "opponent": "Hapoel HaEmek",
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
      "venue": "A",
-     "date": "12.12. 17:15",
-     "pf": 72,
-     "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "92:85",
-     "opponent": "Ironi Eilat",
-     "venue": "A",
-     "date": "07.12. 16:30",
-     "pf": 85,
-     "pa": 92
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
     },
     {
      "wl": "W",
-     "score": "67:73",
-     "opponent": "Nes Ziona",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
      "venue": "A",
-     "date": "05.12. 17:15",
-     "pf": 73,
-     "pa": 67
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
     },
     {
      "wl": "W",
-     "score": "85:60",
-     "opponent": "Ironi Kiryat Ata",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
      "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 85,
-     "pa": 60
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
     },
     {
      "wl": "W",
-     "score": "78:71",
-     "opponent": "Bnei Herzliya",
+     "score": "91:88",
+     "opponent": "Joventut Badalona",
      "venue": "H",
-     "date": "14.11. 16:30",
-     "pf": 78,
-     "pa": 71
+     "date": "22.11. 18:00",
+     "pf": 91,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "84:98",
+     "opponent": "Baskonia",
+     "venue": "A",
+     "date": "15.11. 18:00",
+     "pf": 98,
+     "pa": 84
     }
    ],
    "games": [
     {
-     "wl": "L",
-     "score": "74:72",
-     "opponent": "Hapoel HaEmek",
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
      "venue": "A",
-     "date": "12.12. 17:15",
-     "pf": 72,
-     "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "92:85",
-     "opponent": "Ironi Eilat",
-     "venue": "A",
-     "date": "07.12. 16:30",
-     "pf": 85,
-     "pa": 92
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
     },
     {
      "wl": "W",
-     "score": "67:73",
-     "opponent": "Nes Ziona",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
      "venue": "A",
-     "date": "05.12. 17:15",
-     "pf": 73,
-     "pa": 67
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
     },
     {
      "wl": "W",
-     "score": "85:60",
-     "opponent": "Ironi Kiryat Ata",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
      "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 85,
-     "pa": 60
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
     },
     {
      "wl": "W",
-     "score": "78:71",
-     "opponent": "Bnei Herzliya",
+     "score": "91:88",
+     "opponent": "Joventut Badalona",
      "venue": "H",
-     "date": "14.11. 16:30",
-     "pf": 78,
+     "date": "22.11. 18:00",
+     "pf": 91,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "84:98",
+     "opponent": "Baskonia",
+     "venue": "A",
+     "date": "15.11. 18:00",
+     "pf": 98,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "90:71",
+     "opponent": "Murcia",
+     "venue": "H",
+     "date": "08.11. 18:00",
+     "pf": 90,
      "pa": 71
     },
     {
      "wl": "W",
-     "score": "87:105",
-     "opponent": "Maccabi Tel Aviv",
+     "score": "90:79",
+     "opponent": "San Pablo Burgos",
+     "venue": "H",
+     "date": "01.11. 11:30",
+     "pf": 90,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "86:122",
+     "opponent": "Forca Lleida",
      "venue": "A",
-     "date": "01.11. 18:55",
-     "pf": 105,
+     "date": "25.10. 18:00",
+     "pf": 122,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "119:84",
+     "opponent": "Bilbao",
+     "venue": "H",
+     "date": "18.10. 10:30",
+     "pf": 119,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "120:83",
+     "opponent": "Manresa",
+     "venue": "H",
+     "date": "11.10. 10:00",
+     "pf": 120,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "107:114",
+     "opponent": "Obradoiro CAB",
+     "venue": "A",
+     "date": "04.10. 10:30",
+     "pf": 114,
+     "pa": 107
+    },
+    {
+     "wl": "W",
+     "score": "89:87",
+     "opponent": "Unicaja",
+     "venue": "H",
+     "date": "27.09. 17:00",
+     "pf": 89,
      "pa": 87
-    },
-    {
-     "wl": "L",
-     "score": "60:70",
-     "opponent": "Hapoel Jerusalem",
-     "venue": "H",
-     "date": "25.10. 18:55",
-     "pf": 60,
-     "pa": 70
-    },
-    {
-     "wl": "W",
-     "score": "81:67",
-     "opponent": "Maccabi Ashdod",
-     "venue": "H",
-     "date": "18.10. 15:30",
-     "pf": 81,
-     "pa": 67
-    },
-    {
-     "wl": "W",
-     "score": "82:95",
-     "opponent": "Hapoel Beer Sheva",
-     "venue": "A",
-     "date": "11.10. 15:30",
-     "pf": 95,
-     "pa": 82
     }
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:15",
-     "ts": "2026-12-19T17:15",
-     "opponent": "Maccabi Rishon",
+     "date": "20.12. 18:00",
+     "ts": "2026-12-20T18:00",
+     "opponent": "Basket Zaragoza",
      "venue": "A"
     },
     {
-     "date": "25.12. 11:00",
-     "ts": "2026-12-25T11:00",
-     "opponent": "Galil Elyon",
-     "venue": "H"
+     "date": "27.12. 20:00",
+     "ts": "2026-12-27T20:00",
+     "opponent": "Barcelona",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "19.12. 17:15",
-    "opponent": "Maccabi Rishon"
+    "date": "20.12. 18:00",
+    "opponent": "Basket Zaragoza"
    },
    "note": ""
   },
@@ -1896,7 +1739,7 @@
    "name": "Barcelona",
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 3,
    "record": "8-4",
    "last5": [
@@ -2248,6 +2091,163 @@
    "next": {
     "date": "20.12. 18:30",
     "opponent": "Reggiana"
+   },
+   "note": ""
+  },
+  {
+   "name": "Hapoel Tel Aviv",
+   "logo": "logos/fb32ddc6ad65.png",
+   "league": "Super League",
+   "league_logo": "logos/7af634241793.png",
+   "rank": 3,
+   "record": "6-3",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "74:72",
+     "opponent": "Hapoel HaEmek",
+     "venue": "A",
+     "date": "12.12. 17:15",
+     "pf": 72,
+     "pa": 74
+    },
+    {
+     "wl": "L",
+     "score": "92:85",
+     "opponent": "Ironi Eilat",
+     "venue": "A",
+     "date": "07.12. 16:30",
+     "pf": 85,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "67:73",
+     "opponent": "Nes Ziona",
+     "venue": "A",
+     "date": "05.12. 17:15",
+     "pf": 73,
+     "pa": 67
+    },
+    {
+     "wl": "W",
+     "score": "85:60",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "21.11. 16:30",
+     "pf": 85,
+     "pa": 60
+    },
+    {
+     "wl": "W",
+     "score": "78:71",
+     "opponent": "Bnei Herzliya",
+     "venue": "H",
+     "date": "14.11. 16:30",
+     "pf": 78,
+     "pa": 71
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "74:72",
+     "opponent": "Hapoel HaEmek",
+     "venue": "A",
+     "date": "12.12. 17:15",
+     "pf": 72,
+     "pa": 74
+    },
+    {
+     "wl": "L",
+     "score": "92:85",
+     "opponent": "Ironi Eilat",
+     "venue": "A",
+     "date": "07.12. 16:30",
+     "pf": 85,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "67:73",
+     "opponent": "Nes Ziona",
+     "venue": "A",
+     "date": "05.12. 17:15",
+     "pf": 73,
+     "pa": 67
+    },
+    {
+     "wl": "W",
+     "score": "85:60",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "21.11. 16:30",
+     "pf": 85,
+     "pa": 60
+    },
+    {
+     "wl": "W",
+     "score": "78:71",
+     "opponent": "Bnei Herzliya",
+     "venue": "H",
+     "date": "14.11. 16:30",
+     "pf": 78,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "87:105",
+     "opponent": "Maccabi Tel Aviv",
+     "venue": "A",
+     "date": "01.11. 18:55",
+     "pf": 105,
+     "pa": 87
+    },
+    {
+     "wl": "L",
+     "score": "60:70",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "25.10. 18:55",
+     "pf": 60,
+     "pa": 70
+    },
+    {
+     "wl": "W",
+     "score": "81:67",
+     "opponent": "Maccabi Ashdod",
+     "venue": "H",
+     "date": "18.10. 15:30",
+     "pf": 81,
+     "pa": 67
+    },
+    {
+     "wl": "W",
+     "score": "82:95",
+     "opponent": "Hapoel Beer Sheva",
+     "venue": "A",
+     "date": "11.10. 15:30",
+     "pf": 95,
+     "pa": 82
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "19.12. 17:15",
+     "ts": "2026-12-19T17:15",
+     "opponent": "Maccabi Rishon",
+     "venue": "A"
+    },
+    {
+     "date": "25.12. 11:00",
+     "ts": "2026-12-25T11:00",
+     "opponent": "Galil Elyon",
+     "venue": "H"
+    }
+   ],
+   "next": {
+    "date": "19.12. 17:15",
+    "opponent": "Maccabi Rishon"
    },
    "note": ""
   },
@@ -2780,7 +2780,7 @@
    "name": "Baskonia",
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 4,
    "record": "8-4",
    "last5": [

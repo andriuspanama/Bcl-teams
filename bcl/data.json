@@ -1,7 +1,7 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-17 12:05",
- "comp_logo": "logos/736a7e173080.png",
+ "updated": "2026-12-17 21:38",
+ "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
    "name": "Rytas",
@@ -389,9 +389,18 @@
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 3,
-   "record": "8-3",
+   "rank": 2,
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "96:89",
+     "opponent": "Le Mans",
+     "venue": "H",
+     "date": "17.12. 19:00",
+     "pf": 96,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "95:79",
@@ -427,18 +436,18 @@
      "date": "15.11. 15:30",
      "pf": 101,
      "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "93:81",
-     "opponent": "Chalon/Saone",
-     "venue": "H",
-     "date": "07.11. 17:30",
-     "pf": 93,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "96:89",
+     "opponent": "Le Mans",
+     "venue": "H",
+     "date": "17.12. 19:00",
+     "pf": 96,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "95:79",
@@ -541,12 +550,6 @@
    ],
    "fixtures": [
     {
-     "date": "17.12. 19:00",
-     "ts": "2026-12-17T19:00",
-     "opponent": "Le Mans",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 15:30",
      "ts": "2026-12-20T15:30",
      "opponent": "Lyon-Villeurbanne",
@@ -560,8 +563,8 @@
     }
    ],
    "next": {
-    "date": "17.12. 19:00",
-    "opponent": "Le Mans"
+    "date": "20.12. 15:30",
+    "opponent": "Lyon-Villeurbanne"
    },
    "note": ""
   },
@@ -1800,7 +1803,7 @@
    "name": "Szombathely",
    "logo": "logos/9fb8bfa07c32.png",
    "league": "NB I. A",
-   "league_logo": "logos/61a093b35850.png",
+   "league_logo": "logos/e25024497cfd.png",
    "rank": 2,
    "record": "10-2",
    "last5": [
@@ -2150,7 +2153,7 @@
    "name": "Murcia",
    "logo": "logos/7e9a6e57e78b.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 9,
    "record": "6-6",
    "last5": [
@@ -2690,7 +2693,7 @@
    "name": "Unicaja",
    "logo": "logos/13f74fd364a6.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 11,
    "record": "5-7",
    "last5": [
@@ -4162,7 +4165,7 @@
    "name": "Bilbao",
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 6,
    "record": "8-4",
    "last5": [
@@ -4524,6 +4527,12 @@
      "ts": "2026-12-27T14:00",
      "opponent": "Hamburg",
      "venue": "A"
+    },
+    {
+     "date": "31.12. 13:00",
+     "ts": "2026-12-31T13:00",
+     "opponent": "Rostock",
+     "venue": "H"
     }
    ],
    "next": {
@@ -4937,7 +4946,7 @@
    "name": "Joventut Badalona",
    "logo": "logos/c9120d2409c8.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 14,
    "record": "4-8",
    "last5": [

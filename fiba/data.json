@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-17 12:38",
+ "updated": "2026-12-17 22:11",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1250,7 +1250,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 8,
    "record": "7-5",
    "last5": [
@@ -1613,9 +1613,18 @@
    "logo": "logos/280469de6fb4.png",
    "league": "Extraliga",
    "league_logo": "logos/e2f53afac3df.png",
-   "rank": 3,
-   "record": "9-2",
+   "rank": 2,
+   "record": "10-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "84:67",
+     "opponent": "Slovan Bratislava",
+     "venue": "H",
+     "date": "17.12. 18:00",
+     "pf": 84,
+     "pa": 67
+    },
     {
      "wl": "L",
      "score": "86:85",
@@ -1651,18 +1660,18 @@
      "date": "14.11. 17:00",
      "pf": 81,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "88:79",
-     "opponent": "Iskra Svit",
-     "venue": "H",
-     "date": "07.11. 17:00",
-     "pf": 88,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "84:67",
+     "opponent": "Slovan Bratislava",
+     "venue": "H",
+     "date": "17.12. 18:00",
+     "pf": 84,
+     "pa": 67
+    },
     {
      "wl": "L",
      "score": "86:85",
@@ -1765,12 +1774,6 @@
    ],
    "fixtures": [
     {
-     "date": "17.12. 18:00",
-     "ts": "2026-12-17T18:00",
-     "opponent": "Slovan Bratislava",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 17:00",
      "ts": "2026-12-27T17:00",
      "opponent": "BKM Lucenec",
@@ -1784,8 +1787,8 @@
     }
    ],
    "next": {
-    "date": "17.12. 18:00",
-    "opponent": "Slovan Bratislava"
+    "date": "27.12. 17:00",
+    "opponent": "BKM Lucenec"
    },
    "note": ""
   },
@@ -1793,7 +1796,7 @@
    "name": "Szolnoki Olaj",
    "logo": "logos/e5b6889ee037.png",
    "league": "NB I. A",
-   "league_logo": "logos/61a093b35850.png",
+   "league_logo": "logos/e25024497cfd.png",
    "rank": 3,
    "record": "8-4",
    "last5": [
@@ -1977,7 +1980,7 @@
    "name": "Dinamo Bucharest",
    "logo": "logos/74b5646195b2.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 4,
    "record": "7-2",
    "last5": [
@@ -2641,7 +2644,7 @@
    "name": "SCM Craiova",
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 12,
    "record": "4-4",
    "last5": [
@@ -3296,8 +3299,8 @@
      "venue": "A"
     },
     {
-     "date": "30.12. 17:00",
-     "ts": "2026-12-30T17:00",
+     "date": "30.12. 19:00",
+     "ts": "2026-12-30T19:00",
      "opponent": "Dabrowa Gornicza",
      "venue": "A"
     }
@@ -3770,8 +3773,8 @@
      "venue": "A"
     },
     {
-     "date": "27.12. 16:00",
-     "ts": "2026-12-27T16:00",
+     "date": "27.12. 11:00",
+     "ts": "2026-12-27T11:00",
      "opponent": "Inter Basket",
      "venue": "A"
     },
@@ -6127,6 +6130,12 @@
      "ts": "2026-12-27T17:30",
      "opponent": "Cheshire Phoenix",
      "venue": "A"
+    },
+    {
+     "date": "31.12. 16:00",
+     "ts": "2026-12-31T16:00",
+     "opponent": "Sheffield Sharks",
+     "venue": "A"
     }
    ],
    "next": {
@@ -6810,7 +6819,7 @@
    "logo": "logos/37075e153733.png",
    "league": "Extraliga",
    "league_logo": "logos/e2f53afac3df.png",
-   "rank": 1,
+   "rank": 3,
    "record": "10-2",
    "last5": [
     {
@@ -7380,7 +7389,7 @@
    "name": "CSM Oradea",
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 6,
    "record": "6-3",
    "last5": [
@@ -7698,7 +7707,7 @@
    "logo": "logos/c81d0ffece92.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 4,
+   "rank": 5,
    "record": "7-1",
    "last5": [
     {

@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-17 12:23",
+ "updated": "2026-12-17 21:56",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -331,9 +331,18 @@
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 2,
-   "record": "9-2",
+   "rank": 3,
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "96:89",
+     "opponent": "Nanterre",
+     "venue": "A",
+     "date": "17.12. 19:00",
+     "pf": 89,
+     "pa": 96
+    },
     {
      "wl": "W",
      "score": "100:107",
@@ -369,18 +378,18 @@
      "date": "15.11. 18:00",
      "pf": 109,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "69:94",
-     "opponent": "Strasbourg",
-     "venue": "A",
-     "date": "08.11. 18:00",
-     "pf": 94,
-     "pa": 69
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "96:89",
+     "opponent": "Nanterre",
+     "venue": "A",
+     "date": "17.12. 19:00",
+     "pf": 89,
+     "pa": 96
+    },
     {
      "wl": "W",
      "score": "100:107",
@@ -483,12 +492,6 @@
    ],
    "fixtures": [
     {
-     "date": "17.12. 19:00",
-     "ts": "2026-12-17T19:00",
-     "opponent": "Nanterre",
-     "venue": "A"
-    },
-    {
      "date": "20.12. 15:00",
      "ts": "2026-12-20T15:00",
      "opponent": "Limoges",
@@ -502,8 +505,8 @@
     }
    ],
    "next": {
-    "date": "17.12. 19:00",
-    "opponent": "Nanterre"
+    "date": "20.12. 15:00",
+    "opponent": "Limoges"
    },
    "note": ""
   },
@@ -1006,6 +1009,12 @@
      "ts": "2026-12-26T14:00",
      "opponent": "Basketball Braunschweig",
      "venue": "H"
+    },
+    {
+     "date": "31.12. 13:00",
+     "ts": "2026-12-31T13:00",
+     "opponent": "Alba Berlin",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1211,7 +1220,7 @@
    "name": "San Pablo Burgos",
    "logo": "logos/8c836e892c45.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 16,
    "record": "3-9",
    "last5": [
@@ -1395,7 +1404,7 @@
    "name": "Tenerife",
    "logo": "logos/20de4c60a632.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 5,
    "record": "8-4",
    "last5": [
@@ -4747,7 +4756,7 @@
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 13,
    "record": "5-7",
    "last5": [
@@ -5457,7 +5466,7 @@
    "logo": "logos/1e1135789674.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 5,
+   "rank": 6,
    "record": "7-1",
    "last5": [
     {
