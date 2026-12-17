@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-16 21:12",
+ "updated": "2026-12-17 04:27",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -704,7 +704,7 @@
    "name": "Opava",
    "logo": "logos/2b9d2314db05.png",
    "league": "NBL",
-   "league_logo": "logos/50067aa1be3f.png",
+   "league_logo": "logos/d187bee6c341.png",
    "rank": 9,
    "record": "6-11",
    "last5": [
@@ -1084,7 +1084,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 2,
    "record": "7-3",
    "last5": [
@@ -1977,7 +1977,7 @@
    "name": "Dinamo Bucharest",
    "logo": "logos/74b5646195b2.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 4,
    "record": "7-2",
    "last5": [
@@ -2641,7 +2641,7 @@
    "name": "SCM Craiova",
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 12,
    "record": "4-4",
    "last5": [
@@ -6305,6 +6305,172 @@
    "note": ""
   },
   {
+   "name": "Benfica",
+   "logo": "logos/a35e878e80a3.png",
+   "league": "LPB",
+   "league_logo": "logos/b924ca13583e.png",
+   "rank": 2,
+   "record": "9-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "87:72",
+     "opponent": "Vitoria",
+     "venue": "H",
+     "date": "12.12. 17:00",
+     "pf": 87,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "82:103",
+     "opponent": "Braga",
+     "venue": "A",
+     "date": "05.12. 18:00",
+     "pf": 103,
+     "pa": 82
+    },
+    {
+     "wl": "W",
+     "score": "88:85",
+     "opponent": "Ovarense",
+     "venue": "H",
+     "date": "22.11. 15:00",
+     "pf": 88,
+     "pa": 85
+    },
+    {
+     "wl": "W",
+     "score": "69:62",
+     "opponent": "CAB Madeira",
+     "venue": "H",
+     "date": "14.11. 16:00",
+     "pf": 69,
+     "pa": 62
+    },
+    {
+     "wl": "W",
+     "score": "112:78",
+     "opponent": "Esgueira",
+     "venue": "H",
+     "date": "07.11. 15:00",
+     "pf": 112,
+     "pa": 78
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "87:72",
+     "opponent": "Vitoria",
+     "venue": "H",
+     "date": "12.12. 17:00",
+     "pf": 87,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "82:103",
+     "opponent": "Braga",
+     "venue": "A",
+     "date": "05.12. 18:00",
+     "pf": 103,
+     "pa": 82
+    },
+    {
+     "wl": "W",
+     "score": "88:85",
+     "opponent": "Ovarense",
+     "venue": "H",
+     "date": "22.11. 15:00",
+     "pf": 88,
+     "pa": 85
+    },
+    {
+     "wl": "W",
+     "score": "69:62",
+     "opponent": "CAB Madeira",
+     "venue": "H",
+     "date": "14.11. 16:00",
+     "pf": 69,
+     "pa": 62
+    },
+    {
+     "wl": "W",
+     "score": "112:78",
+     "opponent": "Esgueira",
+     "venue": "H",
+     "date": "07.11. 15:00",
+     "pf": 112,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "72:86",
+     "opponent": "Portimonense",
+     "venue": "A",
+     "date": "31.10. 18:00",
+     "pf": 86,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "CA Queluz",
+     "venue": "A",
+     "date": "24.10. 19:15",
+     "pf": 89,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "92:67",
+     "opponent": "Oliveirense",
+     "venue": "H",
+     "date": "17.10. 16:00",
+     "pf": 92,
+     "pa": 67
+    },
+    {
+     "wl": "L",
+     "score": "93:86",
+     "opponent": "FC Porto",
+     "venue": "A",
+     "date": "11.10. 14:00",
+     "pf": 86,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "84:71",
+     "opponent": "Sporting CP",
+     "venue": "H",
+     "date": "03.10. 16:00",
+     "pf": 84,
+     "pa": 71
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "19.12. 15:00",
+     "ts": "2026-12-19T15:00",
+     "opponent": "CD Povoa",
+     "venue": "H"
+    },
+    {
+     "date": "30.12. 19:30",
+     "ts": "2026-12-30T19:30",
+     "opponent": "Sporting CP",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "19.12. 15:00",
+    "opponent": "CD Povoa"
+   },
+   "note": ""
+  },
+  {
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
@@ -6480,168 +6646,162 @@
    "note": ""
   },
   {
-   "name": "Benfica",
-   "logo": "logos/a35e878e80a3.png",
-   "league": "LPB",
-   "league_logo": "logos/b924ca13583e.png",
-   "rank": 2,
-   "record": "9-1",
+   "name": "Geneva Lions",
+   "logo": "logos/6d70f4af8b87.png",
+   "league": "SB League",
+   "league_logo": "logos/aa275f58a5d2.png",
+   "rank": 1,
+   "record": "10-0",
    "last5": [
     {
      "wl": "W",
-     "score": "87:72",
-     "opponent": "Vitoria",
-     "venue": "H",
-     "date": "12.12. 17:00",
-     "pf": 87,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "82:103",
-     "opponent": "Braga",
+     "score": "121:126",
+     "opponent": "SAM Massagno",
      "venue": "A",
-     "date": "05.12. 18:00",
+     "date": "05.12. 16:30",
+     "pf": 126,
+     "pa": 121
+    },
+    {
+     "wl": "W",
+     "score": "76:57",
+     "opponent": "BBC Monthey",
+     "venue": "H",
+     "date": "14.11. 17:00",
+     "pf": 76,
+     "pa": 57
+    },
+    {
+     "wl": "W",
+     "score": "103:76",
+     "opponent": "SAM Massagno",
+     "venue": "H",
+     "date": "07.11. 17:15",
      "pf": 103,
-     "pa": 82
+     "pa": 76
     },
     {
      "wl": "W",
-     "score": "88:85",
-     "opponent": "Ovarense",
-     "venue": "H",
-     "date": "22.11. 15:00",
-     "pf": 88,
-     "pa": 85
+     "score": "55:117",
+     "opponent": "Regio Basel",
+     "venue": "A",
+     "date": "01.11. 15:00",
+     "pf": 117,
+     "pa": 55
     },
     {
      "wl": "W",
-     "score": "69:62",
-     "opponent": "CAB Madeira",
+     "score": "92:74",
+     "opponent": "Lugano Tigers",
      "venue": "H",
-     "date": "14.11. 16:00",
-     "pf": 69,
-     "pa": 62
-    },
-    {
-     "wl": "W",
-     "score": "112:78",
-     "opponent": "Esgueira",
-     "venue": "H",
-     "date": "07.11. 15:00",
-     "pf": 112,
-     "pa": 78
+     "date": "24.10. 16:00",
+     "pf": 92,
+     "pa": 74
     }
    ],
    "games": [
     {
      "wl": "W",
-     "score": "87:72",
-     "opponent": "Vitoria",
-     "venue": "H",
-     "date": "12.12. 17:00",
-     "pf": 87,
-     "pa": 72
+     "score": "121:126",
+     "opponent": "SAM Massagno",
+     "venue": "A",
+     "date": "05.12. 16:30",
+     "pf": 126,
+     "pa": 121
     },
     {
      "wl": "W",
-     "score": "82:103",
-     "opponent": "Braga",
-     "venue": "A",
-     "date": "05.12. 18:00",
+     "score": "76:57",
+     "opponent": "BBC Monthey",
+     "venue": "H",
+     "date": "14.11. 17:00",
+     "pf": 76,
+     "pa": 57
+    },
+    {
+     "wl": "W",
+     "score": "103:76",
+     "opponent": "SAM Massagno",
+     "venue": "H",
+     "date": "07.11. 17:15",
      "pf": 103,
-     "pa": 82
+     "pa": 76
     },
     {
      "wl": "W",
-     "score": "88:85",
-     "opponent": "Ovarense",
-     "venue": "H",
-     "date": "22.11. 15:00",
-     "pf": 88,
-     "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "69:62",
-     "opponent": "CAB Madeira",
-     "venue": "H",
-     "date": "14.11. 16:00",
-     "pf": 69,
-     "pa": 62
-    },
-    {
-     "wl": "W",
-     "score": "112:78",
-     "opponent": "Esgueira",
-     "venue": "H",
-     "date": "07.11. 15:00",
-     "pf": 112,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "72:86",
-     "opponent": "Portimonense",
+     "score": "55:117",
+     "opponent": "Regio Basel",
      "venue": "A",
-     "date": "31.10. 18:00",
-     "pf": 86,
-     "pa": 72
+     "date": "01.11. 15:00",
+     "pf": 117,
+     "pa": 55
     },
     {
      "wl": "W",
-     "score": "72:89",
-     "opponent": "CA Queluz",
-     "venue": "A",
-     "date": "24.10. 19:15",
-     "pf": 89,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "92:67",
-     "opponent": "Oliveirense",
+     "score": "92:74",
+     "opponent": "Lugano Tigers",
      "venue": "H",
-     "date": "17.10. 16:00",
+     "date": "24.10. 16:00",
      "pf": 92,
-     "pa": 67
-    },
-    {
-     "wl": "L",
-     "score": "93:86",
-     "opponent": "FC Porto",
-     "venue": "A",
-     "date": "11.10. 14:00",
-     "pf": 86,
-     "pa": 93
+     "pa": 74
     },
     {
      "wl": "W",
-     "score": "84:71",
-     "opponent": "Sporting CP",
+     "score": "41:91",
+     "opponent": "Neuchatel",
+     "venue": "A",
+     "date": "17.10. 16:15",
+     "pf": 91,
+     "pa": 41
+    },
+    {
+     "wl": "W",
+     "score": "65:94",
+     "opponent": "Lausanne Basket",
+     "venue": "A",
+     "date": "10.10. 15:30",
+     "pf": 94,
+     "pa": 65
+    },
+    {
+     "wl": "W",
+     "score": "71:64",
+     "opponent": "Fribourg Olympic",
      "venue": "H",
      "date": "03.10. 16:00",
-     "pf": 84,
-     "pa": 71
+     "pf": 71,
+     "pa": 64
+    },
+    {
+     "wl": "W",
+     "score": "46:109",
+     "opponent": "Zurich",
+     "venue": "A",
+     "date": "29.09. 17:30",
+     "pf": 109,
+     "pa": 46
+    },
+    {
+     "wl": "W",
+     "score": "86:69",
+     "opponent": "Sdent BBC Nyon",
+     "venue": "H",
+     "date": "26.09. 16:00",
+     "pf": 86,
+     "pa": 69
     }
    ],
    "fixtures": [
     {
-     "date": "19.12. 15:00",
-     "ts": "2026-12-19T15:00",
-     "opponent": "CD Povoa",
-     "venue": "H"
-    },
-    {
-     "date": "30.12. 19:30",
-     "ts": "2026-12-30T19:30",
-     "opponent": "Sporting CP",
+     "date": "19.12. 16:00",
+     "ts": "2026-12-19T16:00",
+     "opponent": "Lugano Tigers",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "19.12. 15:00",
-    "opponent": "CD Povoa"
+    "date": "19.12. 16:00",
+    "opponent": "Lugano Tigers"
    },
    "note": ""
   },
@@ -6832,166 +6992,6 @@
    "next": {
     "date": "19.12. 18:00",
     "opponent": "Iskra Svit"
-   },
-   "note": ""
-  },
-  {
-   "name": "Geneva Lions",
-   "logo": "logos/6d70f4af8b87.png",
-   "league": "SB League",
-   "league_logo": "logos/aa275f58a5d2.png",
-   "rank": 1,
-   "record": "10-0",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "121:126",
-     "opponent": "SAM Massagno",
-     "venue": "A",
-     "date": "05.12. 16:30",
-     "pf": 126,
-     "pa": 121
-    },
-    {
-     "wl": "W",
-     "score": "76:57",
-     "opponent": "BBC Monthey",
-     "venue": "H",
-     "date": "14.11. 17:00",
-     "pf": 76,
-     "pa": 57
-    },
-    {
-     "wl": "W",
-     "score": "103:76",
-     "opponent": "SAM Massagno",
-     "venue": "H",
-     "date": "07.11. 17:15",
-     "pf": 103,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "55:117",
-     "opponent": "Regio Basel",
-     "venue": "A",
-     "date": "01.11. 15:00",
-     "pf": 117,
-     "pa": 55
-    },
-    {
-     "wl": "W",
-     "score": "92:74",
-     "opponent": "Lugano Tigers",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 92,
-     "pa": 74
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "121:126",
-     "opponent": "SAM Massagno",
-     "venue": "A",
-     "date": "05.12. 16:30",
-     "pf": 126,
-     "pa": 121
-    },
-    {
-     "wl": "W",
-     "score": "76:57",
-     "opponent": "BBC Monthey",
-     "venue": "H",
-     "date": "14.11. 17:00",
-     "pf": 76,
-     "pa": 57
-    },
-    {
-     "wl": "W",
-     "score": "103:76",
-     "opponent": "SAM Massagno",
-     "venue": "H",
-     "date": "07.11. 17:15",
-     "pf": 103,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "55:117",
-     "opponent": "Regio Basel",
-     "venue": "A",
-     "date": "01.11. 15:00",
-     "pf": 117,
-     "pa": 55
-    },
-    {
-     "wl": "W",
-     "score": "92:74",
-     "opponent": "Lugano Tigers",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 92,
-     "pa": 74
-    },
-    {
-     "wl": "W",
-     "score": "41:91",
-     "opponent": "Neuchatel",
-     "venue": "A",
-     "date": "17.10. 16:15",
-     "pf": 91,
-     "pa": 41
-    },
-    {
-     "wl": "W",
-     "score": "65:94",
-     "opponent": "Lausanne Basket",
-     "venue": "A",
-     "date": "10.10. 15:30",
-     "pf": 94,
-     "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "71:64",
-     "opponent": "Fribourg Olympic",
-     "venue": "H",
-     "date": "03.10. 16:00",
-     "pf": 71,
-     "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "46:109",
-     "opponent": "Zurich",
-     "venue": "A",
-     "date": "29.09. 17:30",
-     "pf": 109,
-     "pa": 46
-    },
-    {
-     "wl": "W",
-     "score": "86:69",
-     "opponent": "Sdent BBC Nyon",
-     "venue": "H",
-     "date": "26.09. 16:00",
-     "pf": 86,
-     "pa": 69
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "19.12. 16:00",
-     "ts": "2026-12-19T16:00",
-     "opponent": "Lugano Tigers",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "19.12. 16:00",
-    "opponent": "Lugano Tigers"
    },
    "note": ""
   },
@@ -7380,7 +7380,7 @@
    "name": "CSM Oradea",
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 6,
    "record": "6-3",
    "last5": [

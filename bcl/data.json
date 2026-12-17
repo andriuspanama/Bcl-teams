@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-16 20:36",
+ "updated": "2026-12-17 03:54",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -1432,7 +1432,7 @@
    "name": "Antwerp Giants",
    "logo": "logos/f22e250d02bb.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 1,
    "record": "9-1",
    "last5": [
@@ -2516,7 +2516,7 @@
    "logo": "logos/75017b7879a2.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 7,
+   "rank": 9,
    "record": "6-5",
    "last5": [
     {
@@ -3248,7 +3248,7 @@
    "name": "Pardubice",
    "logo": "logos/1f2fb3cc995c.png",
    "league": "NBL",
-   "league_logo": "logos/50067aa1be3f.png",
+   "league_logo": "logos/d187bee6c341.png",
    "rank": 2,
    "record": "15-2",
    "last5": [
@@ -4353,9 +4353,18 @@
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 9,
-   "record": "6-5",
+   "rank": 7,
+   "record": "7-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "88:103",
+     "opponent": "Basketball Braunschweig",
+     "venue": "A",
+     "date": "16.12. 19:00",
+     "pf": 103,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "71:79",
@@ -4391,18 +4400,18 @@
      "date": "06.11. 19:00",
      "pf": 102,
      "pa": 72
-    },
-    {
-     "wl": "L",
-     "score": "95:88",
-     "opponent": "Bonn",
-     "venue": "A",
-     "date": "01.11. 17:00",
-     "pf": 88,
-     "pa": 95
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "88:103",
+     "opponent": "Basketball Braunschweig",
+     "venue": "A",
+     "date": "16.12. 19:00",
+     "pf": 103,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "71:79",
@@ -4693,7 +4702,7 @@
    "name": "Slavia Prague ERA NBK",
    "logo": "logos/dd8dec9dd0ca.png",
    "league": "NBL",
-   "league_logo": "logos/50067aa1be3f.png",
+   "league_logo": "logos/d187bee6c341.png",
    "rank": 1,
    "record": "15-2",
    "last5": [
