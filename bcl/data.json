@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-18 11:47",
+ "updated": "2026-12-18 17:06",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -366,12 +366,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 16:00",
-     "ts": "2026-12-18T16:00",
-     "opponent": "Galatasaray",
-     "venue": "H"
-    },
-    {
      "date": "25.12. 16:00",
      "ts": "2026-12-25T16:00",
      "opponent": "Bahcesehir Kol.",
@@ -379,8 +373,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 16:00",
-    "opponent": "Galatasaray"
+    "date": "25.12. 16:00",
+    "opponent": "Bahcesehir Kol."
    },
    "note": ""
   },
@@ -716,12 +710,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 17:00",
-     "ts": "2026-12-18T17:00",
-     "opponent": "Borac Mozzart",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 12:00",
      "ts": "2026-12-27T12:00",
      "opponent": "KK Krka Novo mesto",
@@ -729,8 +717,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 17:00",
-    "opponent": "Borac Mozzart"
+    "date": "27.12. 12:00",
+    "opponent": "KK Krka Novo mesto"
    },
    "note": ""
   },
@@ -891,12 +879,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 16:00",
-     "ts": "2026-12-18T16:00",
-     "opponent": "Trabzonspor",
-     "venue": "A"
-    },
-    {
      "date": "26.12. 12:30",
      "ts": "2026-12-26T12:30",
      "opponent": "Turk Telekom",
@@ -904,8 +886,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 16:00",
-    "opponent": "Trabzonspor"
+    "date": "26.12. 12:30",
+    "opponent": "Turk Telekom"
    },
    "note": ""
   },
@@ -1257,6 +1239,12 @@
      "ts": "2026-12-29T18:00",
      "opponent": "Trefl Sopot",
      "venue": "H"
+    },
+    {
+     "date": "01.01.2027",
+     "ts": "2027-01-01T12:00",
+     "opponent": "Lublin",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1775,12 +1763,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 16:30",
-     "ts": "2026-12-18T16:30",
-     "opponent": "Honka",
-     "venue": "A"
-    },
-    {
      "date": "28.12. 16:30",
      "ts": "2026-12-28T16:30",
      "opponent": "KTP Kotka Basket",
@@ -1794,8 +1776,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 16:30",
-    "opponent": "Honka"
+    "date": "28.12. 16:30",
+    "opponent": "KTP Kotka Basket"
    },
    "note": ""
   },
@@ -4009,9 +3991,18 @@
    "logo": "logos/2844daeea498.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 8,
-   "record": "4-5",
+   "rank": 10,
+   "record": "4-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "56:58",
+     "opponent": "Maccabi Ashdod",
+     "venue": "H",
+     "date": "18.12. 11:00",
+     "pf": 56,
+     "pa": 58
+    },
     {
      "wl": "W",
      "score": "87:94",
@@ -4047,18 +4038,18 @@
      "date": "16.11. 18:05",
      "pf": 87,
      "pa": 69
-    },
-    {
-     "wl": "L",
-     "score": "101:110",
-     "opponent": "Galil Elyon",
-     "venue": "H",
-     "date": "06.11. 11:00",
-     "pf": 101,
-     "pa": 110
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "56:58",
+     "opponent": "Maccabi Ashdod",
+     "venue": "H",
+     "date": "18.12. 11:00",
+     "pf": 56,
+     "pa": 58
+    },
     {
      "wl": "W",
      "score": "87:94",

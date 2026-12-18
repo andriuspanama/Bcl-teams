@@ -1,7 +1,7 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-18 12:04",
- "comp_logo": "logos/06da6f1249f0.png",
+ "updated": "2026-12-18 17:24",
+ "comp_logo": "logos/1eded2c92fe0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
@@ -1198,12 +1198,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 17:00",
-     "ts": "2026-12-18T17:00",
-     "opponent": "BK Ogre",
-     "venue": "A"
-    },
-    {
      "date": "26.12. 15:00",
      "ts": "2026-12-26T15:00",
      "opponent": "Tartu Ulikool",
@@ -1211,8 +1205,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 17:00",
-    "opponent": "BK Ogre"
+    "date": "26.12. 15:00",
+    "opponent": "Tartu Ulikool"
    },
    "note": ""
   },
@@ -1763,7 +1757,7 @@
    "name": "London Lions",
    "logo": "logos/4fd864cb00b2.png",
    "league": "SLB",
-   "league_logo": "logos/f777b3e960be.png",
+   "league_logo": "logos/bfd4ead64284.png",
    "rank": 1,
    "record": "11-3",
    "last5": [
@@ -5589,17 +5583,10 @@
      "pa": 66
     }
    ],
-   "fixtures": [
-    {
-     "date": "18.12. 17:00",
-     "ts": "2026-12-18T17:00",
-     "opponent": "Beroe",
-     "venue": "A"
-    }
-   ],
+   "fixtures": [],
    "next": {
-    "date": "18.12. 17:00",
-    "opponent": "Beroe"
+    "date": "09.01.2027",
+    "opponent": "Botev Academic"
    },
    "note": ""
   }

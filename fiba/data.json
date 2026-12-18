@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-18 12:19",
+ "updated": "2026-12-18 17:39",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -522,8 +522,8 @@
      "venue": "H"
     },
     {
-     "date": "27.12. 16:00",
-     "ts": "2026-12-27T16:00",
+     "date": "28.12. 17:00",
+     "ts": "2026-12-28T17:00",
      "opponent": "Kvarner",
      "venue": "A"
     }
@@ -5940,7 +5940,7 @@
    "name": "Manchester Basketball",
    "logo": "logos/a2efec1b9ac2.png",
    "league": "SLB",
-   "league_logo": "logos/f777b3e960be.png",
+   "league_logo": "logos/bfd4ead64284.png",
    "rank": 7,
    "record": "6-8",
    "last5": [
