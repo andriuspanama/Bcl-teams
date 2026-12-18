@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-18 17:24",
+ "updated": "2026-12-18 21:44",
  "comp_logo": "logos/1eded2c92fe0.png",
  "teams": [
   {
@@ -515,7 +515,7 @@
    "logo": "logos/033e24fd5a8f.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 4,
+   "rank": 5,
    "record": "6-3",
    "last5": [
     {
@@ -846,7 +846,7 @@
    "name": "Rostock",
    "logo": "logos/19774df61812.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -1029,8 +1029,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 1,
-   "record": "13-0",
+   "record": "14-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "87:90",
+     "opponent": "BK Ogre",
+     "venue": "A",
+     "date": "18.12. 17:00",
+     "pf": 90,
+     "pa": 87
+    },
     {
      "wl": "W",
      "score": "117:84",
@@ -1066,18 +1075,18 @@
      "date": "21.11. 16:00",
      "pf": 67,
      "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "93:72",
-     "opponent": "Viimsi",
-     "venue": "H",
-     "date": "14.11. 15:00",
-     "pf": 93,
-     "pa": 72
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "87:90",
+     "opponent": "BK Ogre",
+     "venue": "A",
+     "date": "18.12. 17:00",
+     "pf": 90,
+     "pa": 87
+    },
     {
      "wl": "W",
      "score": "117:84",
@@ -1757,10 +1766,19 @@
    "name": "London Lions",
    "logo": "logos/4fd864cb00b2.png",
    "league": "SLB",
-   "league_logo": "logos/bfd4ead64284.png",
+   "league_logo": "logos/f777b3e960be.png",
    "rank": 1,
-   "record": "11-3",
+   "record": "12-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "87:79",
+     "opponent": "Manchester Basketball",
+     "venue": "H",
+     "date": "18.12. 19:30",
+     "pf": 87,
+     "pa": 79
+    },
     {
      "wl": "L",
      "score": "92:81",
@@ -1796,18 +1814,18 @@
      "date": "20.11. 19:30",
      "pf": 80,
      "pa": 98
-    },
-    {
-     "wl": "W",
-     "score": "80:77",
-     "opponent": "Surrey 89ers",
-     "venue": "H",
-     "date": "13.11. 19:30",
-     "pf": 80,
-     "pa": 77
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "87:79",
+     "opponent": "Manchester Basketball",
+     "venue": "H",
+     "date": "18.12. 19:30",
+     "pf": 87,
+     "pa": 79
+    },
     {
      "wl": "L",
      "score": "92:81",
@@ -1937,12 +1955,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 19:30",
-     "ts": "2026-12-18T19:30",
-     "opponent": "Manchester Basketball",
-     "venue": "H"
-    },
-    {
      "date": "20.12. 14:00",
      "ts": "2026-12-20T14:00",
      "opponent": "Surrey 89ers",
@@ -1950,8 +1962,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 19:30",
-    "opponent": "Manchester Basketball"
+    "date": "20.12. 14:00",
+    "opponent": "Surrey 89ers"
    },
    "note": ""
   },
@@ -2134,8 +2146,8 @@
    "name": "Frankfurt",
    "logo": "logos/b60aab033f7d.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 4,
+   "league_logo": "logos/5408e2e1f9f8.png",
+   "rank": 5,
    "record": "7-3",
    "last5": [
     {
@@ -3001,7 +3013,7 @@
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 10,
+   "rank": 13,
    "record": "4-7",
    "last5": [
     {
@@ -3341,8 +3353,8 @@
    "name": "Chemnitz",
    "logo": "logos/1ea604e32ed2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 15,
+   "league_logo": "logos/5408e2e1f9f8.png",
+   "rank": 14,
    "record": "4-7",
    "last5": [
     {
@@ -3517,7 +3529,7 @@
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 11,
+   "rank": 10,
    "record": "4-7",
    "last5": [
     {
@@ -4575,8 +4587,8 @@
    "name": "Ulm",
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 14,
+   "league_logo": "logos/5408e2e1f9f8.png",
+   "rank": 12,
    "record": "4-7",
    "last5": [
     {
@@ -5304,8 +5316,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 3,
-   "record": "7-2",
+   "record": "7-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "76:83",
+     "opponent": "Spartak Subotica",
+     "venue": "H",
+     "date": "18.12. 19:00",
+     "pf": 76,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "101:100",
@@ -5341,18 +5362,18 @@
      "date": "08.11. 10:00",
      "pf": 93,
      "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "81:88",
-     "opponent": "Vienna Basket",
-     "venue": "A",
-     "date": "30.10. 19:30",
-     "pf": 88,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "76:83",
+     "opponent": "Spartak Subotica",
+     "venue": "H",
+     "date": "18.12. 19:00",
+     "pf": 76,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "101:100",
@@ -5437,12 +5458,6 @@
    ],
    "fixtures": [
     {
-     "date": "18.12. 19:00",
-     "ts": "2026-12-18T19:00",
-     "opponent": "Spartak Subotica",
-     "venue": "H"
-    },
-    {
      "date": "25.12. 15:30",
      "ts": "2026-12-25T15:30",
      "opponent": "Dubai",
@@ -5450,8 +5465,8 @@
     }
    ],
    "next": {
-    "date": "18.12. 19:00",
-    "opponent": "Spartak Subotica"
+    "date": "25.12. 15:30",
+    "opponent": "Dubai"
    },
    "note": ""
   },
@@ -5460,9 +5475,18 @@
    "logo": "logos/1e1135789674.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 6,
-   "record": "7-1",
+   "rank": 2,
+   "record": "8-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "69:78",
+     "opponent": "Beroe",
+     "venue": "A",
+     "date": "18.12. 17:00",
+     "pf": 78,
+     "pa": 69
+    },
     {
      "wl": "W",
      "score": "70:75",
@@ -5498,18 +5522,18 @@
      "date": "07.11. 16:00",
      "pf": 77,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "94:65",
-     "opponent": "CSKA Sofia",
-     "venue": "H",
-     "date": "30.10. 16:00",
-     "pf": 94,
-     "pa": 65
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "69:78",
+     "opponent": "Beroe",
+     "venue": "A",
+     "date": "18.12. 17:00",
+     "pf": 78,
+     "pa": 69
+    },
     {
      "wl": "W",
      "score": "70:75",
