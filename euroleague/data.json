@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-17 22:06",
+ "updated": "2026-12-18 03:40",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -345,6 +345,172 @@
    "note": ""
   },
   {
+   "name": "Panathinaikos",
+   "logo": "logos/9c75fb783005.png",
+   "league": "Basket League",
+   "league_logo": "logos/21f5bcd543ba.png",
+   "rank": 1,
+   "record": "9-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "100:93",
+     "opponent": "Iraklis",
+     "venue": "H",
+     "date": "13.12. 14:00",
+     "pf": 100,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "Mykonos",
+     "venue": "A",
+     "date": "06.12. 12:00",
+     "pf": 89,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "85:72",
+     "opponent": "Maroussi",
+     "venue": "H",
+     "date": "21.11. 15:30",
+     "pf": 85,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "78:73",
+     "opponent": "Kolossos Rhodes",
+     "venue": "H",
+     "date": "15.11. 11:00",
+     "pf": 78,
+     "pa": 73
+    },
+    {
+     "wl": "W",
+     "score": "74:83",
+     "opponent": "AEK Athens",
+     "venue": "A",
+     "date": "08.11. 11:00",
+     "pf": 83,
+     "pa": 74
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "100:93",
+     "opponent": "Iraklis",
+     "venue": "H",
+     "date": "13.12. 14:00",
+     "pf": 100,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "Mykonos",
+     "venue": "A",
+     "date": "06.12. 12:00",
+     "pf": 89,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "85:72",
+     "opponent": "Maroussi",
+     "venue": "H",
+     "date": "21.11. 15:30",
+     "pf": 85,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "78:73",
+     "opponent": "Kolossos Rhodes",
+     "venue": "H",
+     "date": "15.11. 11:00",
+     "pf": 78,
+     "pa": 73
+    },
+    {
+     "wl": "W",
+     "score": "74:83",
+     "opponent": "AEK Athens",
+     "venue": "A",
+     "date": "08.11. 11:00",
+     "pf": 83,
+     "pa": 74
+    },
+    {
+     "wl": "L",
+     "score": "101:91",
+     "opponent": "Aris",
+     "venue": "A",
+     "date": "01.11. 15:00",
+     "pf": 91,
+     "pa": 101
+    },
+    {
+     "wl": "W",
+     "score": "78:64",
+     "opponent": "AS Karditsas",
+     "venue": "H",
+     "date": "24.10. 16:00",
+     "pf": 78,
+     "pa": 64
+    },
+    {
+     "wl": "W",
+     "score": "95:75",
+     "opponent": "Peristeri",
+     "venue": "H",
+     "date": "18.10. 10:00",
+     "pf": 95,
+     "pa": 75
+    },
+    {
+     "wl": "W",
+     "score": "59:84",
+     "opponent": "Promitheas",
+     "venue": "A",
+     "date": "10.10. 16:00",
+     "pf": 84,
+     "pa": 59
+    },
+    {
+     "wl": "W",
+     "score": "103:74",
+     "opponent": "Vikos",
+     "venue": "H",
+     "date": "04.10. 10:00",
+     "pf": 103,
+     "pa": 74
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "20.12. 18:00",
+     "ts": "2026-12-20T18:00",
+     "opponent": "Doxa Lefkadas",
+     "venue": "H"
+    },
+    {
+     "date": "27.12. 15:30",
+     "ts": "2026-12-27T15:30",
+     "opponent": "PAOK",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "20.12. 18:00",
+    "opponent": "Doxa Lefkadas"
+   },
+   "note": ""
+  },
+  {
    "name": "Valencia",
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
@@ -525,172 +691,6 @@
    "next": {
     "date": "20.12. 11:30",
     "opponent": "Tenerife"
-   },
-   "note": ""
-  },
-  {
-   "name": "Panathinaikos",
-   "logo": "logos/9c75fb783005.png",
-   "league": "Basket League",
-   "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 1,
-   "record": "9-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "100:93",
-     "opponent": "Iraklis",
-     "venue": "H",
-     "date": "13.12. 14:00",
-     "pf": 100,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "72:89",
-     "opponent": "Mykonos",
-     "venue": "A",
-     "date": "06.12. 12:00",
-     "pf": 89,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "85:72",
-     "opponent": "Maroussi",
-     "venue": "H",
-     "date": "21.11. 15:30",
-     "pf": 85,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "78:73",
-     "opponent": "Kolossos Rhodes",
-     "venue": "H",
-     "date": "15.11. 11:00",
-     "pf": 78,
-     "pa": 73
-    },
-    {
-     "wl": "W",
-     "score": "74:83",
-     "opponent": "AEK Athens",
-     "venue": "A",
-     "date": "08.11. 11:00",
-     "pf": 83,
-     "pa": 74
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "100:93",
-     "opponent": "Iraklis",
-     "venue": "H",
-     "date": "13.12. 14:00",
-     "pf": 100,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "72:89",
-     "opponent": "Mykonos",
-     "venue": "A",
-     "date": "06.12. 12:00",
-     "pf": 89,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "85:72",
-     "opponent": "Maroussi",
-     "venue": "H",
-     "date": "21.11. 15:30",
-     "pf": 85,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "78:73",
-     "opponent": "Kolossos Rhodes",
-     "venue": "H",
-     "date": "15.11. 11:00",
-     "pf": 78,
-     "pa": 73
-    },
-    {
-     "wl": "W",
-     "score": "74:83",
-     "opponent": "AEK Athens",
-     "venue": "A",
-     "date": "08.11. 11:00",
-     "pf": 83,
-     "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "101:91",
-     "opponent": "Aris",
-     "venue": "A",
-     "date": "01.11. 15:00",
-     "pf": 91,
-     "pa": 101
-    },
-    {
-     "wl": "W",
-     "score": "78:64",
-     "opponent": "AS Karditsas",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 78,
-     "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "95:75",
-     "opponent": "Peristeri",
-     "venue": "H",
-     "date": "18.10. 10:00",
-     "pf": 95,
-     "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "59:84",
-     "opponent": "Promitheas",
-     "venue": "A",
-     "date": "10.10. 16:00",
-     "pf": 84,
-     "pa": 59
-    },
-    {
-     "wl": "W",
-     "score": "103:74",
-     "opponent": "Vikos",
-     "venue": "H",
-     "date": "04.10. 10:00",
-     "pf": 103,
-     "pa": 74
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "20.12. 18:00",
-     "ts": "2026-12-20T18:00",
-     "opponent": "Doxa Lefkadas",
-     "venue": "H"
-    },
-    {
-     "date": "27.12. 15:30",
-     "ts": "2026-12-27T15:30",
-     "opponent": "PAOK",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "20.12. 18:00",
-    "opponent": "Doxa Lefkadas"
    },
    "note": ""
   },
@@ -1359,10 +1359,194 @@
    "note": ""
   },
   {
+   "name": "Real Madrid",
+   "logo": "logos/f377a388f5c4.png",
+   "league": "ACB",
+   "league_logo": "logos/cb9f1e398563.png",
+   "rank": 1,
+   "record": "12-0",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "91:88",
+     "opponent": "Joventut Badalona",
+     "venue": "H",
+     "date": "22.11. 18:00",
+     "pf": 91,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "84:98",
+     "opponent": "Baskonia",
+     "venue": "A",
+     "date": "15.11. 18:00",
+     "pf": 98,
+     "pa": 84
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "91:88",
+     "opponent": "Joventut Badalona",
+     "venue": "H",
+     "date": "22.11. 18:00",
+     "pf": 91,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "84:98",
+     "opponent": "Baskonia",
+     "venue": "A",
+     "date": "15.11. 18:00",
+     "pf": 98,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "90:71",
+     "opponent": "Murcia",
+     "venue": "H",
+     "date": "08.11. 18:00",
+     "pf": 90,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "90:79",
+     "opponent": "San Pablo Burgos",
+     "venue": "H",
+     "date": "01.11. 11:30",
+     "pf": 90,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "86:122",
+     "opponent": "Forca Lleida",
+     "venue": "A",
+     "date": "25.10. 18:00",
+     "pf": 122,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "119:84",
+     "opponent": "Bilbao",
+     "venue": "H",
+     "date": "18.10. 10:30",
+     "pf": 119,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "120:83",
+     "opponent": "Manresa",
+     "venue": "H",
+     "date": "11.10. 10:00",
+     "pf": 120,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "107:114",
+     "opponent": "Obradoiro CAB",
+     "venue": "A",
+     "date": "04.10. 10:30",
+     "pf": 114,
+     "pa": 107
+    },
+    {
+     "wl": "W",
+     "score": "89:87",
+     "opponent": "Unicaja",
+     "venue": "H",
+     "date": "27.09. 17:00",
+     "pf": 89,
+     "pa": 87
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "20.12. 18:00",
+     "ts": "2026-12-20T18:00",
+     "opponent": "Basket Zaragoza",
+     "venue": "A"
+    },
+    {
+     "date": "27.12. 20:00",
+     "ts": "2026-12-27T20:00",
+     "opponent": "Barcelona",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "20.12. 18:00",
+    "opponent": "Basket Zaragoza"
+   },
+   "note": ""
+  },
+  {
    "name": "Zalgiris Kaunas",
    "logo": "logos/207f4b8cf1bd.png",
    "league": "LKL",
-   "league_logo": "logos/e5d4a9d7c1bb.png",
+   "league_logo": "logos/c5eddc9adb50.png",
    "rank": 1,
    "record": "13-0",
    "last5": [
@@ -1548,190 +1732,6 @@
    "next": {
     "date": "20.12. 14:50",
     "opponent": "Nevezis"
-   },
-   "note": ""
-  },
-  {
-   "name": "Real Madrid",
-   "logo": "logos/f377a388f5c4.png",
-   "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
-   "rank": 1,
-   "record": "12-0",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "104:126",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "12.12. 20:00",
-     "pf": 126,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "83:104",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "08.12. 16:00",
-     "pf": 104,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "116:78",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "06.12. 11:30",
-     "pf": 116,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "84:98",
-     "opponent": "Baskonia",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 98,
-     "pa": 84
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "104:126",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "12.12. 20:00",
-     "pf": 126,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "83:104",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "08.12. 16:00",
-     "pf": 104,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "116:78",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "06.12. 11:30",
-     "pf": 116,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "84:98",
-     "opponent": "Baskonia",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 98,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "90:71",
-     "opponent": "Murcia",
-     "venue": "H",
-     "date": "08.11. 18:00",
-     "pf": 90,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "90:79",
-     "opponent": "San Pablo Burgos",
-     "venue": "H",
-     "date": "01.11. 11:30",
-     "pf": 90,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "86:122",
-     "opponent": "Forca Lleida",
-     "venue": "A",
-     "date": "25.10. 18:00",
-     "pf": 122,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "119:84",
-     "opponent": "Bilbao",
-     "venue": "H",
-     "date": "18.10. 10:30",
-     "pf": 119,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "120:83",
-     "opponent": "Manresa",
-     "venue": "H",
-     "date": "11.10. 10:00",
-     "pf": 120,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "107:114",
-     "opponent": "Obradoiro CAB",
-     "venue": "A",
-     "date": "04.10. 10:30",
-     "pf": 114,
-     "pa": 107
-    },
-    {
-     "wl": "W",
-     "score": "89:87",
-     "opponent": "Unicaja",
-     "venue": "H",
-     "date": "27.09. 17:00",
-     "pf": 89,
-     "pa": 87
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "20.12. 18:00",
-     "ts": "2026-12-20T18:00",
-     "opponent": "Basket Zaragoza",
-     "venue": "A"
-    },
-    {
-     "date": "27.12. 20:00",
-     "ts": "2026-12-27T20:00",
-     "opponent": "Barcelona",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "20.12. 18:00",
-    "opponent": "Basket Zaragoza"
    },
    "note": ""
   },
@@ -1923,7 +1923,7 @@
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -2430,7 +2430,7 @@
    "name": "Olimpia Milano",
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
