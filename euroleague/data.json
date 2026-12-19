@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-19 11:42",
+ "updated": "2026-12-19 16:44",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -8,7 +8,7 @@
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 3,
+   "rank": 5,
    "record": "9-1",
    "last5": [
     {
@@ -173,7 +173,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -336,6 +336,12 @@
      "ts": "2026-12-26T10:00",
      "opponent": "Denizli Basket",
      "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Galatasaray",
+     "venue": "H"
     }
    ],
    "next": {
@@ -685,6 +691,12 @@
      "date": "27.12. 18:00",
      "ts": "2026-12-27T18:00",
      "opponent": "Basquet Girona",
+     "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Obradoiro CAB",
      "venue": "A"
     }
    ],
@@ -1193,6 +1205,12 @@
      "ts": "2026-12-27T20:00",
      "opponent": "Barcelona",
      "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Tenerife",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2418,6 +2436,12 @@
      "ts": "2026-12-27T15:00",
      "opponent": "Maxima Roma",
      "venue": "H"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Varese",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2430,7 +2454,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 2,
    "record": "8-3",
    "last5": [
@@ -2789,8 +2813,8 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
-   "rank": 5,
+   "league_logo": "logos/577d84baf758.png",
+   "rank": 9,
    "record": "7-4",
    "last5": [
     {
@@ -2964,7 +2988,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -3133,6 +3157,12 @@
      "ts": "2026-12-28T19:00",
      "opponent": "Ludwigsburg",
      "venue": "H"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Ulm",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3281,6 +3311,12 @@
      "ts": "2026-12-26T18:55",
      "opponent": "Nes Ziona",
      "venue": "H"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Hapoel Beer Sheva",
+     "venue": "A"
     }
    ],
    "next": {
