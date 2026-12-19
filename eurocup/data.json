@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-19 16:34",
+ "updated": "2026-12-19 21:00",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -171,7 +171,7 @@
    "logo": "logos/9159a188a936.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 2,
+   "rank": 3,
    "record": "8-3",
    "last5": [
     {
@@ -339,7 +339,7 @@
    "name": "Le Mans",
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 3,
    "record": "9-3",
    "last5": [
@@ -525,8 +525,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 5,
-   "record": "6-3",
+   "record": "6-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "84:76",
+     "opponent": "KK Krka Novo mesto",
+     "venue": "A",
+     "date": "19.12. 18:00",
+     "pf": 76,
+     "pa": 84
+    },
     {
      "wl": "W",
      "score": "78:77",
@@ -562,18 +571,18 @@
      "date": "07.11. 16:00",
      "pf": 85,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "96:87",
-     "opponent": "FMP Beograd",
-     "venue": "H",
-     "date": "31.10. 16:00",
-     "pf": 96,
-     "pa": 87
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "84:76",
+     "opponent": "KK Krka Novo mesto",
+     "venue": "A",
+     "date": "19.12. 18:00",
+     "pf": 76,
+     "pa": 84
+    },
     {
      "wl": "W",
      "score": "78:77",
@@ -658,12 +667,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 18:00",
-     "ts": "2026-12-19T18:00",
-     "opponent": "KK Krka Novo mesto",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 18:00",
      "ts": "2026-12-27T18:00",
      "opponent": "Siroki Brijeg",
@@ -671,8 +674,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 18:00",
-    "opponent": "KK Krka Novo mesto"
+    "date": "27.12. 18:00",
+    "opponent": "Siroki Brijeg"
    },
    "note": ""
   },
@@ -833,12 +836,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 19:00",
-     "ts": "2026-12-19T19:00",
-     "opponent": "Scafati",
-     "venue": "H"
-    },
-    {
      "date": "26.12. 19:00",
      "ts": "2026-12-26T19:00",
      "opponent": "Virtus Bologna",
@@ -846,8 +843,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 19:00",
-    "opponent": "Scafati"
+    "date": "26.12. 19:00",
+    "opponent": "Virtus Bologna"
    },
    "note": ""
   },
@@ -1246,8 +1243,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 16,
-   "record": "3-9",
+   "record": "3-10",
    "last5": [
+    {
+     "wl": "L",
+     "score": "104:80",
+     "opponent": "Murcia",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 80,
+     "pa": 104
+    },
     {
      "wl": "L",
      "score": "82:112",
@@ -1283,18 +1289,18 @@
      "date": "21.11. 17:00",
      "pf": 71,
      "pa": 94
-    },
-    {
-     "wl": "L",
-     "score": "119:110",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "14.11. 17:00",
-     "pf": 110,
-     "pa": 119
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "104:80",
+     "opponent": "Murcia",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 80,
+     "pa": 104
+    },
     {
      "wl": "L",
      "score": "82:112",
@@ -1406,12 +1412,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:00",
-     "ts": "2026-12-19T17:00",
-     "opponent": "Murcia",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 15:30",
      "ts": "2026-12-27T15:30",
      "opponent": "Basket Zaragoza",
@@ -1419,8 +1419,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:00",
-    "opponent": "Murcia"
+    "date": "27.12. 15:30",
+    "opponent": "Basket Zaragoza"
    },
    "note": ""
   },
@@ -2514,7 +2514,7 @@
    "name": "Turk Telekom",
    "logo": "logos/1ad3ffdcd02e.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 4,
    "record": "8-3",
    "last5": [
@@ -2696,9 +2696,18 @@
    "logo": "logos/df0237e2cde9.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 6,
-   "record": "6-7",
+   "rank": 5,
+   "record": "7-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "90:91",
+     "opponent": "Juventus",
+     "venue": "A",
+     "date": "19.12. 17:10",
+     "pf": 91,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "105:102",
@@ -2734,18 +2743,18 @@
      "date": "14.11. 14:50",
      "pf": 97,
      "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "76:83",
-     "opponent": "Nevezis",
-     "venue": "A",
-     "date": "08.11. 15:00",
-     "pf": 83,
-     "pa": 76
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "90:91",
+     "opponent": "Juventus",
+     "venue": "A",
+     "date": "19.12. 17:10",
+     "pf": 91,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "105:102",
@@ -2866,12 +2875,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:10",
-     "ts": "2026-12-19T17:10",
-     "opponent": "Juventus",
-     "venue": "A"
-    },
-    {
      "date": "26.12. 17:10",
      "ts": "2026-12-26T17:10",
      "opponent": "Taurage",
@@ -2879,8 +2882,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:10",
-    "opponent": "Juventus"
+    "date": "26.12. 17:10",
+    "opponent": "Taurage"
    },
    "note": ""
   },
@@ -2889,9 +2892,18 @@
    "logo": "logos/f2a4af3c006b.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 2,
-   "record": "9-2",
+   "rank": 3,
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "84:89",
+     "opponent": "Varese",
+     "venue": "H",
+     "date": "19.12. 16:00",
+     "pf": 84,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "69:79",
@@ -2927,18 +2939,18 @@
      "date": "15.11. 16:00",
      "pf": 90,
      "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "89:91",
-     "opponent": "Scafati",
-     "venue": "A",
-     "date": "08.11. 17:00",
-     "pf": 91,
-     "pa": 89
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "84:89",
+     "opponent": "Varese",
+     "venue": "H",
+     "date": "19.12. 16:00",
+     "pf": 84,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "69:79",
@@ -3057,8 +3069,8 @@
    "name": "Tofas",
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
-   "rank": 13,
+   "league_logo": "logos/883974099325.png",
+   "rank": 15,
    "record": "4-7",
    "last5": [
     {
@@ -3240,8 +3252,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
-   "record": "8-2",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "75:70",
+     "opponent": "Slovan Bratislava",
+     "venue": "A",
+     "date": "19.12. 16:00",
+     "pf": 70,
+     "pa": 75
+    },
     {
      "wl": "W",
      "score": "78:89",
@@ -3277,18 +3298,18 @@
      "date": "14.11. 17:00",
      "pf": 100,
      "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "73:76",
-     "opponent": "FMP Beograd",
-     "venue": "A",
-     "date": "07.11. 18:00",
-     "pf": 76,
-     "pa": 73
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "75:70",
+     "opponent": "Slovan Bratislava",
+     "venue": "A",
+     "date": "19.12. 16:00",
+     "pf": 70,
+     "pa": 75
+    },
     {
      "wl": "W",
      "score": "78:89",
@@ -3405,9 +3426,18 @@
    "logo": "logos/1ea604e32ed2.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 14,
-   "record": "4-7",
+   "rank": 11,
+   "record": "5-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "92:73",
+     "opponent": "Oldenburg",
+     "venue": "H",
+     "date": "19.12. 17:30",
+     "pf": 92,
+     "pa": 73
+    },
     {
      "wl": "L",
      "score": "87:88",
@@ -3443,18 +3473,18 @@
      "date": "07.11. 19:00",
      "pf": 90,
      "pa": 99
-    },
-    {
-     "wl": "W",
-     "score": "94:78",
-     "opponent": "Ludwigsburg",
-     "venue": "H",
-     "date": "31.10. 19:00",
-     "pf": 94,
-     "pa": 78
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "92:73",
+     "opponent": "Oldenburg",
+     "venue": "H",
+     "date": "19.12. 17:30",
+     "pf": 92,
+     "pa": 73
+    },
     {
      "wl": "L",
      "score": "87:88",
@@ -3557,12 +3587,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:30",
-     "ts": "2026-12-19T17:30",
-     "opponent": "Oldenburg",
-     "venue": "H"
-    },
-    {
      "date": "26.12. 19:00",
      "ts": "2026-12-26T19:00",
      "opponent": "Syntainics MBC",
@@ -3576,8 +3600,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:30",
-    "opponent": "Oldenburg"
+    "date": "26.12. 19:00",
+    "opponent": "Syntainics MBC"
    },
    "note": ""
   },
@@ -3585,7 +3609,7 @@
    "name": "JL Bourg",
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 10,
    "record": "4-7",
    "last5": [
@@ -3738,12 +3762,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 19:30",
-     "ts": "2026-12-19T19:30",
-     "opponent": "Strasbourg",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 15:30",
      "ts": "2026-12-27T15:30",
      "opponent": "Limoges",
@@ -3751,8 +3769,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 19:30",
-    "opponent": "Strasbourg"
+    "date": "27.12. 15:30",
+    "opponent": "Limoges"
    },
    "note": ""
   },
@@ -3913,12 +3931,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 19:30",
-     "ts": "2026-12-19T19:30",
-     "opponent": "Cantu",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 16:00",
      "ts": "2026-12-27T16:00",
      "opponent": "Trieste",
@@ -3932,8 +3944,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 19:30",
-    "opponent": "Cantu"
+    "date": "27.12. 16:00",
+    "opponent": "Trieste"
    },
    "note": ""
   },
@@ -3942,7 +3954,7 @@
    "logo": "logos/8f6e785c3294.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 5,
+   "rank": 6,
    "record": "6-7",
    "last5": [
     {
@@ -4134,10 +4146,19 @@
    "name": "Slask Wroclaw",
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
-   "rank": 9,
-   "record": "6-5",
+   "league_logo": "logos/e38c6600f3ac.png",
+   "rank": 2,
+   "record": "7-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "102:73",
+     "opponent": "Czarni Slupsk",
+     "venue": "H",
+     "date": "19.12. 16:30",
+     "pf": 102,
+     "pa": 73
+    },
     {
      "wl": "L",
      "score": "75:73",
@@ -4173,18 +4194,18 @@
      "date": "22.11. 14:00",
      "pf": 87,
      "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "91:85",
-     "opponent": "Zielona Gora",
-     "venue": "H",
-     "date": "14.11. 18:30",
-     "pf": 91,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "102:73",
+     "opponent": "Czarni Slupsk",
+     "venue": "H",
+     "date": "19.12. 16:30",
+     "pf": 102,
+     "pa": 73
+    },
     {
      "wl": "L",
      "score": "75:73",
@@ -4309,7 +4330,7 @@
    "name": "Bahcesehir Kol.",
    "logo": "logos/71000f166d36.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -4491,9 +4512,18 @@
    "logo": "logos/85cac5338816.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 3,
-   "record": "9-1",
+   "rank": 1,
+   "record": "9-2",
    "last5": [
+    {
+     "wl": "L",
+     "score": "86:70",
+     "opponent": "Maroussi",
+     "venue": "A",
+     "date": "19.12. 15:30",
+     "pf": 70,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "76:61",
@@ -4529,18 +4559,18 @@
      "date": "14.11. 15:30",
      "pf": 74,
      "pa": 69
-    },
-    {
-     "wl": "W",
-     "score": "93:67",
-     "opponent": "Vikos",
-     "venue": "H",
-     "date": "07.11. 15:30",
-     "pf": 93,
-     "pa": 67
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "86:70",
+     "opponent": "Maroussi",
+     "venue": "A",
+     "date": "19.12. 15:30",
+     "pf": 70,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "76:61",
@@ -4651,7 +4681,7 @@
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 12,
+   "rank": 13,
    "record": "4-7",
    "last5": [
     {
@@ -5017,8 +5047,17 @@
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
    "rank": 3,
-   "record": "8-5",
+   "record": "9-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "74:81",
+     "opponent": "Jonava",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 81,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "80:75",
@@ -5054,18 +5093,18 @@
      "date": "14.11. 15:00",
      "pf": 81,
      "pa": 73
-    },
-    {
-     "wl": "W",
-     "score": "85:81",
-     "opponent": "Rytas",
-     "venue": "H",
-     "date": "07.11. 14:50",
-     "pf": 85,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "74:81",
+     "opponent": "Jonava",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 81,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "80:75",
@@ -5208,6 +5247,15 @@
    "last5": [
     {
      "wl": "L",
+     "score": "84:70",
+     "opponent": "Udine",
+     "venue": "A",
+     "date": "19.12. 19:00",
+     "pf": 70,
+     "pa": 84
+    },
+    {
+     "wl": "L",
      "score": "69:79",
      "opponent": "Basket Napoli",
      "venue": "H",
@@ -5241,18 +5289,18 @@
      "date": "14.11. 19:30",
      "pf": 88,
      "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "116:100",
-     "opponent": "Trieste",
-     "venue": "A",
-     "date": "08.11. 11:00",
-     "pf": 100,
-     "pa": 116
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "84:70",
+     "opponent": "Udine",
+     "venue": "A",
+     "date": "19.12. 19:00",
+     "pf": 70,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "69:79",
@@ -5538,7 +5586,7 @@
    "logo": "logos/1e1135789674.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 2,
+   "rank": 3,
    "record": "8-1",
    "last5": [
     {

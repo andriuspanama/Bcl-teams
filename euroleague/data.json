@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-19 16:44",
+ "updated": "2026-12-19 21:10",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -8,7 +8,7 @@
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 5,
+   "rank": 6,
    "record": "9-1",
    "last5": [
     {
@@ -173,7 +173,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -355,7 +355,7 @@
    "logo": "logos/9c75fb783005.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 1,
+   "rank": 2,
    "record": "9-1",
    "last5": [
     {
@@ -877,7 +877,7 @@
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 2,
+   "rank": 4,
    "record": "7-2",
    "last5": [
     {
@@ -1573,7 +1573,7 @@
    "name": "Paris",
    "logo": "logos/32485d516fe0.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -1933,9 +1933,18 @@
    "logo": "logos/fb32ddc6ad65.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 3,
-   "record": "6-3",
+   "rank": 2,
+   "record": "7-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "78:86",
+     "opponent": "Maccabi Rishon",
+     "venue": "A",
+     "date": "19.12. 17:15",
+     "pf": 86,
+     "pa": 78
+    },
     {
      "wl": "L",
      "score": "74:72",
@@ -1971,18 +1980,18 @@
      "date": "21.11. 16:30",
      "pf": 85,
      "pa": 60
-    },
-    {
-     "wl": "W",
-     "score": "78:71",
-     "opponent": "Bnei Herzliya",
-     "venue": "H",
-     "date": "14.11. 16:30",
-     "pf": 78,
-     "pa": 71
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "78:86",
+     "opponent": "Maccabi Rishon",
+     "venue": "A",
+     "date": "19.12. 17:15",
+     "pf": 86,
+     "pa": 78
+    },
     {
      "wl": "L",
      "score": "74:72",
@@ -2067,12 +2076,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:15",
-     "ts": "2026-12-19T17:15",
-     "opponent": "Maccabi Rishon",
-     "venue": "A"
-    },
-    {
      "date": "25.12. 11:00",
      "ts": "2026-12-25T11:00",
      "opponent": "Galil Elyon",
@@ -2080,8 +2083,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:15",
-    "opponent": "Maccabi Rishon"
+    "date": "25.12. 11:00",
+    "opponent": "Galil Elyon"
    },
    "note": ""
   },
@@ -2274,7 +2277,7 @@
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 3,
+   "rank": 4,
    "record": "8-3",
    "last5": [
     {
@@ -2454,7 +2457,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "8-3",
    "last5": [
@@ -2813,7 +2816,7 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 9,
    "record": "7-4",
    "last5": [
@@ -3329,7 +3332,7 @@
    "name": "Lyon-Villeurbanne",
    "logo": "logos/59cea8016204.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 6,
    "record": "7-4",
    "last5": [

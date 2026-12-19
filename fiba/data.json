@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-19 16:49",
+ "updated": "2026-12-19 21:15",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -186,7 +186,7 @@
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
    "league_logo": "logos/7647d2406035.png",
-   "rank": 1,
+   "rank": 2,
    "record": "10-2",
    "last5": [
     {
@@ -371,8 +371,17 @@
    "league": "Premijer liga",
    "league_logo": "logos/08f414435692.png",
    "rank": 3,
-   "record": "9-2",
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "77:82",
+     "opponent": "Dubrovnik",
+     "venue": "H",
+     "date": "19.12. 18:00",
+     "pf": 77,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "79:70",
@@ -408,18 +417,18 @@
      "date": "14.11. 18:00",
      "pf": 82,
      "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "77:82",
-     "opponent": "Samobor",
-     "venue": "A",
-     "date": "07.11. 19:15",
-     "pf": 82,
-     "pa": 77
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "77:82",
+     "opponent": "Dubrovnik",
+     "venue": "H",
+     "date": "19.12. 18:00",
+     "pf": 77,
+     "pa": 82
+    },
     {
      "wl": "W",
      "score": "79:70",
@@ -522,12 +531,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 18:00",
-     "ts": "2026-12-19T18:00",
-     "opponent": "Dubrovnik",
-     "venue": "H"
-    },
-    {
      "date": "28.12. 17:00",
      "ts": "2026-12-28T17:00",
      "opponent": "Kvarner",
@@ -541,8 +544,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 18:00",
-    "opponent": "Dubrovnik"
+    "date": "28.12. 17:00",
+    "opponent": "Kvarner"
    },
    "note": ""
   },
@@ -721,8 +724,17 @@
    "league": "NBL",
    "league_logo": "logos/d187bee6c341.png",
    "rank": 9,
-   "record": "6-11",
+   "record": "6-12",
    "last5": [
+    {
+     "wl": "L",
+     "score": "83:94",
+     "opponent": "USK Prague",
+     "venue": "H",
+     "date": "19.12. 16:30",
+     "pf": 83,
+     "pa": 94
+    },
     {
      "wl": "L",
      "score": "85:72",
@@ -758,18 +770,18 @@
      "date": "02.12. 17:00",
      "pf": 80,
      "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "90:89",
-     "opponent": "Decin",
-     "venue": "A",
-     "date": "21.11. 16:00",
-     "pf": 89,
-     "pa": 90
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "83:94",
+     "opponent": "USK Prague",
+     "venue": "H",
+     "date": "19.12. 16:30",
+     "pf": 83,
+     "pa": 94
+    },
     {
      "wl": "L",
      "score": "85:72",
@@ -1269,7 +1281,7 @@
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 8,
+   "rank": 9,
    "record": "7-5",
    "last5": [
     {
@@ -1458,8 +1470,8 @@
    "name": "Zielona Gora",
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
-   "rank": 4,
+   "league_logo": "logos/e38c6600f3ac.png",
+   "rank": 6,
    "record": "6-5",
    "last5": [
     {
@@ -1633,7 +1645,7 @@
    "name": "Levice",
    "logo": "logos/280469de6fb4.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 3,
    "record": "10-2",
    "last5": [
@@ -1818,9 +1830,18 @@
    "logo": "logos/e5b6889ee037.png",
    "league": "NB I. A",
    "league_logo": "logos/e25024497cfd.png",
-   "rank": 3,
-   "record": "8-4",
+   "rank": 5,
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "L",
+     "score": "112:71",
+     "opponent": "Szombathely",
+     "venue": "A",
+     "date": "19.12. 15:30",
+     "pf": 71,
+     "pa": 112
+    },
     {
      "wl": "L",
      "score": "73:80",
@@ -1856,18 +1877,18 @@
      "date": "15.11. 17:00",
      "pf": 96,
      "pa": 87
-    },
-    {
-     "wl": "W",
-     "score": "88:79",
-     "opponent": "Szedeak",
-     "venue": "H",
-     "date": "07.11. 17:00",
-     "pf": 88,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "112:71",
+     "opponent": "Szombathely",
+     "venue": "A",
+     "date": "19.12. 15:30",
+     "pf": 71,
+     "pa": 112
+    },
     {
      "wl": "L",
      "score": "73:80",
@@ -2155,8 +2176,8 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
-   "rank": 12,
+   "league_logo": "logos/883974099325.png",
+   "rank": 13,
    "record": "4-7",
    "last5": [
     {
@@ -2337,8 +2358,8 @@
    "logo": "logos/f2b17b500179.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 7,
-   "record": "6-4",
+   "rank": 5,
+   "record": "7-4",
    "last5": [
     {
      "wl": "W",
@@ -2506,9 +2527,18 @@
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 7,
-   "record": "5-5",
+   "rank": 5,
+   "record": "6-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "96:77",
+     "opponent": "CA Queluz",
+     "venue": "H",
+     "date": "19.12. 15:00",
+     "pf": 96,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "106:90",
@@ -2544,18 +2574,18 @@
      "date": "14.11. 18:30",
      "pf": 94,
      "pa": 69
-    },
-    {
-     "wl": "W",
-     "score": "91:48",
-     "opponent": "Vitoria",
-     "venue": "H",
-     "date": "07.11. 15:00",
-     "pf": 91,
-     "pa": 48
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "96:77",
+     "opponent": "CA Queluz",
+     "venue": "H",
+     "date": "19.12. 15:00",
+     "pf": 96,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "106:90",
@@ -2666,7 +2696,7 @@
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
    "league_logo": "logos/8fb4ca9fe23f.png",
-   "rank": 12,
+   "rank": 13,
    "record": "4-4",
    "last5": [
     {
@@ -2815,8 +2845,17 @@
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
    "rank": 1,
-   "record": "8-1",
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Botev Academic",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 94,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "105:83",
@@ -2852,18 +2891,18 @@
      "date": "14.11. 15:00",
      "pf": 82,
      "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "65:95",
-     "opponent": "Polytechnica",
-     "venue": "A",
-     "date": "07.11. 16:00",
-     "pf": 95,
-     "pa": 65
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Botev Academic",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 94,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "105:83",
@@ -2977,7 +3016,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 11,
    "record": "4-8",
    "last5": [
@@ -3155,8 +3194,8 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
-   "rank": 3,
+   "league_logo": "logos/e38c6600f3ac.png",
+   "rank": 4,
    "record": "8-3",
    "last5": [
     {
@@ -3640,10 +3679,19 @@
    "name": "Nitra Blue Wings",
    "logo": "logos/3cef783b60c3.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
-   "rank": 8,
-   "record": "5-5",
+   "league_logo": "logos/f143d20206a0.png",
+   "rank": 5,
+   "record": "6-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "72:73",
+     "opponent": "BC Komarno",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 73,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "82:79",
@@ -3679,18 +3727,18 @@
      "date": "07.11. 18:00",
      "pf": 84,
      "pa": 83
-    },
-    {
-     "wl": "L",
-     "score": "84:92",
-     "opponent": "Kosice Wolves",
-     "venue": "H",
-     "date": "31.10. 18:00",
-     "pf": 84,
-     "pa": 92
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "72:73",
+     "opponent": "BC Komarno",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 73,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "82:79",
@@ -3784,12 +3832,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:00",
-     "ts": "2026-12-19T17:00",
-     "opponent": "BC Komarno",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 11:00",
      "ts": "2026-12-27T11:00",
      "opponent": "Inter Basket",
@@ -3803,8 +3845,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:00",
-    "opponent": "BC Komarno"
+    "date": "27.12. 11:00",
+    "opponent": "Inter Basket"
    },
    "note": ""
   },
@@ -4002,7 +4044,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 5,
    "record": "7-3",
    "last5": [
@@ -4181,8 +4223,8 @@
    "logo": "logos/c3a29dbb6568.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 9,
-   "record": "4-6",
+   "rank": 8,
+   "record": "4-7",
    "last5": [
     {
      "wl": "L",
@@ -4350,9 +4392,18 @@
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 11,
+   "rank": 12,
    "record": "4-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "95:98",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "19.12. 19:00",
+     "pf": 95,
+     "pa": 98
+    },
     {
      "wl": "L",
      "score": "88:81",
@@ -4388,18 +4439,18 @@
      "date": "14.11. 19:00",
      "pf": 84,
      "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "73:94",
-     "opponent": "Bayern",
-     "venue": "H",
-     "date": "08.11. 17:00",
-     "pf": 73,
-     "pa": 94
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "95:98",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "19.12. 19:00",
+     "pf": 95,
+     "pa": 98
+    },
     {
      "wl": "L",
      "score": "88:81",
@@ -4502,12 +4553,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 19:00",
-     "ts": "2026-12-19T19:00",
-     "opponent": "Syntainics MBC",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 17:00",
      "ts": "2026-12-27T17:00",
      "opponent": "Bamberg",
@@ -4527,8 +4572,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 19:00",
-    "opponent": "Syntainics MBC"
+    "date": "27.12. 17:00",
+    "opponent": "Bamberg"
    },
    "note": ""
   },
@@ -4680,8 +4725,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 4,
-   "record": "9-4",
+   "record": "10-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "80:62",
+     "opponent": "BK Liepaja",
+     "venue": "H",
+     "date": "19.12. 17:00",
+     "pf": 80,
+     "pa": 62
+    },
     {
      "wl": "W",
      "score": "96:81",
@@ -4717,18 +4771,18 @@
      "date": "21.11. 17:00",
      "pf": 82,
      "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "67:70",
-     "opponent": "Parnu",
-     "venue": "A",
-     "date": "15.11. 15:00",
-     "pf": 70,
-     "pa": 67
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "80:62",
+     "opponent": "BK Liepaja",
+     "venue": "H",
+     "date": "19.12. 17:00",
+     "pf": 80,
+     "pa": 62
+    },
     {
      "wl": "W",
      "score": "96:81",
@@ -4849,12 +4903,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:00",
-     "ts": "2026-12-19T17:00",
-     "opponent": "BK Liepaja",
-     "venue": "H"
-    },
-    {
      "date": "26.12. 15:00",
      "ts": "2026-12-26T15:00",
      "opponent": "Rigas Zelli",
@@ -4868,8 +4916,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:00",
-    "opponent": "BK Liepaja"
+    "date": "26.12. 15:00",
+    "opponent": "Rigas Zelli"
    },
    "note": ""
   },
@@ -4877,7 +4925,7 @@
    "name": "MZT Skopje",
    "logo": "logos/0fc661c718c4.png",
    "league": "Super League",
-   "league_logo": "logos/e8b6c8277c1e.png",
+   "league_logo": "logos/7bfc98f20b70.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -5037,7 +5085,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 5,
    "record": "6-6",
    "last5": [
@@ -5221,10 +5269,19 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
-   "rank": 7,
-   "record": "6-5",
+   "league_logo": "logos/d3db0986330a.png",
+   "rank": 8,
+   "record": "6-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "105:85",
+     "opponent": "Pau-Orthez",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 85,
+     "pa": 105
+    },
     {
      "wl": "L",
      "score": "100:107",
@@ -5260,18 +5317,18 @@
      "date": "14.11. 17:00",
      "pf": 97,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "93:81",
-     "opponent": "Nanterre",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 81,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "105:85",
+     "opponent": "Pau-Orthez",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 85,
+     "pa": 105
+    },
     {
      "wl": "L",
      "score": "100:107",
@@ -5374,12 +5431,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 17:00",
-     "ts": "2026-12-19T17:00",
-     "opponent": "Pau-Orthez",
-     "venue": "A"
-    },
-    {
      "date": "26.12. 17:30",
      "ts": "2026-12-26T17:30",
      "opponent": "Roanne",
@@ -5393,8 +5444,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 17:00",
-    "opponent": "Pau-Orthez"
+    "date": "26.12. 17:30",
+    "opponent": "Roanne"
    },
    "note": ""
   },
@@ -5403,9 +5454,18 @@
    "logo": "logos/663209a021bb.png",
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
-   "rank": 8,
-   "record": "7-6",
+   "rank": 6,
+   "record": "8-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "70:87",
+     "opponent": "Tal Tech",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 87,
+     "pa": 70
+    },
     {
      "wl": "L",
      "score": "75:90",
@@ -5441,18 +5501,18 @@
      "date": "21.11. 17:00",
      "pf": 88,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "89:76",
-     "opponent": "Latvijas Universitate",
-     "venue": "H",
-     "date": "14.11. 16:00",
-     "pf": 89,
-     "pa": 76
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "70:87",
+     "opponent": "Tal Tech",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 87,
+     "pa": 70
+    },
     {
      "wl": "L",
      "score": "75:90",
@@ -5573,12 +5633,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 15:00",
-     "ts": "2026-12-19T15:00",
-     "opponent": "Tal Tech",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 15:00",
      "ts": "2026-12-27T15:00",
      "opponent": "Parnu",
@@ -5592,8 +5646,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 15:00",
-    "opponent": "Tal Tech"
+    "date": "27.12. 15:00",
+    "opponent": "Parnu"
    },
    "note": ""
   },
@@ -5603,7 +5657,7 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 2,
-   "record": "10-3",
+   "record": "11-3",
    "last5": [
     {
      "wl": "W",
@@ -6375,7 +6429,7 @@
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
    "rank": 2,
-   "record": "9-1",
+   "record": "10-1",
    "last5": [
     {
      "wl": "W",
@@ -6542,10 +6596,19 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
-   "rank": 15,
-   "record": "3-8",
+   "league_logo": "logos/883974099325.png",
+   "rank": 11,
+   "record": "4-8",
    "last5": [
+    {
+     "wl": "W",
+     "score": "93:85",
+     "opponent": "Bordo Bandirma",
+     "venue": "H",
+     "date": "19.12. 15:00",
+     "pf": 93,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "76:71",
@@ -6581,18 +6644,18 @@
      "date": "15.11. 12:30",
      "pf": 101,
      "pa": 98
-    },
-    {
-     "wl": "L",
-     "score": "97:86",
-     "opponent": "Bahcesehir Kol.",
-     "venue": "A",
-     "date": "08.11. 10:00",
-     "pf": 86,
-     "pa": 97
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "93:85",
+     "opponent": "Bordo Bandirma",
+     "venue": "H",
+     "date": "19.12. 15:00",
+     "pf": 93,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "76:71",
@@ -6719,8 +6782,17 @@
    "league": "SB League",
    "league_logo": "logos/aa275f58a5d2.png",
    "rank": 1,
-   "record": "10-0",
+   "record": "11-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "66:101",
+     "opponent": "Lugano Tigers",
+     "venue": "A",
+     "date": "19.12. 16:00",
+     "pf": 101,
+     "pa": 66
+    },
     {
      "wl": "W",
      "score": "121:126",
@@ -6756,18 +6828,18 @@
      "date": "01.11. 15:00",
      "pf": 117,
      "pa": 55
-    },
-    {
-     "wl": "W",
-     "score": "92:74",
-     "opponent": "Lugano Tigers",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 92,
-     "pa": 74
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "66:101",
+     "opponent": "Lugano Tigers",
+     "venue": "A",
+     "date": "19.12. 16:00",
+     "pf": 101,
+     "pa": 66
+    },
     {
      "wl": "W",
      "score": "121:126",
@@ -6870,10 +6942,19 @@
    "name": "BC Prievidza",
    "logo": "logos/37075e153733.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 1,
-   "record": "10-2",
+   "record": "11-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "99:73",
+     "opponent": "Iskra Svit",
+     "venue": "H",
+     "date": "19.12. 18:00",
+     "pf": 99,
+     "pa": 73
+    },
     {
      "wl": "W",
      "score": "87:91",
@@ -6909,18 +6990,18 @@
      "date": "21.11. 17:00",
      "pf": 106,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "78:81",
-     "opponent": "Levice",
-     "venue": "H",
-     "date": "14.11. 17:00",
-     "pf": 78,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "99:73",
+     "opponent": "Iskra Svit",
+     "venue": "H",
+     "date": "19.12. 18:00",
+     "pf": 99,
+     "pa": 73
+    },
     {
      "wl": "W",
      "score": "87:91",
@@ -7032,12 +7113,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 18:00",
-     "ts": "2026-12-19T18:00",
-     "opponent": "Iskra Svit",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 14:00",
      "ts": "2026-12-27T14:00",
      "opponent": "BC Komarno",
@@ -7057,8 +7132,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 18:00",
-    "opponent": "Iskra Svit"
+    "date": "27.12. 14:00",
+    "opponent": "BC Komarno"
    },
    "note": ""
   },
@@ -7081,8 +7156,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 3,
-   "record": "10-4",
+   "record": "11-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "78:100",
+     "opponent": "Keila KK",
+     "venue": "A",
+     "date": "19.12. 16:00",
+     "pf": 100,
+     "pa": 78
+    },
     {
      "wl": "W",
      "score": "78:116",
@@ -7118,18 +7202,18 @@
      "date": "21.11. 17:00",
      "pf": 71,
      "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "85:96",
-     "opponent": "Ventspils",
-     "venue": "A",
-     "date": "14.11. 15:00",
-     "pf": 96,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "78:100",
+     "opponent": "Keila KK",
+     "venue": "A",
+     "date": "19.12. 16:00",
+     "pf": 100,
+     "pa": 78
+    },
     {
      "wl": "W",
      "score": "78:116",
@@ -7276,7 +7360,7 @@
    "logo": "logos/7b150e7a1c02.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 8,
+   "rank": 9,
    "record": "4-7",
    "last5": [
     {
@@ -7445,9 +7529,18 @@
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
    "league_logo": "logos/8fb4ca9fe23f.png",
-   "rank": 7,
-   "record": "6-3",
+   "rank": 6,
+   "record": "7-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "92:62",
+     "opponent": "Petrolul Ploiesti",
+     "venue": "H",
+     "date": "19.12. 16:00",
+     "pf": 92,
+     "pa": 62
+    },
     {
      "wl": "W",
      "score": "82:98",
@@ -7483,18 +7576,18 @@
      "date": "14.11. 15:00",
      "pf": 85,
      "pa": 70
-    },
-    {
-     "wl": "L",
-     "score": "96:79",
-     "opponent": "Rapid Bucuresti",
-     "venue": "A",
-     "date": "31.10. 16:00",
-     "pf": 79,
-     "pa": 96
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "92:62",
+     "opponent": "Petrolul Ploiesti",
+     "venue": "H",
+     "date": "19.12. 16:00",
+     "pf": 92,
+     "pa": 62
+    },
     {
      "wl": "W",
      "score": "82:98",
@@ -7596,9 +7689,18 @@
    "logo": "logos/87c0ce08f7ac.png",
    "league": "SB League",
    "league_logo": "logos/aa275f58a5d2.png",
-   "rank": 4,
-   "record": "7-3",
+   "rank": 3,
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "73:88",
+     "opponent": "Neuchatel",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 88,
+     "pa": 73
+    },
     {
      "wl": "L",
      "score": "85:79",
@@ -7634,18 +7736,18 @@
      "date": "31.10. 16:30",
      "pf": 85,
      "pa": 66
-    },
-    {
-     "wl": "W",
-     "score": "94:58",
-     "opponent": "Regio Basel",
-     "venue": "H",
-     "date": "24.10. 17:30",
-     "pf": 94,
-     "pa": 58
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "73:88",
+     "opponent": "Neuchatel",
+     "venue": "A",
+     "date": "19.12. 17:00",
+     "pf": 88,
+     "pa": 73
+    },
     {
      "wl": "L",
      "score": "85:79",
@@ -7756,7 +7858,7 @@
    "logo": "logos/c81d0ffece92.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 6,
+   "rank": 7,
    "record": "7-1",
    "last5": [
     {
