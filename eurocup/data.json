@@ -1,7 +1,7 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-19 21:00",
- "comp_logo": "logos/06da6f1249f0.png",
+ "updated": "2026-12-19 23:08",
+ "comp_logo": "logos/1eded2c92fe0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
@@ -339,7 +339,7 @@
    "name": "Le Mans",
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 3,
    "record": "9-3",
    "last5": [
@@ -684,9 +684,18 @@
    "logo": "logos/f9588d476ae8.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 12,
-   "record": "4-7",
+   "rank": 11,
+   "record": "5-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "93:91",
+     "opponent": "Scafati",
+     "venue": "H",
+     "date": "19.12. 19:00",
+     "pf": 93,
+     "pa": 91
+    },
     {
      "wl": "L",
      "score": "89:86",
@@ -722,18 +731,18 @@
      "date": "15.11. 16:30",
      "pf": 106,
      "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "87:76",
-     "opponent": "Treviso",
-     "venue": "H",
-     "date": "08.11. 16:30",
-     "pf": 87,
-     "pa": 76
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "93:91",
+     "opponent": "Scafati",
+     "venue": "H",
+     "date": "19.12. 19:00",
+     "pf": 93,
+     "pa": 91
+    },
     {
      "wl": "L",
      "score": "89:86",
@@ -3609,10 +3618,19 @@
    "name": "JL Bourg",
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
-   "rank": 10,
-   "record": "4-7",
+   "league_logo": "logos/c611aab280e5.png",
+   "rank": 12,
+   "record": "4-8",
    "last5": [
+    {
+     "wl": "L",
+     "score": "86:90",
+     "opponent": "Strasbourg",
+     "venue": "H",
+     "date": "19.12. 19:30",
+     "pf": 86,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "87:81",
@@ -3648,18 +3666,18 @@
      "date": "14.11. 17:30",
      "pf": 77,
      "pa": 90
-    },
-    {
-     "wl": "L",
-     "score": "107:77",
-     "opponent": "Paris",
-     "venue": "A",
-     "date": "08.11. 15:30",
-     "pf": 77,
-     "pa": 107
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "86:90",
+     "opponent": "Strasbourg",
+     "venue": "H",
+     "date": "19.12. 19:30",
+     "pf": 86,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "87:81",
@@ -3779,9 +3797,18 @@
    "logo": "logos/67bf33709c98.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 9,
-   "record": "5-6",
+   "rank": 10,
+   "record": "5-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "91:90",
+     "opponent": "Cantu",
+     "venue": "A",
+     "date": "19.12. 19:30",
+     "pf": 90,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "89:86",
@@ -3817,18 +3844,18 @@
      "date": "15.11. 18:00",
      "pf": 75,
      "pa": 88
-    },
-    {
-     "wl": "L",
-     "score": "88:86",
-     "opponent": "Olimpia Milano",
-     "venue": "A",
-     "date": "08.11. 16:00",
-     "pf": 86,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "91:90",
+     "opponent": "Cantu",
+     "venue": "A",
+     "date": "19.12. 19:30",
+     "pf": 90,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "89:86",
@@ -4146,7 +4173,7 @@
    "name": "Slask Wroclaw",
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
-   "league_logo": "logos/e38c6600f3ac.png",
+   "league_logo": "logos/11d67384a2ea.png",
    "rank": 2,
    "record": "7-5",
    "last5": [
@@ -4681,7 +4708,7 @@
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 13,
+   "rank": 12,
    "record": "4-7",
    "last5": [
     {
@@ -5242,8 +5269,8 @@
    "logo": "logos/3b4ce230d807.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 13,
-   "record": "3-8",
+   "rank": 14,
+   "record": "3-9",
    "last5": [
     {
      "wl": "L",
@@ -5403,12 +5430,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 19:00",
-     "ts": "2026-12-19T19:00",
-     "opponent": "Udine",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 11:00",
      "ts": "2026-12-27T11:00",
      "opponent": "Cantu",
@@ -5416,8 +5437,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 19:00",
-    "opponent": "Udine"
+    "date": "27.12. 11:00",
+    "opponent": "Cantu"
    },
    "note": ""
   },

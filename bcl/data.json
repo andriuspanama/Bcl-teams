@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-19 20:42",
+ "updated": "2026-12-19 22:50",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -394,7 +394,7 @@
    "name": "Nanterre",
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 2,
    "record": "9-3",
    "last5": [
@@ -931,10 +931,19 @@
    "name": "Strasbourg",
    "logo": "logos/139b466a9a85.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
-   "rank": 9,
-   "record": "6-6",
+   "league_logo": "logos/c611aab280e5.png",
+   "rank": 7,
+   "record": "7-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:90",
+     "opponent": "JL Bourg",
+     "venue": "A",
+     "date": "19.12. 19:30",
+     "pf": 90,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "102:107",
@@ -970,18 +979,18 @@
      "date": "13.11. 19:00",
      "pf": 89,
      "pa": 84
-    },
-    {
-     "wl": "L",
-     "score": "69:94",
-     "opponent": "Le Mans",
-     "venue": "H",
-     "date": "08.11. 18:00",
-     "pf": 69,
-     "pa": 94
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "86:90",
+     "opponent": "JL Bourg",
+     "venue": "A",
+     "date": "19.12. 19:30",
+     "pf": 90,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "102:107",
@@ -1109,7 +1118,7 @@
    "name": "Legia",
    "logo": "logos/b3e78bcc47c2.png",
    "league": "Basket Liga",
-   "league_logo": "logos/e38c6600f3ac.png",
+   "league_logo": "logos/11d67384a2ea.png",
    "rank": 7,
    "record": "6-5",
    "last5": [
@@ -1833,7 +1842,7 @@
    "name": "Szombathely",
    "logo": "logos/9fb8bfa07c32.png",
    "league": "NB I. A",
-   "league_logo": "logos/e25024497cfd.png",
+   "league_logo": "logos/61a093b35850.png",
    "rank": 2,
    "record": "11-2",
    "last5": [
@@ -3152,7 +3161,7 @@
    "logo": "logos/3c44fdec0508.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 14,
+   "rank": 13,
    "record": "3-8",
    "last5": [
     {
@@ -3923,8 +3932,8 @@
    "name": "Cholet",
    "logo": "logos/6b3e0a389e1e.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
-   "rank": 7,
+   "league_logo": "logos/c611aab280e5.png",
+   "rank": 8,
    "record": "7-6",
    "last5": [
     {
@@ -4473,7 +4482,7 @@
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 8,
+   "rank": 9,
    "record": "7-5",
    "last5": [
     {
