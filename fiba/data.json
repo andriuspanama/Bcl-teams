@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-19 03:38",
+ "updated": "2026-12-19 11:47",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -179,7 +179,7 @@
    "name": "Trepca",
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 1,
    "record": "10-2",
    "last5": [
@@ -704,7 +704,7 @@
    "name": "Opava",
    "logo": "logos/2b9d2314db05.png",
    "league": "NBL",
-   "league_logo": "logos/d187bee6c341.png",
+   "league_logo": "logos/50067aa1be3f.png",
    "rank": 9,
    "record": "6-11",
    "last5": [
@@ -1618,7 +1618,7 @@
    "name": "Levice",
    "logo": "logos/280469de6fb4.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 3,
    "record": "10-2",
    "last5": [
@@ -2484,7 +2484,7 @@
    "name": "Sporting CP",
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
-   "league_logo": "logos/e985fcdd375b.png",
+   "league_logo": "logos/b924ca13583e.png",
    "rank": 7,
    "record": "5-5",
    "last5": [
@@ -3290,12 +3290,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 11:30",
-     "ts": "2026-12-19T11:30",
-     "opponent": "Gdynia",
-     "venue": "A"
-    },
-    {
      "date": "26.12. 11:30",
      "ts": "2026-12-26T11:30",
      "opponent": "Zielona Gora",
@@ -3309,8 +3303,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 11:30",
-    "opponent": "Gdynia"
+    "date": "26.12. 11:30",
+    "opponent": "Zielona Gora"
    },
    "note": ""
   },
@@ -3626,7 +3620,7 @@
    "name": "Nitra Blue Wings",
    "logo": "logos/3cef783b60c3.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 8,
    "record": "5-5",
    "last5": [
@@ -4326,7 +4320,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 11,
    "record": "4-7",
    "last5": [
@@ -5158,12 +5152,6 @@
    ],
    "fixtures": [
     {
-     "date": "19.12. 10:00",
-     "ts": "2026-12-19T10:00",
-     "opponent": "Bursaspor",
-     "venue": "H"
-    },
-    {
      "date": "26.12. 15:00",
      "ts": "2026-12-26T15:00",
      "opponent": "Besiktas",
@@ -5177,8 +5165,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 10:00",
-    "opponent": "Bursaspor"
+    "date": "26.12. 15:00",
+    "opponent": "Besiktas"
    },
    "note": ""
   },
@@ -5747,6 +5735,12 @@
      "ts": "2026-12-27T15:30",
      "opponent": "Keila Coolbet",
      "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Rigas Zelli",
+     "venue": "H"
     }
    ],
    "next": {
@@ -5759,7 +5753,7 @@
    "name": "Bashkimi",
    "logo": "logos/8072a67893db.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 3,
    "record": "8-4",
    "last5": [
@@ -6329,7 +6323,7 @@
    "name": "Benfica",
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
-   "league_logo": "logos/e985fcdd375b.png",
+   "league_logo": "logos/b924ca13583e.png",
    "rank": 2,
    "record": "9-1",
    "last5": [
@@ -6658,6 +6652,12 @@
      "ts": "2026-12-26T10:00",
      "opponent": "Fenerbahce",
      "venue": "H"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Esenler Erokspor",
+     "venue": "A"
     }
    ],
    "next": {
@@ -6830,7 +6830,7 @@
    "name": "BC Prievidza",
    "logo": "logos/37075e153733.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 1,
    "record": "10-2",
    "last5": [
@@ -7008,6 +7008,12 @@
      "ts": "2026-12-30T17:00",
      "opponent": "Levice",
      "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "MBK Handlova",
+     "venue": "H"
     }
    ],
    "next": {
@@ -7706,6 +7712,12 @@
      "ts": "2026-12-19T17:00",
      "opponent": "Neuchatel",
      "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Zurich",
+     "venue": "H"
     }
    ],
    "next": {
