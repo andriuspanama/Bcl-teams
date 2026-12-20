@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-20 03:23",
+ "updated": "2026-12-20 11:56",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1280,7 +1280,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 9,
    "record": "7-5",
    "last5": [
@@ -1442,12 +1442,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 11:00",
-     "ts": "2026-12-20T11:00",
-     "opponent": "Manresa",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 18:00",
      "ts": "2026-12-27T18:00",
      "opponent": "Valencia",
@@ -1458,11 +1452,17 @@
      "ts": "2026-12-30T18:30",
      "opponent": "MoraBanc Andorra",
      "venue": "H"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Forca Lleida",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "20.12. 11:00",
-    "opponent": "Manresa"
+    "date": "27.12. 18:00",
+    "opponent": "Valencia"
    },
    "note": ""
   },
@@ -1633,6 +1633,12 @@
      "ts": "2026-12-30T16:30",
      "opponent": "Gornik Walbrzych",
      "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Dabrowa Gornicza",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1816,6 +1822,12 @@
      "date": "30.12. 17:00",
      "ts": "2026-12-30T17:00",
      "opponent": "BC Prievidza",
+     "venue": "H"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Nitra Blue Wings",
      "venue": "H"
     }
    ],
@@ -2176,7 +2188,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 13,
    "record": "4-7",
    "last5": [
@@ -2514,6 +2526,12 @@
      "ts": "2026-12-27T15:00",
      "opponent": "Maroussi",
      "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Mykonos",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3182,6 +3200,12 @@
      "ts": "2026-12-26T16:30",
      "opponent": "Strasbourg",
      "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "JL Bourg",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3356,6 +3380,12 @@
      "date": "30.12. 19:00",
      "ts": "2026-12-30T19:00",
      "opponent": "Dabrowa Gornicza",
+     "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Bydgoszcz",
      "venue": "A"
     }
    ],
@@ -3842,6 +3872,12 @@
      "ts": "2026-12-30T17:00",
      "opponent": "Slovan Bratislava",
      "venue": "H"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Levice",
+     "venue": "A"
     }
    ],
    "next": {
@@ -4188,12 +4224,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 11:30",
-     "ts": "2026-12-20T11:30",
-     "opponent": "Dabrowa Gornicza",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 19:00",
      "ts": "2026-12-27T19:00",
      "opponent": "Bydgoszcz",
@@ -4213,8 +4243,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:30",
-    "opponent": "Dabrowa Gornicza"
+    "date": "27.12. 19:00",
+    "opponent": "Bydgoszcz"
    },
    "note": ""
   },
@@ -4379,6 +4409,12 @@
      "ts": "2026-12-27T15:00",
      "opponent": "Vikos",
      "venue": "H"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Aris",
+     "venue": "A"
     }
    ],
    "next": {
@@ -5085,7 +5121,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 5,
    "record": "6-6",
    "last5": [
@@ -6246,6 +6282,12 @@
      "ts": "2026-12-31T16:00",
      "opponent": "Sheffield Sharks",
      "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Leicester Riders",
+     "venue": "H"
     }
    ],
    "next": {
@@ -6415,6 +6457,12 @@
      "ts": "2026-12-27T18:00",
      "opponent": "Horsens",
      "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Team FOG Naestved",
+     "venue": "H"
     }
    ],
    "next": {
@@ -6596,7 +6644,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 11,
    "record": "4-8",
    "last5": [
@@ -6931,7 +6979,14 @@
      "pa": 69
     }
    ],
-   "fixtures": [],
+   "fixtures": [
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Neuchatel",
+     "venue": "H"
+    }
+   ],
    "next": {
     "date": "03.01.2027",
     "opponent": "Neuchatel"
@@ -7515,6 +7570,12 @@
      "date": "27.12. 11:00",
      "ts": "2026-12-27T11:00",
      "opponent": "Olympiacos",
+     "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Kolossos Rhodes",
      "venue": "A"
     }
    ],

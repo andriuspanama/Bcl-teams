@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-20 03:18",
+ "updated": "2026-12-20 11:51",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -151,12 +151,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 11:00",
-     "ts": "2026-12-20T11:00",
-     "opponent": "AEK Athens",
-     "venue": "A"
-    },
-    {
      "date": "27.12. 11:00",
      "ts": "2026-12-27T11:00",
      "opponent": "Mykonos",
@@ -164,8 +158,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:00",
-    "opponent": "AEK Athens"
+    "date": "27.12. 11:00",
+    "opponent": "Mykonos"
    },
    "note": ""
   },
@@ -173,7 +167,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -520,7 +514,7 @@
    "name": "Valencia",
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 2,
    "record": "9-3",
    "last5": [
@@ -682,12 +676,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 11:30",
-     "ts": "2026-12-20T11:30",
-     "opponent": "Tenerife",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 18:00",
      "ts": "2026-12-27T18:00",
      "opponent": "Basquet Girona",
@@ -701,8 +689,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:30",
-    "opponent": "Tenerife"
+    "date": "27.12. 18:00",
+    "opponent": "Basquet Girona"
    },
    "note": ""
   },
@@ -1033,7 +1021,7 @@
    "name": "Real Madrid",
    "logo": "logos/f377a388f5c4.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 1,
    "record": "12-0",
    "last5": [
@@ -2092,7 +2080,7 @@
    "name": "Barcelona",
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 3,
    "record": "8-4",
    "last5": [
@@ -2457,7 +2445,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "8-3",
    "last5": [
@@ -2632,7 +2620,7 @@
    "name": "Baskonia",
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
    "record": "8-4",
    "last5": [
@@ -2794,12 +2782,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 11:30",
-     "ts": "2026-12-20T11:30",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 11:00",
      "ts": "2026-12-27T11:00",
      "opponent": "Breogan",
@@ -2807,8 +2789,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:30",
-    "opponent": "MoraBanc Andorra"
+    "date": "27.12. 11:00",
+    "opponent": "Breogan"
    },
    "note": ""
   },
@@ -2816,7 +2798,7 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 9,
    "record": "7-4",
    "last5": [
