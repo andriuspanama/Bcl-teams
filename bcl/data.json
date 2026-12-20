@@ -1,7 +1,7 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-20 16:31",
- "comp_logo": "logos/a6f9e1a9f508.png",
+ "updated": "2026-12-20 20:55",
+ "comp_logo": "logos/736a7e173080.png",
  "teams": [
   {
    "name": "Rytas",
@@ -401,9 +401,18 @@
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 2,
-   "record": "9-3",
+   "rank": 3,
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "80:74",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "20.12. 15:30",
+     "pf": 74,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "96:89",
@@ -439,18 +448,18 @@
      "date": "21.11. 19:30",
      "pf": 71,
      "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "91:101",
-     "opponent": "Dijon",
-     "venue": "A",
-     "date": "15.11. 15:30",
-     "pf": 101,
-     "pa": 91
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "80:74",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "20.12. 15:30",
+     "pf": 74,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "96:89",
@@ -1125,7 +1134,7 @@
    "logo": "logos/b3e78bcc47c2.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 8,
+   "rank": 9,
    "record": "6-5",
    "last5": [
     {
@@ -2608,8 +2617,8 @@
    "name": "Bamberg",
    "logo": "logos/75017b7879a2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 7,
+   "league_logo": "logos/5408e2e1f9f8.png",
+   "rank": 9,
    "record": "7-5",
    "last5": [
     {
@@ -2992,7 +3001,7 @@
    "logo": "logos/a5e67dc17035.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 9,
+   "rank": 7,
    "record": "4-10",
    "last5": [
     {
@@ -3188,9 +3197,18 @@
    "logo": "logos/3c44fdec0508.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 13,
-   "record": "3-8",
+   "rank": 14,
+   "record": "3-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "78:107",
+     "opponent": "Virtus Bologna",
+     "venue": "H",
+     "date": "20.12. 18:30",
+     "pf": 78,
+     "pa": 107
+    },
     {
      "wl": "L",
      "score": "79:64",
@@ -3226,18 +3244,18 @@
      "date": "14.11. 19:00",
      "pf": 84,
      "pa": 99
-    },
-    {
-     "wl": "L",
-     "score": "78:83",
-     "opponent": "Venezia",
-     "venue": "H",
-     "date": "07.11. 19:00",
-     "pf": 78,
-     "pa": 83
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "78:107",
+     "opponent": "Virtus Bologna",
+     "venue": "H",
+     "date": "20.12. 18:30",
+     "pf": 78,
+     "pa": 107
+    },
     {
      "wl": "L",
      "score": "79:64",
@@ -3340,12 +3358,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 18:30",
-     "ts": "2026-12-20T18:30",
-     "opponent": "Virtus Bologna",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 17:30",
      "ts": "2026-12-27T17:30",
      "opponent": "Scafati",
@@ -3359,8 +3371,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 18:30",
-    "opponent": "Virtus Bologna"
+    "date": "27.12. 17:30",
+    "opponent": "Scafati"
    },
    "note": ""
   },
@@ -3778,10 +3790,19 @@
    "name": "Vechta",
    "logo": "logos/fc078fb0f685.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 10,
-   "record": "5-6",
+   "record": "5-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "102:88",
+     "opponent": "Alba Berlin",
+     "venue": "A",
+     "date": "20.12. 15:30",
+     "pf": 88,
+     "pa": 102
+    },
     {
      "wl": "W",
      "score": "110:102",
@@ -3817,18 +3838,18 @@
      "date": "07.11. 19:00",
      "pf": 99,
      "pa": 90
-    },
-    {
-     "wl": "W",
-     "score": "74:100",
-     "opponent": "Phoenix Hagen",
-     "venue": "A",
-     "date": "30.10. 19:00",
-     "pf": 100,
-     "pa": 74
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "102:88",
+     "opponent": "Alba Berlin",
+     "venue": "A",
+     "date": "20.12. 15:30",
+     "pf": 88,
+     "pa": 102
+    },
     {
      "wl": "W",
      "score": "110:102",
@@ -4147,7 +4168,7 @@
    "logo": "logos/2844daeea498.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 10,
+   "rank": 9,
    "record": "4-6",
    "last5": [
     {
@@ -4313,9 +4334,18 @@
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 6,
-   "record": "8-4",
+   "rank": 5,
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "92:91",
+     "opponent": "Barcelona",
+     "venue": "H",
+     "date": "20.12. 16:00",
+     "pf": 92,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "87:84",
@@ -4351,18 +4381,18 @@
      "date": "22.11. 11:00",
      "pf": 84,
      "pa": 80
-    },
-    {
-     "wl": "L",
-     "score": "76:84",
-     "opponent": "Murcia",
-     "venue": "H",
-     "date": "15.11. 17:00",
-     "pf": 76,
-     "pa": 84
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "92:91",
+     "opponent": "Barcelona",
+     "venue": "H",
+     "date": "20.12. 16:00",
+     "pf": 92,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "87:84",
@@ -4502,10 +4532,19 @@
    "name": "Alba Berlin",
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 9,
-   "record": "7-5",
+   "league_logo": "logos/5408e2e1f9f8.png",
+   "rank": 6,
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "102:88",
+     "opponent": "Vechta",
+     "venue": "H",
+     "date": "20.12. 15:30",
+     "pf": 102,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "88:103",
@@ -4541,18 +4580,18 @@
      "date": "14.11. 19:00",
      "pf": 95,
      "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "102:72",
-     "opponent": "Phoenix Hagen",
-     "venue": "H",
-     "date": "06.11. 19:00",
-     "pf": 102,
-     "pa": 72
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "102:88",
+     "opponent": "Vechta",
+     "venue": "H",
+     "date": "20.12. 15:30",
+     "pf": 102,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "88:103",
@@ -5310,7 +5349,7 @@
    "name": "Bonn",
    "logo": "logos/53eba8f126e3.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 5,
    "record": "8-4",
    "last5": [

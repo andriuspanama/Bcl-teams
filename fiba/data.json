@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-20 17:03",
+ "updated": "2026-12-20 21:28",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -189,9 +189,18 @@
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
    "league_logo": "logos/7647d2406035.png",
-   "rank": 2,
-   "record": "10-2",
+   "rank": 1,
+   "record": "10-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "95:66",
+     "opponent": "Golden Eagle Ylli",
+     "venue": "A",
+     "date": "20.12. 16:00",
+     "pf": 66,
+     "pa": 95
+    },
     {
      "wl": "W",
      "score": "73:70",
@@ -227,18 +236,18 @@
      "date": "15.11. 16:00",
      "pf": 85,
      "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "92:58",
-     "opponent": "Rahoveci",
-     "venue": "H",
-     "date": "08.11. 18:30",
-     "pf": 92,
-     "pa": 58
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "95:66",
+     "opponent": "Golden Eagle Ylli",
+     "venue": "A",
+     "date": "20.12. 16:00",
+     "pf": 66,
+     "pa": 95
+    },
     {
      "wl": "W",
      "score": "73:70",
@@ -2205,8 +2214,17 @@
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
    "rank": 15,
-   "record": "4-7",
+   "record": "4-8",
    "last5": [
+    {
+     "wl": "L",
+     "score": "92:98",
+     "opponent": "Besiktas",
+     "venue": "H",
+     "date": "20.12. 17:30",
+     "pf": 92,
+     "pa": 98
+    },
     {
      "wl": "L",
      "score": "87:81",
@@ -2242,18 +2260,18 @@
      "date": "15.11. 10:00",
      "pf": 57,
      "pa": 93
-    },
-    {
-     "wl": "L",
-     "score": "90:81",
-     "opponent": "Galatasaray",
-     "venue": "A",
-     "date": "08.11. 15:00",
-     "pf": 81,
-     "pa": 90
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "92:98",
+     "opponent": "Besiktas",
+     "venue": "H",
+     "date": "20.12. 17:30",
+     "pf": 92,
+     "pa": 98
+    },
     {
      "wl": "L",
      "score": "87:81",
@@ -2356,12 +2374,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 17:30",
-     "ts": "2026-12-20T17:30",
-     "opponent": "Besiktas",
-     "venue": "H"
-    },
-    {
      "date": "27.12. 15:00",
      "ts": "2026-12-27T15:00",
      "opponent": "Bordo Bandirma",
@@ -2375,8 +2387,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 17:30",
-    "opponent": "Besiktas"
+    "date": "27.12. 15:00",
+    "opponent": "Bordo Bandirma"
    },
    "note": ""
   },
@@ -3563,8 +3575,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 6,
-   "record": "5-5",
+   "record": "5-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "67:77",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "20.12. 17:00",
+     "pf": 67,
+     "pa": 77
+    },
     {
      "wl": "W",
      "score": "74:75",
@@ -3600,18 +3621,18 @@
      "date": "16.11. 19:00",
      "pf": 87,
      "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "60:74",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "07.11. 18:00",
-     "pf": 74,
-     "pa": 60
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "67:77",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "20.12. 17:00",
+     "pf": 67,
+     "pa": 77
+    },
     {
      "wl": "W",
      "score": "74:75",
@@ -3904,8 +3925,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 5,
-   "record": "7-5",
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "70:97",
+     "opponent": "Rigas Juniori",
+     "venue": "A",
+     "date": "20.12. 16:30",
+     "pf": 97,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "81:70",
@@ -3941,18 +3971,18 @@
      "date": "22.11. 15:30",
      "pf": 85,
      "pa": 73
-    },
-    {
-     "wl": "L",
-     "score": "67:70",
-     "opponent": "Tartu Ulikool",
-     "venue": "H",
-     "date": "15.11. 15:00",
-     "pf": 67,
-     "pa": 70
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "70:97",
+     "opponent": "Rigas Juniori",
+     "venue": "A",
+     "date": "20.12. 16:30",
+     "pf": 97,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "81:70",
@@ -4442,7 +4472,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 15,
    "record": "4-8",
    "last5": [
@@ -4978,8 +5008,17 @@
    "league": "Super League",
    "league_logo": "logos/e8b6c8277c1e.png",
    "rank": 2,
-   "record": "8-2",
+   "record": "9-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "98:79",
+     "opponent": "Kozuv",
+     "venue": "H",
+     "date": "20.12. 16:00",
+     "pf": 98,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "65:82",
@@ -5015,18 +5054,18 @@
      "date": "16.11. 18:00",
      "pf": 60,
      "pa": 74
-    },
-    {
-     "wl": "W",
-     "score": "60:79",
-     "opponent": "KK Skopje 2023",
-     "venue": "A",
-     "date": "08.11. 18:00",
-     "pf": 79,
-     "pa": 60
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "98:79",
+     "opponent": "Kozuv",
+     "venue": "H",
+     "date": "20.12. 16:00",
+     "pf": 98,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "65:82",
@@ -5130,7 +5169,7 @@
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 5,
+   "rank": 6,
    "record": "6-6",
    "last5": [
     {
@@ -5903,8 +5942,17 @@
    "league": "Superliga",
    "league_logo": "logos/7647d2406035.png",
    "rank": 3,
-   "record": "8-4",
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "80:103",
+     "opponent": "Peja",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 103,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "92:78",
@@ -5940,18 +5988,18 @@
      "date": "15.11. 18:30",
      "pf": 108,
      "pa": 65
-    },
-    {
-     "wl": "L",
-     "score": "105:86",
-     "opponent": "Golden Eagle Ylli",
-     "venue": "A",
-     "date": "08.11. 16:00",
-     "pf": 86,
-     "pa": 105
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "80:103",
+     "opponent": "Peja",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 103,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "92:78",
@@ -6063,12 +6111,6 @@
    ],
    "fixtures": [
     {
-     "date": "20.12. 18:30",
-     "ts": "2026-12-20T18:30",
-     "opponent": "Peja",
-     "venue": "A"
-    },
-    {
      "date": "26.12. 16:00",
      "ts": "2026-12-26T16:00",
      "opponent": "Vellaznimi",
@@ -6076,8 +6118,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 18:30",
-    "opponent": "Peja"
+    "date": "26.12. 16:00",
+    "opponent": "Vellaznimi"
    },
    "note": ""
   },
@@ -6087,7 +6129,7 @@
    "league": "SLB",
    "league_logo": "logos/f777b3e960be.png",
    "rank": 7,
-   "record": "6-9",
+   "record": "6-10",
    "last5": [
     {
      "wl": "L",
@@ -6656,7 +6698,7 @@
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 12,
+   "rank": 13,
    "record": "4-8",
    "last5": [
     {
@@ -7930,9 +7972,18 @@
    "logo": "logos/c81d0ffece92.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 7,
-   "record": "7-1",
+   "rank": 5,
+   "record": "7-2",
    "last5": [
+    {
+     "wl": "L",
+     "score": "109:99",
+     "opponent": "Botev 2012",
+     "venue": "A",
+     "date": "20.12. 16:00",
+     "pf": 99,
+     "pa": 109
+    },
     {
      "wl": "W",
      "score": "124:71",
@@ -7968,18 +8019,18 @@
      "date": "07.11. 16:00",
      "pf": 85,
      "pa": 69
-    },
-    {
-     "wl": "L",
-     "score": "88:79",
-     "opponent": "Rilski Sportist",
-     "venue": "A",
-     "date": "31.10. 16:00",
-     "pf": 79,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "109:99",
+     "opponent": "Botev 2012",
+     "venue": "A",
+     "date": "20.12. 16:00",
+     "pf": 99,
+     "pa": 109
+    },
     {
      "wl": "W",
      "score": "124:71",
