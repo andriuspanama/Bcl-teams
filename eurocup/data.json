@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-21 03:25",
+ "updated": "2026-12-21 14:07",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -348,7 +348,7 @@
    "name": "Le Mans",
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 2,
    "record": "10-3",
    "last5": [
@@ -701,7 +701,7 @@
    "name": "Tortona",
    "logo": "logos/f9588d476ae8.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 11,
    "record": "5-7",
    "last5": [
@@ -1277,7 +1277,7 @@
    "name": "San Pablo Burgos",
    "logo": "logos/8c836e892c45.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 16,
    "record": "3-10",
    "last5": [
@@ -1470,7 +1470,7 @@
    "name": "Tenerife",
    "logo": "logos/20de4c60a632.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 4,
    "record": "9-4",
    "last5": [
@@ -1663,7 +1663,7 @@
    "name": "Venezia",
    "logo": "logos/47266ad33e87.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 7,
    "record": "7-5",
    "last5": [
@@ -2061,7 +2061,7 @@
    "name": "Maxima Roma",
    "logo": "logos/7f5e62331de8.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 5,
    "record": "8-4",
    "last5": [
@@ -2966,7 +2966,7 @@
    "name": "Basket Napoli",
    "logo": "logos/f2a4af3c006b.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 3,
    "record": "9-3",
    "last5": [
@@ -3693,7 +3693,7 @@
    "name": "JL Bourg",
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 12,
    "record": "4-8",
    "last5": [
@@ -3877,7 +3877,7 @@
    "name": "Trento",
    "logo": "logos/67bf33709c98.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 10,
    "record": "5-7",
    "last5": [
@@ -4984,7 +4984,7 @@
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 13,
    "record": "5-8",
    "last5": [
@@ -5373,7 +5373,7 @@
    "name": "BC Roma",
    "logo": "logos/3b4ce230d807.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 13,
    "record": "3-9",
    "last5": [
@@ -5704,6 +5704,12 @@
      "date": "25.12. 15:30",
      "ts": "2026-12-25T15:30",
      "opponent": "Dubai",
+     "venue": "A"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Perspektiva Ilirija",
      "venue": "A"
     }
    ],

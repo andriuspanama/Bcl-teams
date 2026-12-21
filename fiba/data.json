@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-21 03:40",
+ "updated": "2026-12-21 14:22",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -176,6 +176,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Wurzburg",
      "venue": "A"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Bayern",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1126,7 +1132,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 4,
    "record": "7-4",
    "last5": [
@@ -1295,7 +1301,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 7,
    "record": "8-5",
    "last5": [
@@ -2200,6 +2206,12 @@
      "ts": "2026-12-28T16:00",
      "opponent": "Municipal Galati",
      "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Arges Pitesti",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2571,7 +2583,7 @@
    "name": "Sporting CP",
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
-   "league_logo": "logos/b924ca13583e.png",
+   "league_logo": "logos/e985fcdd375b.png",
    "rank": 5,
    "record": "6-5",
    "last5": [
@@ -2879,6 +2891,12 @@
      "ts": "2026-12-28T16:00",
      "opponent": "Petrolul Ploiesti",
      "venue": "A"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "CSM Targu Mures",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3064,7 +3082,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 10,
    "record": "4-8",
    "last5": [
@@ -3730,6 +3748,12 @@
      "ts": "2026-12-27T15:00",
      "opponent": "Perspektiva Ilirija",
      "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Dubai",
+     "venue": "A"
     }
    ],
    "next": {
@@ -5352,7 +5376,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 9,
    "record": "6-6",
    "last5": [
@@ -6528,7 +6552,7 @@
    "name": "Benfica",
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
-   "league_logo": "logos/b924ca13583e.png",
+   "league_logo": "logos/e985fcdd375b.png",
    "rank": 2,
    "record": "10-1",
    "last5": [
@@ -6881,7 +6905,7 @@
    "name": "Geneva Lions",
    "logo": "logos/6d70f4af8b87.png",
    "league": "SB League",
-   "league_logo": "logos/84ba8e573800.png",
+   "league_logo": "logos/aa275f58a5d2.png",
    "rank": 1,
    "record": "11-0",
    "last5": [
@@ -7790,6 +7814,12 @@
      "ts": "2026-12-28T16:00",
      "opponent": "CSM Targu Mures",
      "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Corona Brasov",
+     "venue": "A"
     }
    ],
    "next": {
@@ -7802,7 +7832,7 @@
    "name": "Fribourg Olympic",
    "logo": "logos/87c0ce08f7ac.png",
    "league": "SB League",
-   "league_logo": "logos/84ba8e573800.png",
+   "league_logo": "logos/aa275f58a5d2.png",
    "rank": 3,
    "record": "8-3",
    "last5": [

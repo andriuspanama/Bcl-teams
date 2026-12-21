@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-21 03:35",
- "comp_logo": "logos/a4426d3c0e5a.png",
+ "updated": "2026-12-21 14:17",
+ "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -541,7 +541,7 @@
    "name": "Valencia",
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 2,
    "record": "9-4",
    "last5": [
@@ -722,6 +722,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Obradoiro CAB",
      "venue": "A"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Real Madrid",
+     "venue": "H"
     }
    ],
    "next": {
@@ -890,6 +896,12 @@
      "date": "25.12. 15:30",
      "ts": "2026-12-25T15:30",
      "opponent": "KK Bosna",
+     "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Vienna Basket",
      "venue": "H"
     }
    ],
@@ -1069,7 +1081,7 @@
    "name": "Real Madrid",
    "logo": "logos/f377a388f5c4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 1,
    "record": "13-0",
    "last5": [
@@ -1250,6 +1262,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Tenerife",
      "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Valencia",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1624,7 +1642,7 @@
    "name": "Paris",
    "logo": "logos/32485d516fe0.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 1,
    "record": "12-1",
    "last5": [
@@ -1811,7 +1829,7 @@
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -2161,7 +2179,7 @@
    "name": "Barcelona",
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 6,
    "record": "8-5",
    "last5": [
@@ -2354,7 +2372,7 @@
    "name": "Olimpia Milano",
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 4,
    "record": "8-4",
    "last5": [
@@ -2722,7 +2740,7 @@
    "name": "Baskonia",
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 3,
    "record": "9-4",
    "last5": [
@@ -3277,6 +3295,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Ulm",
      "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Trier",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3434,6 +3458,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Hapoel Beer Sheva",
      "venue": "A"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Ironi Eilat",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3446,7 +3476,7 @@
    "name": "Lyon-Villeurbanne",
    "logo": "logos/59cea8016204.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 6,
    "record": "8-4",
    "last5": [
