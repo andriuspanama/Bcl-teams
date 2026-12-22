@@ -1,13 +1,13 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-21 14:07",
+ "updated": "2026-12-22 00:13",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
    "logo": "logos/51d8808ecdfb.png",
    "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
+   "league_logo": "logos/07d3791c1460.png",
    "rank": 1,
    "record": "10-0",
    "last5": [
@@ -348,7 +348,7 @@
    "name": "Le Mans",
    "logo": "logos/4493feb9cd0e.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 2,
    "record": "10-3",
    "last5": [
@@ -1277,7 +1277,7 @@
    "name": "San Pablo Burgos",
    "logo": "logos/8c836e892c45.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 16,
    "record": "3-10",
    "last5": [
@@ -1470,7 +1470,7 @@
    "name": "Tenerife",
    "logo": "logos/20de4c60a632.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
    "record": "9-4",
    "last5": [
@@ -3693,7 +3693,7 @@
    "name": "JL Bourg",
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 12,
    "record": "4-8",
    "last5": [
@@ -4258,7 +4258,7 @@
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 4,
+   "rank": 6,
    "record": "7-5",
    "last5": [
     {
@@ -4984,7 +4984,7 @@
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 13,
    "record": "5-8",
    "last5": [

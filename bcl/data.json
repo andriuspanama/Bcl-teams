@@ -1,7 +1,7 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-21 13:49",
- "comp_logo": "logos/a6f9e1a9f508.png",
+ "updated": "2026-12-21 23:55",
+ "comp_logo": "logos/736a7e173080.png",
  "teams": [
   {
    "name": "Rytas",
@@ -400,7 +400,7 @@
    "name": "Nanterre",
    "logo": "logos/73df077a34e1.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 3,
    "record": "9-4",
    "last5": [
@@ -946,7 +946,7 @@
    "name": "Strasbourg",
    "logo": "logos/139b466a9a85.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 7,
    "record": "7-6",
    "last5": [
@@ -1489,7 +1489,7 @@
    "name": "Antwerp Giants",
    "logo": "logos/f22e250d02bb.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/cc3eb03ee169.png",
+   "league_logo": "logos/f0a5f6fa9273.png",
    "rank": 1,
    "record": "9-1",
    "last5": [
@@ -2234,7 +2234,7 @@
    "name": "Murcia",
    "logo": "logos/7e9a6e57e78b.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 8,
    "record": "7-6",
    "last5": [
@@ -2801,7 +2801,7 @@
    "name": "Unicaja",
    "logo": "logos/13f74fd364a6.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 10,
    "record": "6-7",
    "last5": [
@@ -3980,7 +3980,7 @@
    "name": "Cholet",
    "logo": "logos/6b3e0a389e1e.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 8,
    "record": "7-6",
    "last5": [
@@ -4167,8 +4167,8 @@
    "name": "Hapoel Holon",
    "logo": "logos/2844daeea498.png",
    "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
-   "rank": 9,
+   "league_logo": "logos/07d3791c1460.png",
+   "rank": 8,
    "record": "4-6",
    "last5": [
     {
@@ -4333,7 +4333,7 @@
    "name": "Bilbao",
    "logo": "logos/f42c1a3a3146.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 5,
    "record": "9-4",
    "last5": [
@@ -5150,7 +5150,7 @@
    "name": "Joventut Badalona",
    "logo": "logos/c9120d2409c8.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 14,
    "record": "4-9",
    "last5": [
@@ -5539,7 +5539,7 @@
    "name": "FC Porto",
    "logo": "logos/332fca396adb.png",
    "league": "LPB",
-   "league_logo": "logos/e985fcdd375b.png",
+   "league_logo": "logos/b924ca13583e.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -5708,10 +5708,19 @@
    "name": "Bnei Herzliya",
    "logo": "logos/09e78b0bda6d.png",
    "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
-   "rank": 12,
-   "record": "3-6",
+   "league_logo": "logos/07d3791c1460.png",
+   "rank": 9,
+   "record": "4-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "83:84",
+     "opponent": "Hapoel Beer Sheva",
+     "venue": "A",
+     "date": "21.12. 17:45",
+     "pf": 84,
+     "pa": 83
+    },
     {
      "wl": "L",
      "score": "86:87",
@@ -5747,18 +5756,18 @@
      "date": "14.11. 16:30",
      "pf": 71,
      "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "72:75",
-     "opponent": "Maccabi Ashdod",
-     "venue": "H",
-     "date": "09.11. 17:00",
-     "pf": 72,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "83:84",
+     "opponent": "Hapoel Beer Sheva",
+     "venue": "A",
+     "date": "21.12. 17:45",
+     "pf": 84,
+     "pa": 83
+    },
     {
      "wl": "L",
      "score": "86:87",
@@ -5843,12 +5852,6 @@
    ],
    "fixtures": [
     {
-     "date": "21.12. 17:45",
-     "ts": "2026-12-21T17:45",
-     "opponent": "Hapoel Beer Sheva",
-     "venue": "A"
-    },
-    {
      "date": "28.12. 17:55",
      "ts": "2026-12-28T17:55",
      "opponent": "Hapoel Holon",
@@ -5862,8 +5865,8 @@
     }
    ],
    "next": {
-    "date": "21.12. 17:45",
-    "opponent": "Hapoel Beer Sheva"
+    "date": "28.12. 17:55",
+    "opponent": "Hapoel Holon"
    },
    "note": ""
   }
