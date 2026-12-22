@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-22 13:39",
+ "updated": "2026-12-22 23:05",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -1078,371 +1078,6 @@
    "note": ""
   },
   {
-   "name": "Real Madrid",
-   "logo": "logos/f377a388f5c4.png",
-   "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 1,
-   "record": "13-0",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "84:90",
-     "opponent": "Basket Zaragoza",
-     "venue": "A",
-     "date": "20.12. 18:00",
-     "pf": 90,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "104:126",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "12.12. 20:00",
-     "pf": 126,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "83:104",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "08.12. 16:00",
-     "pf": 104,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "116:78",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "06.12. 11:30",
-     "pf": 116,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "84:90",
-     "opponent": "Basket Zaragoza",
-     "venue": "A",
-     "date": "20.12. 18:00",
-     "pf": 90,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "104:126",
-     "opponent": "Breogan",
-     "venue": "A",
-     "date": "12.12. 20:00",
-     "pf": 126,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "83:104",
-     "opponent": "Leyma Coruna",
-     "venue": "A",
-     "date": "08.12. 16:00",
-     "pf": 104,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "116:78",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "06.12. 11:30",
-     "pf": 116,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "84:98",
-     "opponent": "Baskonia",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 98,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "90:71",
-     "opponent": "Murcia",
-     "venue": "H",
-     "date": "08.11. 18:00",
-     "pf": 90,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "90:79",
-     "opponent": "San Pablo Burgos",
-     "venue": "H",
-     "date": "01.11. 11:30",
-     "pf": 90,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "86:122",
-     "opponent": "Forca Lleida",
-     "venue": "A",
-     "date": "25.10. 18:00",
-     "pf": 122,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "119:84",
-     "opponent": "Bilbao",
-     "venue": "H",
-     "date": "18.10. 10:30",
-     "pf": 119,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "120:83",
-     "opponent": "Manresa",
-     "venue": "H",
-     "date": "11.10. 10:00",
-     "pf": 120,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "107:114",
-     "opponent": "Obradoiro CAB",
-     "venue": "A",
-     "date": "04.10. 10:30",
-     "pf": 114,
-     "pa": 107
-    },
-    {
-     "wl": "W",
-     "score": "89:87",
-     "opponent": "Unicaja",
-     "venue": "H",
-     "date": "27.09. 17:00",
-     "pf": 89,
-     "pa": 87
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "27.12. 20:00",
-     "ts": "2026-12-27T20:00",
-     "opponent": "Barcelona",
-     "venue": "A"
-    },
-    {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
-     "opponent": "Tenerife",
-     "venue": "H"
-    },
-    {
-     "date": "04.01.2027",
-     "ts": "2027-01-04T12:00",
-     "opponent": "Valencia",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "27.12. 20:00",
-    "opponent": "Barcelona"
-   },
-   "note": ""
-  },
-  {
-   "name": "Partizan Mozzart Bet",
-   "logo": "logos/b85eb70fe82f.png",
-   "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
-   "rank": 2,
-   "record": "9-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "79:94",
-     "opponent": "Mega Basket",
-     "venue": "A",
-     "date": "20.12. 18:30",
-     "pf": 94,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "81:74",
-     "opponent": "Zadar",
-     "venue": "A",
-     "date": "14.11. 17:30",
-     "pf": 74,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "92:80",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "08.11. 12:00",
-     "pf": 92,
-     "pa": 80
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "79:94",
-     "opponent": "Mega Basket",
-     "venue": "A",
-     "date": "20.12. 18:30",
-     "pf": 94,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "81:74",
-     "opponent": "Zadar",
-     "venue": "A",
-     "date": "14.11. 17:30",
-     "pf": 74,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "92:80",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "08.11. 12:00",
-     "pf": 92,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "97:77",
-     "opponent": "Cluj-Napoca",
-     "venue": "H",
-     "date": "02.11. 12:00",
-     "pf": 97,
-     "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "80:82",
-     "opponent": "Spartak Subotica",
-     "venue": "A",
-     "date": "24.10. 18:30",
-     "pf": 82,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "84:89",
-     "opponent": "KK Bosna",
-     "venue": "A",
-     "date": "18.10. 12:00",
-     "pf": 89,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "99:78",
-     "opponent": "Vienna Basket",
-     "venue": "H",
-     "date": "11.10. 18:00",
-     "pf": 99,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "83:59",
-     "opponent": "Mega Basket",
-     "venue": "H",
-     "date": "05.10. 16:30",
-     "pf": 83,
-     "pa": 59
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "26.12. 15:00",
-     "ts": "2026-12-26T15:00",
-     "opponent": "Cluj-Napoca",
-     "venue": "A"
-    },
-    {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
-     "opponent": "Studentski Centar",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "26.12. 15:00",
-    "opponent": "Cluj-Napoca"
-   },
-   "note": ""
-  },
-  {
    "name": "Zalgiris Kaunas",
    "logo": "logos/207f4b8cf1bd.png",
    "league": "LKL",
@@ -1826,6 +1461,205 @@
    "note": ""
   },
   {
+   "name": "Real Madrid",
+   "logo": "logos/f377a388f5c4.png",
+   "league": "ACB",
+   "league_logo": "logos/c68ff65a02e9.png",
+   "rank": 1,
+   "record": "13-0",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "84:90",
+     "opponent": "Basket Zaragoza",
+     "venue": "A",
+     "date": "20.12. 18:00",
+     "pf": 90,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "91:88",
+     "opponent": "Joventut Badalona",
+     "venue": "H",
+     "date": "22.11. 18:00",
+     "pf": 91,
+     "pa": 88
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "84:90",
+     "opponent": "Basket Zaragoza",
+     "venue": "A",
+     "date": "20.12. 18:00",
+     "pf": 90,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "91:88",
+     "opponent": "Joventut Badalona",
+     "venue": "H",
+     "date": "22.11. 18:00",
+     "pf": 91,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "84:98",
+     "opponent": "Baskonia",
+     "venue": "A",
+     "date": "15.11. 18:00",
+     "pf": 98,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "90:71",
+     "opponent": "Murcia",
+     "venue": "H",
+     "date": "08.11. 18:00",
+     "pf": 90,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "90:79",
+     "opponent": "San Pablo Burgos",
+     "venue": "H",
+     "date": "01.11. 11:30",
+     "pf": 90,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "86:122",
+     "opponent": "Forca Lleida",
+     "venue": "A",
+     "date": "25.10. 18:00",
+     "pf": 122,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "119:84",
+     "opponent": "Bilbao",
+     "venue": "H",
+     "date": "18.10. 10:30",
+     "pf": 119,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "120:83",
+     "opponent": "Manresa",
+     "venue": "H",
+     "date": "11.10. 10:00",
+     "pf": 120,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "107:114",
+     "opponent": "Obradoiro CAB",
+     "venue": "A",
+     "date": "04.10. 10:30",
+     "pf": 114,
+     "pa": 107
+    },
+    {
+     "wl": "W",
+     "score": "89:87",
+     "opponent": "Unicaja",
+     "venue": "H",
+     "date": "27.09. 17:00",
+     "pf": 89,
+     "pa": 87
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "27.12. 20:00",
+     "ts": "2026-12-27T20:00",
+     "opponent": "Barcelona",
+     "venue": "A"
+    },
+    {
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
+     "opponent": "Tenerife",
+     "venue": "H"
+    },
+    {
+     "date": "04.01.2027",
+     "ts": "2027-01-04T12:00",
+     "opponent": "Valencia",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "27.12. 20:00",
+    "opponent": "Barcelona"
+   },
+   "note": ""
+  },
+  {
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
@@ -2006,6 +1840,172 @@
    "next": {
     "date": "26.12. 19:00",
     "opponent": "Tortona"
+   },
+   "note": ""
+  },
+  {
+   "name": "Partizan Mozzart Bet",
+   "logo": "logos/b85eb70fe82f.png",
+   "league": "Adrijos lyga",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 2,
+   "record": "9-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Mega Basket",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 94,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "78:76",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "22.11. 18:30",
+     "pf": 78,
+     "pa": 76
+    },
+    {
+     "wl": "L",
+     "score": "81:74",
+     "opponent": "Zadar",
+     "venue": "A",
+     "date": "14.11. 17:30",
+     "pf": 74,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "92:80",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "08.11. 12:00",
+     "pf": 92,
+     "pa": 80
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Mega Basket",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 94,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "78:76",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "22.11. 18:30",
+     "pf": 78,
+     "pa": 76
+    },
+    {
+     "wl": "L",
+     "score": "81:74",
+     "opponent": "Zadar",
+     "venue": "A",
+     "date": "14.11. 17:30",
+     "pf": 74,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "92:80",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "08.11. 12:00",
+     "pf": 92,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "97:77",
+     "opponent": "Cluj-Napoca",
+     "venue": "H",
+     "date": "02.11. 12:00",
+     "pf": 97,
+     "pa": 77
+    },
+    {
+     "wl": "W",
+     "score": "80:82",
+     "opponent": "Spartak Subotica",
+     "venue": "A",
+     "date": "24.10. 18:30",
+     "pf": 82,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "84:89",
+     "opponent": "KK Bosna",
+     "venue": "A",
+     "date": "18.10. 12:00",
+     "pf": 89,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "99:78",
+     "opponent": "Vienna Basket",
+     "venue": "H",
+     "date": "11.10. 18:00",
+     "pf": 99,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "83:59",
+     "opponent": "Mega Basket",
+     "venue": "H",
+     "date": "05.10. 16:30",
+     "pf": 83,
+     "pa": 59
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "26.12. 15:00",
+     "ts": "2026-12-26T15:00",
+     "opponent": "Cluj-Napoca",
+     "venue": "A"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Studentski Centar",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "26.12. 15:00",
+    "opponent": "Cluj-Napoca"
    },
    "note": ""
   },
@@ -3117,7 +3117,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
    "record": "11-1",
    "last5": [

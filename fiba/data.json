@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-22 13:44",
+ "updated": "2026-12-22 23:10",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -740,7 +740,7 @@
    "name": "Opava",
    "logo": "logos/2b9d2314db05.png",
    "league": "NBL",
-   "league_logo": "logos/d187bee6c341.png",
+   "league_logo": "logos/50067aa1be3f.png",
    "rank": 9,
    "record": "6-12",
    "last5": [
@@ -2580,6 +2580,166 @@
    "note": ""
   },
   {
+   "name": "Rilski Sportist",
+   "logo": "logos/9d7e8294c55f.png",
+   "league": "NBL",
+   "league_logo": "logos/e6f4a097ec8d.png",
+   "rank": 1,
+   "record": "9-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Botev Academic",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 94,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "105:83",
+     "opponent": "Shumen",
+     "venue": "H",
+     "date": "14.12. 16:00",
+     "pf": 105,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "76:90",
+     "opponent": "Balkan",
+     "venue": "A",
+     "date": "04.12. 16:00",
+     "pf": 90,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "84:79",
+     "opponent": "Cherno More",
+     "venue": "H",
+     "date": "22.11. 15:00",
+     "pf": 84,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "76:82",
+     "opponent": "Beroe",
+     "venue": "A",
+     "date": "14.11. 15:00",
+     "pf": 82,
+     "pa": 76
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Botev Academic",
+     "venue": "A",
+     "date": "19.12. 15:00",
+     "pf": 94,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "105:83",
+     "opponent": "Shumen",
+     "venue": "H",
+     "date": "14.12. 16:00",
+     "pf": 105,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "76:90",
+     "opponent": "Balkan",
+     "venue": "A",
+     "date": "04.12. 16:00",
+     "pf": 90,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "84:79",
+     "opponent": "Cherno More",
+     "venue": "H",
+     "date": "22.11. 15:00",
+     "pf": 84,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "76:82",
+     "opponent": "Beroe",
+     "venue": "A",
+     "date": "14.11. 15:00",
+     "pf": 82,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "65:95",
+     "opponent": "Polytechnica",
+     "venue": "A",
+     "date": "07.11. 16:00",
+     "pf": 95,
+     "pa": 65
+    },
+    {
+     "wl": "W",
+     "score": "88:79",
+     "opponent": "Lok. Plovdiv",
+     "venue": "H",
+     "date": "31.10. 16:00",
+     "pf": 88,
+     "pa": 79
+    },
+    {
+     "wl": "L",
+     "score": "86:70",
+     "opponent": "Spartak Pleven",
+     "venue": "A",
+     "date": "25.10. 11:00",
+     "pf": 70,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "114:76",
+     "opponent": "CSKA Sofia",
+     "venue": "H",
+     "date": "17.10. 15:00",
+     "pf": 114,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "64:96",
+     "opponent": "Yambol",
+     "venue": "A",
+     "date": "11.10. 15:20",
+     "pf": 96,
+     "pa": 64
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "28.12. 15:00",
+     "ts": "2026-12-28T15:00",
+     "opponent": "Minyor",
+     "venue": "H"
+    }
+   ],
+   "next": {
+    "date": "28.12. 15:00",
+    "opponent": "Minyor"
+   },
+   "note": ""
+  },
+  {
    "name": "Sporting CP",
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
@@ -2902,166 +3062,6 @@
    "next": {
     "date": "28.12. 16:00",
     "opponent": "Petrolul Ploiesti"
-   },
-   "note": ""
-  },
-  {
-   "name": "Rilski Sportist",
-   "logo": "logos/9d7e8294c55f.png",
-   "league": "NBL",
-   "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 1,
-   "record": "9-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "79:94",
-     "opponent": "Botev Academic",
-     "venue": "A",
-     "date": "19.12. 15:00",
-     "pf": 94,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "105:83",
-     "opponent": "Shumen",
-     "venue": "H",
-     "date": "14.12. 16:00",
-     "pf": 105,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "76:90",
-     "opponent": "Balkan",
-     "venue": "A",
-     "date": "04.12. 16:00",
-     "pf": 90,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "84:79",
-     "opponent": "Cherno More",
-     "venue": "H",
-     "date": "22.11. 15:00",
-     "pf": 84,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "76:82",
-     "opponent": "Beroe",
-     "venue": "A",
-     "date": "14.11. 15:00",
-     "pf": 82,
-     "pa": 76
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "79:94",
-     "opponent": "Botev Academic",
-     "venue": "A",
-     "date": "19.12. 15:00",
-     "pf": 94,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "105:83",
-     "opponent": "Shumen",
-     "venue": "H",
-     "date": "14.12. 16:00",
-     "pf": 105,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "76:90",
-     "opponent": "Balkan",
-     "venue": "A",
-     "date": "04.12. 16:00",
-     "pf": 90,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "84:79",
-     "opponent": "Cherno More",
-     "venue": "H",
-     "date": "22.11. 15:00",
-     "pf": 84,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "76:82",
-     "opponent": "Beroe",
-     "venue": "A",
-     "date": "14.11. 15:00",
-     "pf": 82,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "65:95",
-     "opponent": "Polytechnica",
-     "venue": "A",
-     "date": "07.11. 16:00",
-     "pf": 95,
-     "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "88:79",
-     "opponent": "Lok. Plovdiv",
-     "venue": "H",
-     "date": "31.10. 16:00",
-     "pf": 88,
-     "pa": 79
-    },
-    {
-     "wl": "L",
-     "score": "86:70",
-     "opponent": "Spartak Pleven",
-     "venue": "A",
-     "date": "25.10. 11:00",
-     "pf": 70,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "114:76",
-     "opponent": "CSKA Sofia",
-     "venue": "H",
-     "date": "17.10. 15:00",
-     "pf": 114,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "64:96",
-     "opponent": "Yambol",
-     "venue": "A",
-     "date": "11.10. 15:20",
-     "pf": 96,
-     "pa": 64
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "28.12. 15:00",
-     "ts": "2026-12-28T15:00",
-     "opponent": "Minyor",
-     "venue": "H"
-    }
-   ],
-   "next": {
-    "date": "28.12. 15:00",
-    "opponent": "Minyor"
    },
    "note": ""
   },
@@ -4318,185 +4318,10 @@
    "note": ""
   },
   {
-   "name": "Iraklis",
-   "logo": "logos/c3a29dbb6568.png",
-   "league": "Basket League",
-   "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 8,
-   "record": "4-7",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "87:92",
-     "opponent": "Kolossos Rhodes",
-     "venue": "H",
-     "date": "19.12. 14:00",
-     "pf": 87,
-     "pa": 92
-    },
-    {
-     "wl": "L",
-     "score": "100:93",
-     "opponent": "Panathinaikos",
-     "venue": "A",
-     "date": "13.12. 14:00",
-     "pf": 93,
-     "pa": 100
-    },
-    {
-     "wl": "W",
-     "score": "78:89",
-     "opponent": "Maroussi",
-     "venue": "A",
-     "date": "05.12. 15:00",
-     "pf": 89,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "84:87",
-     "opponent": "AEK Athens",
-     "venue": "H",
-     "date": "21.11. 13:00",
-     "pf": 84,
-     "pa": 87
-    },
-    {
-     "wl": "W",
-     "score": "92:99",
-     "opponent": "Promitheas",
-     "venue": "A",
-     "date": "14.11. 15:30",
-     "pf": 99,
-     "pa": 92
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "87:92",
-     "opponent": "Kolossos Rhodes",
-     "venue": "H",
-     "date": "19.12. 14:00",
-     "pf": 87,
-     "pa": 92
-    },
-    {
-     "wl": "L",
-     "score": "100:93",
-     "opponent": "Panathinaikos",
-     "venue": "A",
-     "date": "13.12. 14:00",
-     "pf": 93,
-     "pa": 100
-    },
-    {
-     "wl": "W",
-     "score": "78:89",
-     "opponent": "Maroussi",
-     "venue": "A",
-     "date": "05.12. 15:00",
-     "pf": 89,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "84:87",
-     "opponent": "AEK Athens",
-     "venue": "H",
-     "date": "21.11. 13:00",
-     "pf": 84,
-     "pa": 87
-    },
-    {
-     "wl": "W",
-     "score": "92:99",
-     "opponent": "Promitheas",
-     "venue": "A",
-     "date": "14.11. 15:30",
-     "pf": 99,
-     "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "95:64",
-     "opponent": "Mykonos",
-     "venue": "H",
-     "date": "07.11. 15:00",
-     "pf": 95,
-     "pa": 64
-    },
-    {
-     "wl": "L",
-     "score": "53:63",
-     "opponent": "PAOK",
-     "venue": "H",
-     "date": "31.10. 15:30",
-     "pf": 53,
-     "pa": 63
-    },
-    {
-     "wl": "L",
-     "score": "94:86",
-     "opponent": "Doxa Lefkadas",
-     "venue": "A",
-     "date": "24.10. 14:00",
-     "pf": 86,
-     "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "71:53",
-     "opponent": "AS Karditsas",
-     "venue": "H",
-     "date": "17.10. 14:00",
-     "pf": 71,
-     "pa": 53
-    },
-    {
-     "wl": "L",
-     "score": "91:89",
-     "opponent": "Peristeri",
-     "venue": "A",
-     "date": "10.10. 12:00",
-     "pf": 89,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "68:78",
-     "opponent": "Olympiacos",
-     "venue": "H",
-     "date": "04.10. 14:30",
-     "pf": 68,
-     "pa": 78
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "27.12. 15:00",
-     "ts": "2026-12-27T15:00",
-     "opponent": "Vikos",
-     "venue": "H"
-    },
-    {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
-     "opponent": "Aris",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "27.12. 15:00",
-    "opponent": "Vikos"
-   },
-   "note": ""
-  },
-  {
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 15,
    "record": "4-8",
    "last5": [
@@ -4679,6 +4504,181 @@
    "next": {
     "date": "27.12. 17:00",
     "opponent": "Bamberg"
+   },
+   "note": ""
+  },
+  {
+   "name": "Iraklis",
+   "logo": "logos/c3a29dbb6568.png",
+   "league": "Basket League",
+   "league_logo": "logos/21f5bcd543ba.png",
+   "rank": 8,
+   "record": "4-7",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "87:92",
+     "opponent": "Kolossos Rhodes",
+     "venue": "H",
+     "date": "19.12. 14:00",
+     "pf": 87,
+     "pa": 92
+    },
+    {
+     "wl": "L",
+     "score": "100:93",
+     "opponent": "Panathinaikos",
+     "venue": "A",
+     "date": "13.12. 14:00",
+     "pf": 93,
+     "pa": 100
+    },
+    {
+     "wl": "W",
+     "score": "78:89",
+     "opponent": "Maroussi",
+     "venue": "A",
+     "date": "05.12. 15:00",
+     "pf": 89,
+     "pa": 78
+    },
+    {
+     "wl": "L",
+     "score": "84:87",
+     "opponent": "AEK Athens",
+     "venue": "H",
+     "date": "21.11. 13:00",
+     "pf": 84,
+     "pa": 87
+    },
+    {
+     "wl": "W",
+     "score": "92:99",
+     "opponent": "Promitheas",
+     "venue": "A",
+     "date": "14.11. 15:30",
+     "pf": 99,
+     "pa": 92
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "87:92",
+     "opponent": "Kolossos Rhodes",
+     "venue": "H",
+     "date": "19.12. 14:00",
+     "pf": 87,
+     "pa": 92
+    },
+    {
+     "wl": "L",
+     "score": "100:93",
+     "opponent": "Panathinaikos",
+     "venue": "A",
+     "date": "13.12. 14:00",
+     "pf": 93,
+     "pa": 100
+    },
+    {
+     "wl": "W",
+     "score": "78:89",
+     "opponent": "Maroussi",
+     "venue": "A",
+     "date": "05.12. 15:00",
+     "pf": 89,
+     "pa": 78
+    },
+    {
+     "wl": "L",
+     "score": "84:87",
+     "opponent": "AEK Athens",
+     "venue": "H",
+     "date": "21.11. 13:00",
+     "pf": 84,
+     "pa": 87
+    },
+    {
+     "wl": "W",
+     "score": "92:99",
+     "opponent": "Promitheas",
+     "venue": "A",
+     "date": "14.11. 15:30",
+     "pf": 99,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "95:64",
+     "opponent": "Mykonos",
+     "venue": "H",
+     "date": "07.11. 15:00",
+     "pf": 95,
+     "pa": 64
+    },
+    {
+     "wl": "L",
+     "score": "53:63",
+     "opponent": "PAOK",
+     "venue": "H",
+     "date": "31.10. 15:30",
+     "pf": 53,
+     "pa": 63
+    },
+    {
+     "wl": "L",
+     "score": "94:86",
+     "opponent": "Doxa Lefkadas",
+     "venue": "A",
+     "date": "24.10. 14:00",
+     "pf": 86,
+     "pa": 94
+    },
+    {
+     "wl": "W",
+     "score": "71:53",
+     "opponent": "AS Karditsas",
+     "venue": "H",
+     "date": "17.10. 14:00",
+     "pf": 71,
+     "pa": 53
+    },
+    {
+     "wl": "L",
+     "score": "91:89",
+     "opponent": "Peristeri",
+     "venue": "A",
+     "date": "10.10. 12:00",
+     "pf": 89,
+     "pa": 91
+    },
+    {
+     "wl": "L",
+     "score": "68:78",
+     "opponent": "Olympiacos",
+     "venue": "H",
+     "date": "04.10. 14:30",
+     "pf": 68,
+     "pa": 78
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "27.12. 15:00",
+     "ts": "2026-12-27T15:00",
+     "opponent": "Vikos",
+     "venue": "H"
+    },
+    {
+     "date": "03.01.2027",
+     "ts": "2027-01-03T12:00",
+     "opponent": "Aris",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "27.12. 15:00",
+    "opponent": "Vikos"
    },
    "note": ""
   },

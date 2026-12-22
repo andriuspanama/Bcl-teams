@@ -1,6 +1,6 @@
 {
  "title": "FIBA Champions League 2026-2027",
- "updated": "2026-12-22 13:11",
+ "updated": "2026-12-22 22:38",
  "comp_logo": "logos/a6f9e1a9f508.png",
  "teams": [
   {
@@ -200,6 +200,193 @@
    "note": ""
   },
   {
+   "name": "Nanterre",
+   "logo": "logos/73df077a34e1.png",
+   "league": "LNB",
+   "league_logo": "logos/c611aab280e5.png",
+   "rank": 3,
+   "record": "9-4",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "80:74",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "20.12. 15:30",
+     "pf": 74,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "96:89",
+     "opponent": "Le Mans",
+     "venue": "H",
+     "date": "17.12. 19:00",
+     "pf": 96,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "95:79",
+     "opponent": "Limoges",
+     "venue": "H",
+     "date": "12.12. 19:30",
+     "pf": 95,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "77:113",
+     "opponent": "Saint Quentin",
+     "venue": "A",
+     "date": "05.12. 17:00",
+     "pf": 113,
+     "pa": 77
+    },
+    {
+     "wl": "L",
+     "score": "71:79",
+     "opponent": "Strasbourg",
+     "venue": "H",
+     "date": "21.11. 19:30",
+     "pf": 71,
+     "pa": 79
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "80:74",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "20.12. 15:30",
+     "pf": 74,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "96:89",
+     "opponent": "Le Mans",
+     "venue": "H",
+     "date": "17.12. 19:00",
+     "pf": 96,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "95:79",
+     "opponent": "Limoges",
+     "venue": "H",
+     "date": "12.12. 19:30",
+     "pf": 95,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "77:113",
+     "opponent": "Saint Quentin",
+     "venue": "A",
+     "date": "05.12. 17:00",
+     "pf": 113,
+     "pa": 77
+    },
+    {
+     "wl": "L",
+     "score": "71:79",
+     "opponent": "Strasbourg",
+     "venue": "H",
+     "date": "21.11. 19:30",
+     "pf": 71,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "91:101",
+     "opponent": "Dijon",
+     "venue": "A",
+     "date": "15.11. 15:30",
+     "pf": 101,
+     "pa": 91
+    },
+    {
+     "wl": "W",
+     "score": "93:81",
+     "opponent": "Chalon/Saone",
+     "venue": "H",
+     "date": "07.11. 17:30",
+     "pf": 93,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "98:101",
+     "opponent": "JL Bourg",
+     "venue": "A",
+     "date": "31.10. 19:30",
+     "pf": 101,
+     "pa": 98
+    },
+    {
+     "wl": "W",
+     "score": "86:69",
+     "opponent": "Cholet",
+     "venue": "H",
+     "date": "24.10. 18:30",
+     "pf": 86,
+     "pa": 69
+    },
+    {
+     "wl": "L",
+     "score": "80:65",
+     "opponent": "Nancy",
+     "venue": "A",
+     "date": "17.10. 16:00",
+     "pf": 65,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "101:73",
+     "opponent": "Gravelines-Dunkerque",
+     "venue": "H",
+     "date": "10.10. 16:00",
+     "pf": 101,
+     "pa": 73
+    },
+    {
+     "wl": "L",
+     "score": "93:83",
+     "opponent": "Roanne",
+     "venue": "A",
+     "date": "02.10. 18:00",
+     "pf": 83,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "78:64",
+     "opponent": "Pau-Orthez",
+     "venue": "H",
+     "date": "26.09. 18:30",
+     "pf": 78,
+     "pa": 64
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "27.12. 15:00",
+     "ts": "2026-12-27T15:00",
+     "opponent": "Boulazac",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "27.12. 15:00",
+    "opponent": "Boulazac"
+   },
+   "note": ""
+  },
+  {
    "name": "Sabah BC",
    "logo": "logos/822d98247b1b.png",
    "league": "Azerbaidžano lyga",
@@ -393,193 +580,6 @@
    "next": {
     "date": "25.12. 16:00",
     "opponent": "Bahcesehir Kol."
-   },
-   "note": ""
-  },
-  {
-   "name": "Nanterre",
-   "logo": "logos/73df077a34e1.png",
-   "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
-   "rank": 3,
-   "record": "9-4",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "80:74",
-     "opponent": "Lyon-Villeurbanne",
-     "venue": "A",
-     "date": "20.12. 15:30",
-     "pf": 74,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "96:89",
-     "opponent": "Le Mans",
-     "venue": "H",
-     "date": "17.12. 19:00",
-     "pf": 96,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "95:79",
-     "opponent": "Limoges",
-     "venue": "H",
-     "date": "12.12. 19:30",
-     "pf": 95,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "77:113",
-     "opponent": "Saint Quentin",
-     "venue": "A",
-     "date": "05.12. 17:00",
-     "pf": 113,
-     "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "71:79",
-     "opponent": "Strasbourg",
-     "venue": "H",
-     "date": "21.11. 19:30",
-     "pf": 71,
-     "pa": 79
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "80:74",
-     "opponent": "Lyon-Villeurbanne",
-     "venue": "A",
-     "date": "20.12. 15:30",
-     "pf": 74,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "96:89",
-     "opponent": "Le Mans",
-     "venue": "H",
-     "date": "17.12. 19:00",
-     "pf": 96,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "95:79",
-     "opponent": "Limoges",
-     "venue": "H",
-     "date": "12.12. 19:30",
-     "pf": 95,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "77:113",
-     "opponent": "Saint Quentin",
-     "venue": "A",
-     "date": "05.12. 17:00",
-     "pf": 113,
-     "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "71:79",
-     "opponent": "Strasbourg",
-     "venue": "H",
-     "date": "21.11. 19:30",
-     "pf": 71,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "91:101",
-     "opponent": "Dijon",
-     "venue": "A",
-     "date": "15.11. 15:30",
-     "pf": 101,
-     "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "93:81",
-     "opponent": "Chalon/Saone",
-     "venue": "H",
-     "date": "07.11. 17:30",
-     "pf": 93,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "98:101",
-     "opponent": "JL Bourg",
-     "venue": "A",
-     "date": "31.10. 19:30",
-     "pf": 101,
-     "pa": 98
-    },
-    {
-     "wl": "W",
-     "score": "86:69",
-     "opponent": "Cholet",
-     "venue": "H",
-     "date": "24.10. 18:30",
-     "pf": 86,
-     "pa": 69
-    },
-    {
-     "wl": "L",
-     "score": "80:65",
-     "opponent": "Nancy",
-     "venue": "A",
-     "date": "17.10. 16:00",
-     "pf": 65,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "101:73",
-     "opponent": "Gravelines-Dunkerque",
-     "venue": "H",
-     "date": "10.10. 16:00",
-     "pf": 101,
-     "pa": 73
-    },
-    {
-     "wl": "L",
-     "score": "93:83",
-     "opponent": "Roanne",
-     "venue": "A",
-     "date": "02.10. 18:00",
-     "pf": 83,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "78:64",
-     "opponent": "Pau-Orthez",
-     "venue": "H",
-     "date": "26.09. 18:30",
-     "pf": 78,
-     "pa": 64
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "27.12. 15:00",
-     "ts": "2026-12-27T15:00",
-     "opponent": "Boulazac",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "27.12. 15:00",
-    "opponent": "Boulazac"
    },
    "note": ""
   },
@@ -1486,170 +1486,10 @@
    "note": ""
   },
   {
-   "name": "Antwerp Giants",
-   "logo": "logos/f22e250d02bb.png",
-   "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
-   "rank": 1,
-   "record": "9-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "89:99",
-     "opponent": "Leiden",
-     "venue": "A",
-     "date": "12.12. 19:00",
-     "pf": 99,
-     "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "86:82",
-     "opponent": "Leuven Bears",
-     "venue": "A",
-     "date": "05.12. 19:30",
-     "pf": 82,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "94:72",
-     "opponent": "Spirou Charleroi",
-     "venue": "H",
-     "date": "21.11. 19:00",
-     "pf": 94,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "78:65",
-     "opponent": "Brussels Basketball",
-     "venue": "H",
-     "date": "14.11. 19:30",
-     "pf": 78,
-     "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "71:82",
-     "opponent": "Oostende",
-     "venue": "A",
-     "date": "08.11. 14:00",
-     "pf": 82,
-     "pa": 71
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "89:99",
-     "opponent": "Leiden",
-     "venue": "A",
-     "date": "12.12. 19:00",
-     "pf": 99,
-     "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "86:82",
-     "opponent": "Leuven Bears",
-     "venue": "A",
-     "date": "05.12. 19:30",
-     "pf": 82,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "94:72",
-     "opponent": "Spirou Charleroi",
-     "venue": "H",
-     "date": "21.11. 19:00",
-     "pf": 94,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "78:65",
-     "opponent": "Brussels Basketball",
-     "venue": "H",
-     "date": "14.11. 19:30",
-     "pf": 78,
-     "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "71:82",
-     "opponent": "Oostende",
-     "venue": "A",
-     "date": "08.11. 14:00",
-     "pf": 82,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "88:80",
-     "opponent": "Limburg",
-     "venue": "H",
-     "date": "31.10. 19:00",
-     "pf": 88,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "109:75",
-     "opponent": "Mechelen",
-     "venue": "H",
-     "date": "24.10. 18:00",
-     "pf": 109,
-     "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "86:125",
-     "opponent": "Den Bosch",
-     "venue": "A",
-     "date": "17.10. 18:00",
-     "pf": 125,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "113:106",
-     "opponent": "Kortrijk",
-     "venue": "H",
-     "date": "10.10. 18:30",
-     "pf": 113,
-     "pa": 106
-    },
-    {
-     "wl": "W",
-     "score": "63:100",
-     "opponent": "Belfius Mons",
-     "venue": "A",
-     "date": "03.10. 18:30",
-     "pf": 100,
-     "pa": 63
-    }
-   ],
-   "fixtures": [
-    {
-     "date": "26.12. 19:30",
-     "ts": "2026-12-26T19:30",
-     "opponent": "Okapi Aalst",
-     "venue": "A"
-    }
-   ],
-   "next": {
-    "date": "26.12. 19:30",
-    "opponent": "Okapi Aalst"
-   },
-   "note": ""
-  },
-  {
    "name": "Salon Vilpas",
    "logo": "logos/047cf29bd231.png",
    "league": "Korisliiga",
-   "league_logo": "logos/2a39fb1c52b4.png",
+   "league_logo": "logos/b10f1d73b114.png",
    "rank": 3,
    "record": "9-6",
    "last5": [
@@ -1859,6 +1699,166 @@
    "next": {
     "date": "28.12. 16:30",
     "opponent": "KTP Kotka Basket"
+   },
+   "note": ""
+  },
+  {
+   "name": "Antwerp Giants",
+   "logo": "logos/f22e250d02bb.png",
+   "league": "BNXT lyga",
+   "league_logo": "logos/f0a5f6fa9273.png",
+   "rank": 1,
+   "record": "9-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "89:99",
+     "opponent": "Leiden",
+     "venue": "A",
+     "date": "12.12. 19:00",
+     "pf": 99,
+     "pa": 89
+    },
+    {
+     "wl": "L",
+     "score": "86:82",
+     "opponent": "Leuven Bears",
+     "venue": "A",
+     "date": "05.12. 19:30",
+     "pf": 82,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "94:72",
+     "opponent": "Spirou Charleroi",
+     "venue": "H",
+     "date": "21.11. 19:00",
+     "pf": 94,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "78:65",
+     "opponent": "Brussels Basketball",
+     "venue": "H",
+     "date": "14.11. 19:30",
+     "pf": 78,
+     "pa": 65
+    },
+    {
+     "wl": "W",
+     "score": "71:82",
+     "opponent": "Oostende",
+     "venue": "A",
+     "date": "08.11. 14:00",
+     "pf": 82,
+     "pa": 71
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "89:99",
+     "opponent": "Leiden",
+     "venue": "A",
+     "date": "12.12. 19:00",
+     "pf": 99,
+     "pa": 89
+    },
+    {
+     "wl": "L",
+     "score": "86:82",
+     "opponent": "Leuven Bears",
+     "venue": "A",
+     "date": "05.12. 19:30",
+     "pf": 82,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "94:72",
+     "opponent": "Spirou Charleroi",
+     "venue": "H",
+     "date": "21.11. 19:00",
+     "pf": 94,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "78:65",
+     "opponent": "Brussels Basketball",
+     "venue": "H",
+     "date": "14.11. 19:30",
+     "pf": 78,
+     "pa": 65
+    },
+    {
+     "wl": "W",
+     "score": "71:82",
+     "opponent": "Oostende",
+     "venue": "A",
+     "date": "08.11. 14:00",
+     "pf": 82,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "88:80",
+     "opponent": "Limburg",
+     "venue": "H",
+     "date": "31.10. 19:00",
+     "pf": 88,
+     "pa": 80
+    },
+    {
+     "wl": "W",
+     "score": "109:75",
+     "opponent": "Mechelen",
+     "venue": "H",
+     "date": "24.10. 18:00",
+     "pf": 109,
+     "pa": 75
+    },
+    {
+     "wl": "W",
+     "score": "86:125",
+     "opponent": "Den Bosch",
+     "venue": "A",
+     "date": "17.10. 18:00",
+     "pf": 125,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "113:106",
+     "opponent": "Kortrijk",
+     "venue": "H",
+     "date": "10.10. 18:30",
+     "pf": 113,
+     "pa": 106
+    },
+    {
+     "wl": "W",
+     "score": "63:100",
+     "opponent": "Belfius Mons",
+     "venue": "A",
+     "date": "03.10. 18:30",
+     "pf": 100,
+     "pa": 63
+    }
+   ],
+   "fixtures": [
+    {
+     "date": "26.12. 19:30",
+     "ts": "2026-12-26T19:30",
+     "opponent": "Okapi Aalst",
+     "venue": "A"
+    }
+   ],
+   "next": {
+    "date": "26.12. 19:30",
+    "opponent": "Okapi Aalst"
    },
    "note": ""
   },
@@ -2617,7 +2617,7 @@
    "name": "Bamberg",
    "logo": "logos/75017b7879a2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 9,
    "record": "7-5",
    "last5": [
@@ -3380,7 +3380,7 @@
    "name": "Pardubice",
    "logo": "logos/1f2fb3cc995c.png",
    "league": "NBL",
-   "league_logo": "logos/d187bee6c341.png",
+   "league_logo": "logos/50067aa1be3f.png",
    "rank": 1,
    "record": "16-2",
    "last5": [
@@ -3790,7 +3790,7 @@
    "name": "Vechta",
    "logo": "logos/fc078fb0f685.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 10,
    "record": "5-7",
    "last5": [
@@ -4532,7 +4532,7 @@
    "name": "Alba Berlin",
    "logo": "logos/6a6627a79bbc.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 6,
    "record": "8-5",
    "last5": [
@@ -4906,7 +4906,7 @@
    "name": "Slavia Prague ERA NBK",
    "logo": "logos/dd8dec9dd0ca.png",
    "league": "NBL",
-   "league_logo": "logos/d187bee6c341.png",
+   "league_logo": "logos/50067aa1be3f.png",
    "rank": 2,
    "record": "15-3",
    "last5": [
@@ -5349,7 +5349,7 @@
    "name": "Bonn",
    "logo": "logos/53eba8f126e3.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 5,
    "record": "8-4",
    "last5": [
