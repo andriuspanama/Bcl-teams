@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-23 04:33",
+ "updated": "2026-12-23 13:30",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1301,7 +1301,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 7,
    "record": "8-5",
    "last5": [
@@ -1500,7 +1500,7 @@
    "name": "Zielona Gora",
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 8,
    "record": "6-5",
    "last5": [
@@ -1859,6 +1859,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Nitra Blue Wings",
      "venue": "H"
+    },
+    {
+     "date": "06.01.2027",
+     "ts": "2027-01-06T12:00",
+     "opponent": "Kosice Wolves",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1871,7 +1877,7 @@
    "name": "Szolnoki Olaj",
    "logo": "logos/e5b6889ee037.png",
    "league": "NB I. A",
-   "league_logo": "logos/e25024497cfd.png",
+   "league_logo": "logos/61a093b35850.png",
    "rank": 5,
    "record": "8-5",
    "last5": [
@@ -2224,7 +2230,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 15,
    "record": "4-8",
    "last5": [
@@ -3082,7 +3088,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 10,
    "record": "4-8",
    "last5": [
@@ -3266,7 +3272,7 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 4,
    "record": "8-3",
    "last5": [
@@ -3935,6 +3941,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Levice",
      "venue": "A"
+    },
+    {
+     "date": "06.01.2027",
+     "ts": "2027-01-06T12:00",
+     "opponent": "Iskra Svit",
+     "venue": "A"
     }
    ],
    "next": {
@@ -4140,7 +4152,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 5,
    "record": "8-3",
    "last5": [
@@ -5192,7 +5204,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 6,
    "record": "6-6",
    "last5": [
@@ -5376,7 +5388,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 9,
    "record": "6-6",
    "last5": [
@@ -5952,6 +5964,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Rigas Zelli",
      "venue": "H"
+    },
+    {
+     "date": "06.01.2027",
+     "ts": "2027-01-06T12:00",
+     "opponent": "Tal Tech",
+     "venue": "H"
     }
    ],
    "next": {
@@ -6377,7 +6395,7 @@
    "name": "Bakken Bears",
    "logo": "logos/50d68c9585bb.png",
    "league": "Basketligaen",
-   "league_logo": "logos/9a891855be95.png",
+   "league_logo": "logos/40f2ae364ba9.png",
    "rank": 3,
    "record": "10-1",
    "last5": [
@@ -6721,7 +6739,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 13,
    "record": "4-8",
    "last5": [
@@ -7261,6 +7279,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "MBK Handlova",
      "venue": "H"
+    },
+    {
+     "date": "06.01.2027",
+     "ts": "2027-01-06T12:00",
+     "opponent": "Slovan Bratislava",
+     "venue": "A"
     }
    ],
    "next": {
