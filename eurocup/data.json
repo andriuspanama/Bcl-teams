@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-25 12:50",
+ "updated": "2026-12-25 22:19",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -885,7 +885,7 @@
    "name": "Rostock",
    "logo": "logos/19774df61812.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 2,
    "record": "9-3",
    "last5": [
@@ -2453,7 +2453,7 @@
    "name": "Frankfurt",
    "logo": "logos/b60aab033f7d.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 7,
    "record": "7-4",
    "last5": [
@@ -3163,7 +3163,7 @@
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 10,
+   "rank": 11,
    "record": "5-7",
    "last5": [
     {
@@ -3521,7 +3521,7 @@
    "name": "Chemnitz",
    "logo": "logos/1ea604e32ed2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 12,
    "record": "5-7",
    "last5": [
@@ -4455,8 +4455,17 @@
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
    "rank": 1,
-   "record": "10-2",
+   "record": "11-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "101:79",
+     "opponent": "Trabzonspor",
+     "venue": "H",
+     "date": "25.12. 16:00",
+     "pf": 101,
+     "pa": 79
+    },
     {
      "wl": "L",
      "score": "87:83",
@@ -4492,18 +4501,18 @@
      "date": "21.11. 15:00",
      "pf": 114,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "57:93",
-     "opponent": "Esenler Erokspor",
-     "venue": "A",
-     "date": "15.11. 10:00",
-     "pf": 93,
-     "pa": 57
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "101:79",
+     "opponent": "Trabzonspor",
+     "venue": "H",
+     "date": "25.12. 16:00",
+     "pf": 101,
+     "pa": 79
+    },
     {
      "wl": "L",
      "score": "87:83",
@@ -4615,12 +4624,6 @@
    ],
    "fixtures": [
     {
-     "date": "25.12. 16:00",
-     "ts": "2026-12-25T16:00",
-     "opponent": "Trabzonspor",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Turk Telekom",
@@ -4628,8 +4631,8 @@
     }
    ],
    "next": {
-    "date": "25.12. 16:00",
-    "opponent": "Trabzonspor"
+    "date": "02.01.2027",
+    "opponent": "Turk Telekom"
    },
    "note": ""
   },
@@ -4812,7 +4815,7 @@
    "name": "Ulm",
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 11,
    "record": "5-7",
    "last5": [
@@ -5577,8 +5580,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 3,
-   "record": "7-3",
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "100:70",
+     "opponent": "Dubai",
+     "venue": "A",
+     "date": "25.12. 15:30",
+     "pf": 70,
+     "pa": 100
+    },
     {
      "wl": "L",
      "score": "76:83",
@@ -5614,18 +5626,18 @@
      "date": "15.11. 16:00",
      "pf": 85,
      "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "91:93",
-     "opponent": "Cluj-Napoca",
-     "venue": "A",
-     "date": "08.11. 10:00",
-     "pf": 93,
-     "pa": 91
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "100:70",
+     "opponent": "Dubai",
+     "venue": "A",
+     "date": "25.12. 15:30",
+     "pf": 70,
+     "pa": 100
+    },
     {
      "wl": "L",
      "score": "76:83",
@@ -5719,12 +5731,6 @@
    ],
    "fixtures": [
     {
-     "date": "25.12. 15:30",
-     "ts": "2026-12-25T15:30",
-     "opponent": "Dubai",
-     "venue": "A"
-    },
-    {
      "date": "04.01.2027",
      "ts": "2027-01-04T12:00",
      "opponent": "Perspektiva Ilirija",
@@ -5732,8 +5738,8 @@
     }
    ],
    "next": {
-    "date": "25.12. 15:30",
-    "opponent": "Dubai"
+    "date": "04.01.2027",
+    "opponent": "Perspektiva Ilirija"
    },
    "note": ""
   },

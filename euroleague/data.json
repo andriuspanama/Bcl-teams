@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-25 13:06",
+ "updated": "2026-12-25 22:34",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -742,8 +742,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
-   "record": "10-1",
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "100:70",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "25.12. 15:30",
+     "pf": 100,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "67:77",
@@ -779,18 +788,18 @@
      "date": "22.11. 18:30",
      "pf": 76,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "93:75",
-     "opponent": "Spartak Subotica",
-     "venue": "H",
-     "date": "15.11. 09:00",
-     "pf": 93,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "100:70",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "25.12. 15:30",
+     "pf": 100,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "67:77",
@@ -893,12 +902,6 @@
    ],
    "fixtures": [
     {
-     "date": "25.12. 15:30",
-     "ts": "2026-12-25T15:30",
-     "opponent": "KK Bosna",
-     "venue": "H"
-    },
-    {
      "date": "04.01.2027",
      "ts": "2027-01-04T12:00",
      "opponent": "Vienna Basket",
@@ -906,8 +909,8 @@
     }
    ],
    "next": {
-    "date": "25.12. 15:30",
-    "opponent": "KK Bosna"
+    "date": "04.01.2027",
+    "opponent": "Vienna Basket"
    },
    "note": ""
   },
@@ -2015,8 +2018,17 @@
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
    "rank": 2,
-   "record": "7-3",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "77:75",
+     "opponent": "Galil Elyon",
+     "venue": "H",
+     "date": "25.12. 11:00",
+     "pf": 77,
+     "pa": 75
+    },
     {
      "wl": "W",
      "score": "78:86",
@@ -2052,18 +2064,18 @@
      "date": "05.12. 17:15",
      "pf": 73,
      "pa": 67
-    },
-    {
-     "wl": "W",
-     "score": "85:60",
-     "opponent": "Ironi Kiryat Ata",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 85,
-     "pa": 60
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "77:75",
+     "opponent": "Galil Elyon",
+     "venue": "H",
+     "date": "25.12. 11:00",
+     "pf": 77,
+     "pa": 75
+    },
     {
      "wl": "W",
      "score": "78:86",
@@ -3286,7 +3298,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
