@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-25 04:09",
+ "updated": "2026-12-25 13:06",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -182,7 +182,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "9-3",
    "last5": [
@@ -2157,12 +2157,6 @@
    ],
    "fixtures": [
     {
-     "date": "25.12. 11:00",
-     "ts": "2026-12-25T11:00",
-     "opponent": "Galil Elyon",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Maccabi Ironi Ramat Gan",
@@ -2170,8 +2164,8 @@
     }
    ],
    "next": {
-    "date": "25.12. 11:00",
-    "opponent": "Galil Elyon"
+    "date": "03.01.2027",
+    "opponent": "Maccabi Ironi Ramat Gan"
    },
    "note": ""
   },
@@ -2360,6 +2354,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Baskonia",
      "venue": "H"
+    },
+    {
+     "date": "08.01.2027",
+     "ts": "2027-01-08T12:00",
+     "opponent": "Manresa",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2556,7 +2556,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "9-3",
    "last5": [
@@ -2939,7 +2939,7 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 5,
    "record": "8-4",
    "last5": [

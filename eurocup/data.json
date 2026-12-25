@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-25 03:53",
+ "updated": "2026-12-25 12:50",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -1458,6 +1458,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "MoraBanc Andorra",
      "venue": "A"
+    },
+    {
+     "date": "08.01.2027",
+     "ts": "2027-01-08T12:00",
+     "opponent": "Tenerife",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1650,6 +1656,12 @@
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Real Madrid",
+     "venue": "A"
+    },
+    {
+     "date": "08.01.2027",
+     "ts": "2027-01-08T12:00",
+     "opponent": "San Pablo Burgos",
      "venue": "A"
     }
    ],
@@ -2782,7 +2794,7 @@
    "name": "Turk Telekom",
    "logo": "logos/1ad3ffdcd02e.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 4,
    "record": "8-4",
    "last5": [
@@ -3150,7 +3162,7 @@
    "name": "Tofas",
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 10,
    "record": "5-7",
    "last5": [
@@ -4441,7 +4453,7 @@
    "name": "Bahcesehir Kol.",
    "logo": "logos/71000f166d36.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 1,
    "record": "10-2",
    "last5": [
@@ -5165,6 +5177,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Basket Zaragoza",
      "venue": "A"
+    },
+    {
+     "date": "08.01.2027",
+     "ts": "2027-01-08T12:00",
+     "opponent": "Barcelona",
+     "venue": "H"
     }
    ],
    "next": {
