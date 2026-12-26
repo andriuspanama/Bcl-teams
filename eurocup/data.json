@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-26 03:51",
+ "updated": "2026-12-26 12:08",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -336,6 +336,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Iraklis",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "AS Karditsas",
+     "venue": "H"
     }
    ],
    "next": {
@@ -523,6 +529,12 @@
      "ts": "2026-12-27T17:30",
      "opponent": "Cholet",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Nancy",
+     "venue": "A"
     }
    ],
    "next": {
@@ -707,6 +719,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Trieste",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Varese",
+     "venue": "A"
     }
    ],
    "next": {
@@ -873,6 +891,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Igokea",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Buducnost",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1063,6 +1087,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Bonn",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Bamberg",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1847,6 +1877,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Udine",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Trento",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2245,6 +2281,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Scafati",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Verona",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3163,7 +3205,7 @@
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 11,
+   "rank": 12,
    "record": "5-7",
    "last5": [
     {
@@ -3334,6 +3376,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Bursaspor",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Besiktas",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3509,6 +3557,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Borac Mozzart",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Cedevita Olimpija",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3877,6 +3931,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Verona",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Venezia",
+     "venue": "H"
     }
    ],
    "next": {
@@ -4060,6 +4120,12 @@
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Nancy",
+     "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Pau-Orthez",
      "venue": "A"
     }
    ],
@@ -4269,7 +4335,7 @@
    "name": "Slask Wroclaw",
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 6,
    "record": "7-5",
    "last5": [
@@ -4441,6 +4507,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Ostrow Wielkopolski",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Dziki Warszawa",
+     "venue": "H"
     }
    ],
    "next": {
@@ -4803,6 +4875,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Peristeri",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Promitheas",
+     "venue": "A"
     }
    ],
    "next": {
@@ -5366,8 +5444,8 @@
      "venue": "H"
     },
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "02.01.2027",
+     "ts": "2027-01-02T12:00",
      "opponent": "Reggiana",
      "venue": "A"
     }
@@ -5880,7 +5958,14 @@
      "pa": 66
     }
    ],
-   "fixtures": [],
+   "fixtures": [
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Botev Academic",
+     "venue": "A"
+    }
+   ],
    "next": {
     "date": "09.01.2027",
     "opponent": "Botev Academic"

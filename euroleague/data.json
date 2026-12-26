@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-26 04:07",
+ "updated": "2026-12-26 12:24",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -184,8 +184,17 @@
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
    "rank": 2,
-   "record": "9-3",
+   "record": "10-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "74:98",
+     "opponent": "Denizli Basket",
+     "venue": "A",
+     "date": "26.12. 10:00",
+     "pf": 98,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "72:70",
@@ -221,18 +230,18 @@
      "date": "22.11. 17:30",
      "pf": 88,
      "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "77:75",
-     "opponent": "Anadolu Efes",
-     "venue": "H",
-     "date": "15.11. 17:30",
-     "pf": 77,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "74:98",
+     "opponent": "Denizli Basket",
+     "venue": "A",
+     "date": "26.12. 10:00",
+     "pf": 98,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "72:70",
@@ -344,21 +353,21 @@
    ],
    "fixtures": [
     {
-     "date": "26.12. 10:00",
-     "ts": "2026-12-26T10:00",
-     "opponent": "Denizli Basket",
-     "venue": "A"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Galatasaray",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Esenler Erokspor",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "26.12. 10:00",
-    "opponent": "Denizli Basket"
+    "date": "02.01.2027",
+    "opponent": "Galatasaray"
    },
    "note": ""
   },
@@ -1621,6 +1630,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Studentski Centar",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Vienna Basket",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2173,6 +2188,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Maccabi Ironi Ramat Gan",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Hapoel Holon",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2740,6 +2761,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Karsiyaka",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Bursaspor",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3123,6 +3150,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Petkim Spor",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Tofas",
+     "venue": "H"
     }
    ],
    "next": {

@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-26 04:12",
+ "updated": "2026-12-26 12:29",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -182,6 +182,12 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Bayern",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Hamburg",
+     "venue": "H"
     }
    ],
    "next": {
@@ -357,6 +363,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Mykonos",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Peristeri",
+     "venue": "A"
     }
    ],
    "next": {
@@ -933,6 +945,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Team FOG Naestved",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Svendborg",
+     "venue": "H"
     }
    ],
    "next": {
@@ -945,7 +963,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/cc3eb03ee169.png",
+   "league_logo": "logos/f0a5f6fa9273.png",
    "rank": 5,
    "record": "7-4",
    "last5": [
@@ -1101,6 +1119,12 @@
      "date": "26.12. 19:30",
      "ts": "2026-12-26T19:30",
      "opponent": "Den Bosch",
+     "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Mechelen",
      "venue": "H"
     }
    ],
@@ -1298,7 +1322,7 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 4,
    "record": "8-3",
    "last5": [
@@ -1451,12 +1475,6 @@
    ],
    "fixtures": [
     {
-     "date": "26.12. 11:30",
-     "ts": "2026-12-26T11:30",
-     "opponent": "Zielona Gora",
-     "venue": "A"
-    },
-    {
      "date": "30.12. 19:00",
      "ts": "2026-12-30T19:00",
      "opponent": "Dabrowa Gornicza",
@@ -1467,11 +1485,17 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Bydgoszcz",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "GTK Gliwice",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "26.12. 11:30",
-    "opponent": "Zielona Gora"
+    "date": "30.12. 19:00",
+    "opponent": "Dabrowa Gornicza"
    },
    "note": ""
   },
@@ -1869,7 +1893,7 @@
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 15,
+   "rank": 14,
    "record": "4-8",
    "last5": [
     {
@@ -2039,6 +2063,12 @@
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Denizli Basket",
+     "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Fenerbahce",
      "venue": "H"
     }
    ],
@@ -2215,6 +2245,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Kolossos Rhodes",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Iraklis",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2399,6 +2435,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "JL Bourg",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Le Mans",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2568,6 +2610,12 @@
      "ts": "2026-12-30T19:30",
      "opponent": "Sporting CP",
      "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "FC Porto",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2755,6 +2803,12 @@
      "ts": "2026-12-27T18:30",
      "opponent": "Sigal Prishtina",
      "venue": "H"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Rahoveci",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2767,7 +2821,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 5,
    "record": "8-3",
    "last5": [
@@ -2935,6 +2989,12 @@
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Torun",
+     "venue": "A"
+    },
+    {
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
+     "opponent": "Slask Wroclaw",
      "venue": "A"
     }
    ],
