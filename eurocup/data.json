@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-26 21:14",
+ "updated": "2026-12-27 03:26",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -552,6 +552,15 @@
    "record": "5-8",
    "last5": [
     {
+     "wl": "L",
+     "score": "109:104",
+     "opponent": "Virtus Bologna",
+     "venue": "A",
+     "date": "26.12. 19:00",
+     "pf": 104,
+     "pa": 109
+    },
+    {
      "wl": "W",
      "score": "93:91",
      "opponent": "Scafati",
@@ -586,18 +595,18 @@
      "date": "22.11. 15:00",
      "pf": 83,
      "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "92:106",
-     "opponent": "Cantu",
-     "venue": "A",
-     "date": "15.11. 16:30",
-     "pf": 106,
-     "pa": 92
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "109:104",
+     "opponent": "Virtus Bologna",
+     "venue": "A",
+     "date": "26.12. 19:00",
+     "pf": 104,
+     "pa": 109
+    },
     {
      "wl": "W",
      "score": "93:91",
@@ -1710,6 +1719,15 @@
    "record": "7-6",
    "last5": [
     {
+     "wl": "L",
+     "score": "90:79",
+     "opponent": "Verona",
+     "venue": "A",
+     "date": "26.12. 19:30",
+     "pf": 79,
+     "pa": 90
+    },
+    {
      "wl": "W",
      "score": "90:85",
      "opponent": "Olimpia Milano",
@@ -1744,18 +1762,18 @@
      "date": "22.11. 18:00",
      "pf": 71,
      "pa": 96
-    },
-    {
-     "wl": "W",
-     "score": "88:81",
-     "opponent": "Maxima Roma",
-     "venue": "H",
-     "date": "15.11. 17:00",
-     "pf": 88,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "90:79",
+     "opponent": "Verona",
+     "venue": "A",
+     "date": "26.12. 19:30",
+     "pf": 79,
+     "pa": 90
+    },
     {
      "wl": "W",
      "score": "90:85",
