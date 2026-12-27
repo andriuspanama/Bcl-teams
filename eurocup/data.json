@@ -1,16 +1,25 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-27 12:22",
+ "updated": "2026-12-27 21:41",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
    "name": "Hapoel Jerusalem",
    "logo": "logos/51d8808ecdfb.png",
    "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
+   "league_logo": "logos/07d3791c1460.png",
    "rank": 1,
-   "record": "10-0",
+   "record": "11-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "92:71",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "27.12. 18:15",
+     "pf": 92,
+     "pa": 71
+    },
     {
      "wl": "W",
      "score": "82:75",
@@ -46,18 +55,18 @@
      "date": "20.11. 11:00",
      "pf": 92,
      "pa": 68
-    },
-    {
-     "wl": "W",
-     "score": "77:82",
-     "opponent": "Maccabi Tel Aviv",
-     "venue": "A",
-     "date": "14.11. 18:55",
-     "pf": 82,
-     "pa": 77
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "92:71",
+     "opponent": "Ironi Kiryat Ata",
+     "venue": "H",
+     "date": "27.12. 18:15",
+     "pf": 92,
+     "pa": 71
+    },
     {
      "wl": "W",
      "score": "82:75",
@@ -151,12 +160,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 18:15",
-     "ts": "2026-12-27T18:15",
-     "opponent": "Ironi Kiryat Ata",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Maccabi Rishon",
@@ -170,19 +173,31 @@
     }
    ],
    "next": {
-    "date": "27.12. 18:15",
-    "opponent": "Ironi Kiryat Ata"
+    "date": "02.01.2027",
+    "opponent": "Maccabi Rishon"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/hapoel-jerusalem/Emu0IzI2/",
+   "league_href": "/basketball/israel/super-league/",
+   "lname": "Hapoel Jerusalem"
   },
   {
    "name": "Aris",
    "logo": "logos/9159a188a936.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 4,
-   "record": "8-3",
+   "rank": 5,
+   "record": "8-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "98:82",
+     "opponent": "Peristeri",
+     "venue": "A",
+     "date": "27.12. 11:00",
+     "pf": 82,
+     "pa": 98
+    },
     {
      "wl": "W",
      "score": "97:69",
@@ -218,18 +233,18 @@
      "date": "21.11. 15:30",
      "pf": 77,
      "pa": 99
-    },
-    {
-     "wl": "W",
-     "score": "100:78",
-     "opponent": "Olympiacos",
-     "venue": "H",
-     "date": "15.11. 15:30",
-     "pf": 100,
-     "pa": 78
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "98:82",
+     "opponent": "Peristeri",
+     "venue": "A",
+     "date": "27.12. 11:00",
+     "pf": 82,
+     "pa": 98
+    },
     {
      "wl": "W",
      "score": "97:69",
@@ -348,7 +363,10 @@
     "date": "03.01.2027",
     "opponent": "Iraklis"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/aris/fND8BWOm/",
+   "league_href": "/basketball/greece/basket-league/",
+   "lname": "Aris"
   },
   {
    "name": "Le Mans",
@@ -356,8 +374,17 @@
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
    "rank": 2,
-   "record": "10-3",
+   "record": "11-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "85:80",
+     "opponent": "Cholet",
+     "venue": "H",
+     "date": "27.12. 17:30",
+     "pf": 85,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "103:83",
@@ -393,18 +420,18 @@
      "date": "05.12. 17:30",
      "pf": 100,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "93:77",
-     "opponent": "Dijon",
-     "venue": "A",
-     "date": "20.11. 19:30",
-     "pf": 77,
-     "pa": 93
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "85:80",
+     "opponent": "Cholet",
+     "venue": "H",
+     "date": "27.12. 17:30",
+     "pf": 85,
+     "pa": 80
+    },
     {
      "wl": "W",
      "score": "103:83",
@@ -525,12 +552,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 17:30",
-     "ts": "2026-12-27T17:30",
-     "opponent": "Cholet",
-     "venue": "H"
-    },
-    {
      "date": "09.01.2027",
      "ts": "2027-01-09T12:00",
      "opponent": "Nancy",
@@ -538,17 +559,20 @@
     }
    ],
    "next": {
-    "date": "27.12. 17:30",
-    "opponent": "Cholet"
+    "date": "09.01.2027",
+    "opponent": "Nancy"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/le-mans/Qqv37Lsk/",
+   "league_href": "/basketball/france/lnb/",
+   "lname": "Le Mans"
   },
   {
    "name": "Tortona",
    "logo": "logos/f9588d476ae8.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 11,
+   "rank": 12,
    "record": "5-8",
    "last5": [
     {
@@ -734,16 +758,28 @@
     "date": "03.01.2027",
     "opponent": "Trieste"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/derthona-tortona/0OZBANVT/",
+   "league_href": "/basketball/italy/lega-a/",
+   "lname": "Tortona"
   },
   {
    "name": "Cedevita Olimpija",
    "logo": "logos/033e24fd5a8f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
-   "rank": 5,
-   "record": "6-4",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 4,
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:57",
+     "opponent": "Siroki Brijeg",
+     "venue": "H",
+     "date": "27.12. 18:00",
+     "pf": 76,
+     "pa": 57
+    },
     {
      "wl": "L",
      "score": "84:76",
@@ -779,18 +815,18 @@
      "date": "15.11. 17:30",
      "pf": 83,
      "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "71:85",
-     "opponent": "Borac Mozzart",
-     "venue": "A",
-     "date": "07.11. 16:00",
-     "pf": 85,
-     "pa": 71
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:57",
+     "opponent": "Siroki Brijeg",
+     "venue": "H",
+     "date": "27.12. 18:00",
+     "pf": 76,
+     "pa": 57
+    },
     {
      "wl": "L",
      "score": "84:76",
@@ -884,12 +920,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 18:00",
-     "ts": "2026-12-27T18:00",
-     "opponent": "Siroki Brijeg",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Igokea",
@@ -903,10 +933,13 @@
     }
    ],
    "next": {
-    "date": "27.12. 18:00",
-    "opponent": "Siroki Brijeg"
+    "date": "03.01.2027",
+    "opponent": "Igokea"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/cedevita-olimpija/M7fraCjJ/",
+   "league_href": "/basketball/europe/admiralbet-aba-league/",
+   "lname": "Cedevita Olimpija"
   },
   {
    "name": "Rostock",
@@ -1105,7 +1138,10 @@
     "date": "31.12. 13:00",
     "opponent": "Alba Berlin"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/rostock/SnRANHqC/",
+   "league_href": "/basketball/germany/bbl/",
+   "lname": "Rostock"
   },
   {
    "name": "Rigas Zelli",
@@ -1310,16 +1346,28 @@
     "date": "02.01.2027",
     "opponent": "Valmiera Glass Via"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/rigas-zelli/bkm7qMiE/",
+   "league_href": "/basketball/europe/latvian-estonian-league/",
+   "lname": "Rigas Zelli"
   },
   {
    "name": "San Pablo Burgos",
    "logo": "logos/8c836e892c45.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 16,
-   "record": "3-10",
+   "record": "3-11",
    "last5": [
+    {
+     "wl": "L",
+     "score": "81:97",
+     "opponent": "Basket Zaragoza",
+     "venue": "H",
+     "date": "27.12. 15:30",
+     "pf": 81,
+     "pa": 97
+    },
     {
      "wl": "L",
      "score": "104:80",
@@ -1355,18 +1403,18 @@
      "date": "06.12. 16:00",
      "pf": 86,
      "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "71:94",
-     "opponent": "Unicaja",
-     "venue": "H",
-     "date": "21.11. 17:00",
-     "pf": 71,
-     "pa": 94
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "81:97",
+     "opponent": "Basket Zaragoza",
+     "venue": "H",
+     "date": "27.12. 15:30",
+     "pf": 81,
+     "pa": 97
+    },
     {
      "wl": "L",
      "score": "104:80",
@@ -1487,12 +1535,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 15:30",
-     "ts": "2026-12-27T15:30",
-     "opponent": "Basket Zaragoza",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "MoraBanc Andorra",
@@ -1512,19 +1554,31 @@
     }
    ],
    "next": {
-    "date": "27.12. 15:30",
-    "opponent": "Basket Zaragoza"
+    "date": "03.01.2027",
+    "opponent": "MoraBanc Andorra"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/san-pablo-burgos/MNsJGyjB/",
+   "league_href": "/basketball/spain/acb/",
+   "lname": "San Pablo Burgos"
   },
   {
    "name": "Tenerife",
    "logo": "logos/20de4c60a632.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
-   "record": "9-4",
+   "record": "10-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "105:88",
+     "opponent": "Bilbao",
+     "venue": "H",
+     "date": "27.12. 12:00",
+     "pf": 105,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "91:97",
@@ -1560,18 +1614,18 @@
      "date": "05.12. 17:00",
      "pf": 92,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "94:82",
-     "opponent": "Barcelona",
-     "venue": "H",
-     "date": "22.11. 17:00",
-     "pf": 94,
-     "pa": 82
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "105:88",
+     "opponent": "Bilbao",
+     "venue": "H",
+     "date": "27.12. 12:00",
+     "pf": 105,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "91:97",
@@ -1714,7 +1768,10 @@
     "date": "02.01.2027",
     "opponent": "Real Madrid"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/tenerife/OfgZ0mtF/",
+   "league_href": "/basketball/spain/acb/",
+   "lname": "Tenerife"
   },
   {
    "name": "Venezia",
@@ -1907,7 +1964,10 @@
     "date": "03.01.2027",
     "opponent": "Udine"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/venezia/nR1rGe9M/",
+   "league_href": "/basketball/italy/lega-a/",
+   "lname": "Venezia"
   },
   {
    "name": "London Lions",
@@ -2121,16 +2181,28 @@
     "date": "02.01.2027",
     "opponent": "Sheffield Sharks"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/london-lions/2L6k5Rg4/",
+   "league_href": "/basketball/united-kingdom/slb/",
+   "lname": "London Lions"
   },
   {
    "name": "Maxima Roma",
    "logo": "logos/7f5e62331de8.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 5,
-   "record": "8-4",
+   "rank": 6,
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "L",
+     "score": "97:96",
+     "opponent": "Olimpia Milano",
+     "venue": "A",
+     "date": "27.12. 15:00",
+     "pf": 96,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "107:103",
@@ -2166,18 +2238,18 @@
      "date": "22.11. 17:00",
      "pf": 108,
      "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "88:81",
-     "opponent": "Venezia",
-     "venue": "A",
-     "date": "15.11. 17:00",
-     "pf": 81,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "97:96",
+     "opponent": "Olimpia Milano",
+     "venue": "A",
+     "date": "27.12. 15:00",
+     "pf": 96,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "107:103",
@@ -2289,12 +2361,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 15:00",
-     "ts": "2026-12-27T15:00",
-     "opponent": "Olimpia Milano",
-     "venue": "A"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Scafati",
@@ -2308,17 +2374,20 @@
     }
    ],
    "next": {
-    "date": "27.12. 15:00",
-    "opponent": "Olimpia Milano"
+    "date": "02.01.2027",
+    "opponent": "Scafati"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/maxima-roma/G2XVt08c/",
+   "league_href": "/basketball/italy/lega-a/",
+   "lname": "Maxima Roma"
   },
   {
    "name": "Siauliai",
    "logo": "logos/df0237e2cde9.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 5,
+   "rank": 6,
    "record": "8-7",
    "last5": [
     {
@@ -2509,14 +2578,17 @@
     "date": "17.01.2027",
     "opponent": "Zalgiris Kaunas"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/siauliai/xG6QEcED/",
+   "league_href": "/basketball/lithuania/lkl/",
+   "lname": "Siauliai"
   },
   {
    "name": "Frankfurt",
    "logo": "logos/b60aab033f7d.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 8,
+   "rank": 7,
    "record": "7-5",
    "last5": [
     {
@@ -2693,14 +2765,17 @@
     "date": "02.01.2027",
     "opponent": "Chemnitz"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/frankfurt/zy99LdBD/",
+   "league_href": "/basketball/germany/bbl/",
+   "lname": "Frankfurt"
   },
   {
    "name": "Cluj-Napoca",
    "logo": "logos/f7d62c645121.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
-   "rank": 6,
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 7,
    "record": "5-6",
    "last5": [
     {
@@ -2858,8 +2933,8 @@
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "09.01.2027",
+     "ts": "2027-01-09T12:00",
      "opponent": "Spartak Subotica",
      "venue": "H"
     }
@@ -2868,7 +2943,10 @@
     "date": "03.01.2027",
     "opponent": "Mega Basket"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/csu-cluj-napoca/Iy6Md8xS/",
+   "league_href": "/basketball/europe/admiralbet-aba-league/",
+   "lname": "Cluj-Napoca"
   },
   {
    "name": "Turk Telekom",
@@ -3061,16 +3139,28 @@
     "date": "02.01.2027",
     "opponent": "Bahcesehir Kol."
    },
-   "note": ""
+   "note": "",
+   "href": "/team/turk-telekom/xzhkYoHf/",
+   "league_href": "/basketball/turkey/super-lig/",
+   "lname": "Turk Telekom"
   },
   {
    "name": "Basket Napoli",
    "logo": "logos/f2a4af3c006b.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 3,
-   "record": "9-3",
+   "rank": 2,
+   "record": "10-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "85:97",
+     "opponent": "Udine",
+     "venue": "A",
+     "date": "27.12. 11:00",
+     "pf": 97,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "84:89",
@@ -3106,18 +3196,18 @@
      "date": "21.11. 18:00",
      "pf": 86,
      "pa": 100
-    },
-    {
-     "wl": "W",
-     "score": "90:89",
-     "opponent": "Trieste",
-     "venue": "H",
-     "date": "15.11. 16:00",
-     "pf": 90,
-     "pa": 89
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "85:97",
+     "opponent": "Udine",
+     "venue": "A",
+     "date": "27.12. 11:00",
+     "pf": 97,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "84:89",
@@ -3245,16 +3335,28 @@
     "date": "03.01.2027",
     "opponent": "Virtus Bologna"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/basket-napoli/CMsg9VYk/",
+   "league_href": "/basketball/italy/lega-a/",
+   "lname": "Basket Napoli"
   },
   {
    "name": "Tofas",
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 12,
-   "record": "5-7",
+   "rank": 7,
+   "record": "6-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "65:77",
+     "opponent": "Karsiyaka",
+     "venue": "A",
+     "date": "27.12. 12:30",
+     "pf": 77,
+     "pa": 65
+    },
     {
      "wl": "W",
      "score": "100:79",
@@ -3290,18 +3392,18 @@
      "date": "21.11. 12:30",
      "pf": 78,
      "pa": 95
-    },
-    {
-     "wl": "W",
-     "score": "75:61",
-     "opponent": "Trabzonspor",
-     "venue": "H",
-     "date": "14.11. 12:30",
-     "pf": 75,
-     "pa": 61
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "65:77",
+     "opponent": "Karsiyaka",
+     "venue": "A",
+     "date": "27.12. 12:30",
+     "pf": 77,
+     "pa": 65
+    },
     {
      "wl": "W",
      "score": "100:79",
@@ -3413,12 +3515,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 12:30",
-     "ts": "2026-12-27T12:30",
-     "opponent": "Karsiyaka",
-     "venue": "A"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Bursaspor",
@@ -3432,16 +3528,19 @@
     }
    ],
    "next": {
-    "date": "27.12. 12:30",
-    "opponent": "Karsiyaka"
+    "date": "02.01.2027",
+    "opponent": "Bursaspor"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/tofas/ljIF1MyG/",
+   "league_href": "/basketball/turkey/super-lig/",
+   "lname": "Tofas"
   },
   {
    "name": "Buducnost",
    "logo": "logos/de310ea8139a.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "9-3",
    "last5": [
@@ -3619,7 +3718,10 @@
     "date": "02.01.2027",
     "opponent": "Borac Mozzart"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/buducnost/6s1E9IqE/",
+   "league_href": "/basketball/europe/admiralbet-aba-league/",
+   "lname": "Buducnost"
   },
   {
    "name": "Chemnitz",
@@ -3812,16 +3914,28 @@
     "date": "02.01.2027",
     "opponent": "Frankfurt"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/chemnitz/hInQh5sp/",
+   "league_href": "/basketball/germany/bbl/",
+   "lname": "Chemnitz"
   },
   {
    "name": "Trento",
    "logo": "logos/67bf33709c98.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 10,
-   "record": "5-7",
+   "rank": 11,
+   "record": "5-8",
    "last5": [
+    {
+     "wl": "L",
+     "score": "85:78",
+     "opponent": "Trieste",
+     "venue": "A",
+     "date": "27.12. 16:00",
+     "pf": 78,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "91:90",
@@ -3857,18 +3971,18 @@
      "date": "21.11. 18:00",
      "pf": 100,
      "pa": 86
-    },
-    {
-     "wl": "L",
-     "score": "75:88",
-     "opponent": "Virtus Bologna",
-     "venue": "H",
-     "date": "15.11. 18:00",
-     "pf": 75,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "85:78",
+     "opponent": "Trieste",
+     "venue": "A",
+     "date": "27.12. 16:00",
+     "pf": 78,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "91:90",
@@ -3980,12 +4094,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 16:00",
-     "ts": "2026-12-27T16:00",
-     "opponent": "Trieste",
-     "venue": "A"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Verona",
@@ -3999,19 +4107,31 @@
     }
    ],
    "next": {
-    "date": "27.12. 16:00",
-    "opponent": "Trieste"
+    "date": "02.01.2027",
+    "opponent": "Verona"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/trento/ITNxcZJl/",
+   "league_href": "/basketball/italy/lega-a/",
+   "lname": "Trento"
   },
   {
    "name": "JL Bourg",
    "logo": "logos/9d72029dcb5c.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 10,
-   "record": "4-8",
+   "rank": 12,
+   "record": "4-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "78:82",
+     "opponent": "Limoges",
+     "venue": "H",
+     "date": "27.12. 15:30",
+     "pf": 78,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "86:90",
@@ -4047,18 +4167,18 @@
      "date": "22.11. 18:00",
      "pf": 101,
      "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "77:90",
-     "opponent": "Roanne",
-     "venue": "H",
-     "date": "14.11. 17:30",
-     "pf": 77,
-     "pa": 90
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "78:82",
+     "opponent": "Limoges",
+     "venue": "H",
+     "date": "27.12. 15:30",
+     "pf": 78,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "86:90",
@@ -4170,12 +4290,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 15:30",
-     "ts": "2026-12-27T15:30",
-     "opponent": "Limoges",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Nancy",
@@ -4189,19 +4303,31 @@
     }
    ],
    "next": {
-    "date": "27.12. 15:30",
-    "opponent": "Limoges"
+    "date": "03.01.2027",
+    "opponent": "Nancy"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/jl-bourg/A5BNuIF5/",
+   "league_href": "/basketball/france/lnb/",
+   "lname": "JL Bourg"
   },
   {
    "name": "Neptunas",
    "logo": "logos/8f6e785c3294.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 6,
-   "record": "7-7",
+   "rank": 5,
+   "record": "8-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "70:92",
+     "opponent": "Nevezis",
+     "venue": "A",
+     "date": "27.12. 17:10",
+     "pf": 92,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "71:103",
@@ -4237,18 +4363,18 @@
      "date": "21.11. 15:00",
      "pf": 105,
      "pa": 82
-    },
-    {
-     "wl": "L",
-     "score": "87:82",
-     "opponent": "Zalgiris Kaunas",
-     "venue": "A",
-     "date": "15.11. 14:50",
-     "pf": 82,
-     "pa": 87
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "70:92",
+     "opponent": "Nevezis",
+     "venue": "A",
+     "date": "27.12. 17:10",
+     "pf": 92,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "71:103",
@@ -4376,26 +4502,22 @@
      "pa": 93
     }
    ],
-   "fixtures": [
-    {
-     "date": "27.12. 17:10",
-     "ts": "2026-12-27T17:10",
-     "opponent": "Nevezis",
-     "venue": "A"
-    }
-   ],
+   "fixtures": [],
    "next": {
-    "date": "27.12. 17:10",
-    "opponent": "Nevezis"
+    "date": "16.01.2027",
+    "opponent": "Rytas"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/neptunas/pUCKb7F3/",
+   "league_href": "/basketball/lithuania/lkl/",
+   "lname": "Neptunas"
   },
   {
    "name": "Slask Wroclaw",
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 2,
+   "rank": 4,
    "record": "8-5",
    "last5": [
     {
@@ -4581,7 +4703,10 @@
     "date": "02.01.2027",
     "opponent": "Ostrow Wielkopolski"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/slask-wroclaw/AJa8Xj5a/",
+   "league_href": "/basketball/poland/basket-liga/",
+   "lname": "Slask Wroclaw"
   },
   {
    "name": "Bahcesehir Kol.",
@@ -4774,16 +4899,28 @@
     "date": "02.01.2027",
     "opponent": "Turk Telekom"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/bahcesehir-koleji/AJURGI1d/",
+   "league_href": "/basketball/turkey/super-lig/",
+   "lname": "Bahcesehir Kol."
   },
   {
    "name": "PAOK",
    "logo": "logos/85cac5338816.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 2,
-   "record": "9-2",
+   "rank": 3,
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "75:76",
+     "opponent": "Panathinaikos",
+     "venue": "H",
+     "date": "27.12. 15:30",
+     "pf": 75,
+     "pa": 76
+    },
     {
      "wl": "L",
      "score": "86:70",
@@ -4819,18 +4956,18 @@
      "date": "21.11. 15:30",
      "pf": 99,
      "pa": 77
-    },
-    {
-     "wl": "W",
-     "score": "69:74",
-     "opponent": "AS Karditsas",
-     "venue": "A",
-     "date": "14.11. 15:30",
-     "pf": 74,
-     "pa": 69
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "75:76",
+     "opponent": "Panathinaikos",
+     "venue": "H",
+     "date": "27.12. 15:30",
+     "pf": 75,
+     "pa": 76
+    },
     {
      "wl": "L",
      "score": "86:70",
@@ -4933,12 +5070,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 15:30",
-     "ts": "2026-12-27T15:30",
-     "opponent": "Panathinaikos",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Peristeri",
@@ -4952,10 +5083,13 @@
     }
    ],
    "next": {
-    "date": "27.12. 15:30",
-    "opponent": "Panathinaikos"
+    "date": "03.01.2027",
+    "opponent": "Peristeri"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/paok/4UTqgXPe/",
+   "league_href": "/basketball/greece/basket-league/",
+   "lname": "PAOK"
   },
   {
    "name": "Ulm",
@@ -5148,16 +5282,28 @@
     "date": "02.01.2027",
     "opponent": "Bayern"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/ulm/fcks1zeJ/",
+   "league_href": "/basketball/germany/bbl/",
+   "lname": "Ulm"
   },
   {
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
-   "rank": 13,
-   "record": "5-8",
+   "league_logo": "logos/c68ff65a02e9.png",
+   "rank": 14,
+   "record": "5-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "83:69",
+     "opponent": "Joventut Badalona",
+     "venue": "A",
+     "date": "27.12. 11:00",
+     "pf": 69,
+     "pa": 83
+    },
     {
      "wl": "L",
      "score": "91:92",
@@ -5193,18 +5339,18 @@
      "date": "06.12. 11:00",
      "pf": 104,
      "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "90:86",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H",
-     "date": "21.11. 18:30",
-     "pf": 90,
-     "pa": 86
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "83:69",
+     "opponent": "Joventut Badalona",
+     "venue": "A",
+     "date": "27.12. 11:00",
+     "pf": 69,
+     "pa": 83
+    },
     {
      "wl": "L",
      "score": "91:92",
@@ -5347,7 +5493,10 @@
     "date": "03.01.2027",
     "opponent": "Basket Zaragoza"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/manresa/KAm6vlvR/",
+   "league_href": "/basketball/spain/acb/",
+   "lname": "Manresa"
   },
   {
    "name": "BC Roma",
@@ -5355,8 +5504,17 @@
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
    "rank": 13,
-   "record": "3-9",
+   "record": "4-9",
    "last5": [
+    {
+     "wl": "W",
+     "score": "94:89",
+     "opponent": "Cantu",
+     "venue": "H",
+     "date": "27.12. 11:00",
+     "pf": 94,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "84:70",
@@ -5392,18 +5550,18 @@
      "date": "22.11. 17:00",
      "pf": 110,
      "pa": 117
-    },
-    {
-     "wl": "L",
-     "score": "88:89",
-     "opponent": "Verona",
-     "venue": "H",
-     "date": "14.11. 19:30",
-     "pf": 88,
-     "pa": 89
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "94:89",
+     "opponent": "Cantu",
+     "venue": "H",
+     "date": "27.12. 11:00",
+     "pf": 94,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "84:70",
@@ -5531,16 +5689,28 @@
     "date": "02.01.2027",
     "opponent": "Reggiana"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/bc-roma/lGVwuvwA/",
+   "league_href": "/basketball/italy/lega-a/",
+   "lname": "BC Roma"
   },
   {
    "name": "Lietkabelis",
    "logo": "logos/08f415e7e063.png",
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 3,
-   "record": "9-5",
+   "rank": 2,
+   "record": "10-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "98:106",
+     "opponent": "Rytas",
+     "venue": "A",
+     "date": "27.12. 14:50",
+     "pf": 106,
+     "pa": 98
+    },
     {
      "wl": "W",
      "score": "74:81",
@@ -5576,18 +5746,18 @@
      "date": "22.11. 14:50",
      "pf": 94,
      "pa": 123
-    },
-    {
-     "wl": "W",
-     "score": "73:81",
-     "opponent": "Taurage",
-     "venue": "A",
-     "date": "14.11. 15:00",
-     "pf": 81,
-     "pa": 73
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "98:106",
+     "opponent": "Rytas",
+     "venue": "A",
+     "date": "27.12. 14:50",
+     "pf": 106,
+     "pa": 98
+    },
     {
      "wl": "W",
      "score": "74:81",
@@ -5715,26 +5885,22 @@
      "pa": 82
     }
    ],
-   "fixtures": [
-    {
-     "date": "27.12. 14:50",
-     "ts": "2026-12-27T14:50",
-     "opponent": "Rytas",
-     "venue": "A"
-    }
-   ],
+   "fixtures": [],
    "next": {
-    "date": "27.12. 14:50",
-    "opponent": "Rytas"
+    "date": "17.01.2027",
+    "opponent": "Gargzdai"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/lietkabelis/vVYAjqNq/",
+   "league_href": "/basketball/lithuania/lkl/",
+   "lname": "Lietkabelis"
   },
   {
    "name": "KK Bosna",
    "logo": "logos/d5a2eeb63c29.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
-   "rank": 3,
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 4,
    "record": "7-4",
    "last5": [
     {
@@ -5890,13 +6056,22 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Perspektiva Ilirija",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Studentski Centar",
+     "venue": "H"
     }
    ],
    "next": {
     "date": "04.01.2027",
     "opponent": "Perspektiva Ilirija"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/kk-bosna/fDSNcFi7/",
+   "league_href": "/basketball/europe/admiralbet-aba-league/",
+   "lname": "KK Bosna"
   },
   {
    "name": "Balkan",
@@ -6047,7 +6222,10 @@
     "date": "09.01.2027",
     "opponent": "Botev Academic"
    },
-   "note": ""
+   "note": "",
+   "href": "/team/balkan/8WQx44xi/",
+   "league_href": "/basketball/bulgaria/nbl/",
+   "lname": "Balkan"
   }
  ]
 }
