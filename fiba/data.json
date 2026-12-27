@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-27 03:48",
+ "updated": "2026-12-27 12:43",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1319,6 +1319,12 @@
      "ts": "2027-01-01T12:00",
      "opponent": "Bordo Bandirma",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Denizli Basket",
+     "venue": "A"
     }
    ],
    "next": {
@@ -1714,7 +1720,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 7,
    "record": "8-5",
    "last5": [
@@ -1900,6 +1906,12 @@
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Forca Lleida",
+     "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Real Madrid",
      "venue": "A"
     }
    ],
@@ -2256,12 +2268,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Olympiacos",
-     "venue": "A"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Kolossos Rhodes",
@@ -2275,8 +2281,8 @@
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Olympiacos"
+    "date": "03.01.2027",
+    "opponent": "Kolossos Rhodes"
    },
    "note": ""
   },

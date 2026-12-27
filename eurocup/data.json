@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-27 03:26",
+ "updated": "2026-12-27 12:22",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -161,6 +161,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Maccabi Rishon",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Galil Elyon",
+     "venue": "H"
     }
    ],
    "next": {
@@ -326,12 +332,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Peristeri",
-     "venue": "A"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Iraklis",
@@ -345,8 +345,8 @@
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Peristeri"
+    "date": "03.01.2027",
+    "opponent": "Iraklis"
    },
    "note": ""
   },
@@ -740,7 +740,7 @@
    "name": "Cedevita Olimpija",
    "logo": "logos/033e24fd5a8f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 5,
    "record": "6-4",
    "last5": [
@@ -1316,7 +1316,7 @@
    "name": "San Pablo Burgos",
    "logo": "logos/8c836e892c45.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 16,
    "record": "3-10",
    "last5": [
@@ -1503,6 +1503,12 @@
      "ts": "2027-01-08T12:00",
      "opponent": "Tenerife",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Leyma Coruna",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1515,7 +1521,7 @@
    "name": "Tenerife",
    "logo": "logos/20de4c60a632.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 4,
    "record": "9-4",
    "last5": [
@@ -1686,12 +1692,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 12:00",
-     "ts": "2026-12-27T12:00",
-     "opponent": "Bilbao",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Real Madrid",
@@ -1702,11 +1702,17 @@
      "ts": "2027-01-08T12:00",
      "opponent": "San Pablo Burgos",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Breogan",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "27.12. 12:00",
-    "opponent": "Bilbao"
+    "date": "02.01.2027",
+    "opponent": "Real Madrid"
    },
    "note": ""
   },
@@ -1907,7 +1913,7 @@
    "name": "London Lions",
    "logo": "logos/4fd864cb00b2.png",
    "league": "SLB",
-   "league_logo": "logos/f777b3e960be.png",
+   "league_logo": "logos/bfd4ead64284.png",
    "rank": 1,
    "record": "12-4",
    "last5": [
@@ -2675,6 +2681,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Chemnitz",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Bayern",
+     "venue": "H"
     }
    ],
    "next": {
@@ -2687,7 +2699,7 @@
    "name": "Cluj-Napoca",
    "logo": "logos/f7d62c645121.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 6,
    "record": "5-6",
    "last5": [
@@ -2844,6 +2856,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Mega Basket",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Spartak Subotica",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3031,6 +3049,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Bahcesehir Kol.",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Cayirova",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3205,21 +3229,21 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Udine",
-     "venue": "A"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Virtus Bologna",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Treviso",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Udine"
+    "date": "03.01.2027",
+    "opponent": "Virtus Bologna"
    },
    "note": ""
   },
@@ -3417,7 +3441,7 @@
    "name": "Buducnost",
    "logo": "logos/de310ea8139a.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 1,
    "record": "9-3",
    "last5": [
@@ -3776,6 +3800,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Frankfurt",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Ulm",
+     "venue": "A"
     }
    ],
    "next": {
@@ -4732,6 +4762,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Turk Telekom",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Galatasaray",
+     "venue": "H"
     }
    ],
    "next": {
@@ -5100,6 +5136,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Bayern",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Chemnitz",
+     "venue": "H"
     }
    ],
    "next": {
@@ -5112,7 +5154,7 @@
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 13,
    "record": "5-8",
    "last5": [
@@ -5283,12 +5325,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Joventut Badalona",
-     "venue": "A"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Basket Zaragoza",
@@ -5299,11 +5335,17 @@
      "ts": "2027-01-08T12:00",
      "opponent": "Barcelona",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Murcia",
+     "venue": "A"
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Joventut Badalona"
+    "date": "03.01.2027",
+    "opponent": "Basket Zaragoza"
    },
    "note": ""
   },
@@ -5473,21 +5515,21 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Cantu",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Reggiana",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Olimpia Milano",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Cantu"
+    "date": "02.01.2027",
+    "opponent": "Reggiana"
    },
    "note": ""
   },
@@ -5691,7 +5733,7 @@
    "name": "KK Bosna",
    "logo": "logos/d5a2eeb63c29.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 3,
    "record": "7-4",
    "last5": [

@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-27 03:43",
+ "updated": "2026-12-27 12:38",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -160,21 +160,21 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Mykonos",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Panathinaikos",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Vikos",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Mykonos"
+    "date": "03.01.2027",
+    "opponent": "Panathinaikos"
    },
    "note": ""
   },
@@ -538,6 +538,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Olympiacos",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Maroussi",
+     "venue": "A"
     }
    ],
    "next": {
@@ -550,7 +556,7 @@
    "name": "Valencia",
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 2,
    "record": "9-4",
    "last5": [
@@ -737,6 +743,12 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Real Madrid",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Bilbao",
+     "venue": "H"
     }
    ],
    "next": {
@@ -749,7 +761,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -915,6 +927,12 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Vienna Basket",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Mega Basket",
+     "venue": "H"
     }
    ],
    "next": {
@@ -927,7 +945,7 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -1081,6 +1099,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Cibona",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "KK Krka Novo mesto",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1093,7 +1117,7 @@
    "name": "Real Madrid",
    "logo": "logos/f377a388f5c4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 1,
    "record": "13-0",
    "last5": [
@@ -1280,6 +1304,12 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Valencia",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Basquet Girona",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1467,6 +1497,12 @@
      "ts": "2027-01-03T12:00",
      "opponent": "Basket Napoli",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Cantu",
+     "venue": "H"
     }
    ],
    "next": {
@@ -1479,7 +1515,7 @@
    "name": "Partizan Mozzart Bet",
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 2,
    "record": "9-2",
    "last5": [
@@ -2030,7 +2066,14 @@
      "pa": 73
     }
    ],
-   "fixtures": [],
+   "fixtures": [
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Nanterre",
+     "venue": "A"
+    }
+   ],
    "next": {
     "date": "10.01.2027",
     "opponent": "Nanterre"
@@ -2216,7 +2259,7 @@
    "name": "Barcelona",
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 6,
    "record": "8-5",
    "last5": [
@@ -2403,6 +2446,12 @@
      "ts": "2027-01-08T12:00",
      "opponent": "Manresa",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "MoraBanc Andorra",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2587,6 +2636,12 @@
      "ts": "2027-01-02T12:00",
      "opponent": "Varese",
      "venue": "H"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "BC Roma",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2792,7 +2847,7 @@
    "name": "Baskonia",
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 3,
    "record": "9-4",
    "last5": [
@@ -2963,12 +3018,6 @@
    ],
    "fixtures": [
     {
-     "date": "27.12. 11:00",
-     "ts": "2026-12-27T11:00",
-     "opponent": "Breogan",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Barcelona",
@@ -2979,11 +3028,17 @@
      "ts": "2027-01-06T12:00",
      "opponent": "Basket Zaragoza",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Unicaja",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Breogan"
+    "date": "03.01.2027",
+    "opponent": "Barcelona"
    },
    "note": ""
   },
@@ -3338,6 +3393,12 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Ironi Eilat",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Bnei Herzliya",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3537,6 +3598,12 @@
      "ts": "2027-01-04T12:00",
      "opponent": "Trier",
      "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Frankfurt",
+     "venue": "A"
     }
    ],
    "next": {
@@ -3723,6 +3790,12 @@
      "date": "28.12. 17:30",
      "ts": "2026-12-28T17:30",
      "opponent": "Chalon/Saone",
+     "venue": "A"
+    },
+    {
+     "date": "10.01.2027",
+     "ts": "2027-01-10T12:00",
+     "opponent": "Boulazac",
      "venue": "A"
     }
    ],
