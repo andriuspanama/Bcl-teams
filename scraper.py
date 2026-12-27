@@ -497,6 +497,60 @@ def merge_fixtures(*lists):
     return sorted(out, key=lambda g: g["ts"])
 
 
+def load_previous_teams(out):
+    try:
+        return json.loads((out / "data.json").read_text(encoding="utf-8")).get("teams", [])
+    except Exception:
+        return []
+
+
+def league_rows(page, league_href, league_cache):
+    """Lygos lentelė ir logotipas - bendri visiems turnyrams, nuskaitomi vieną kartą per paleidimą."""
+    if league_href not in league_cache:
+        open_page(page, BASE + league_href.rstrip("/") + "/standings/")
+        logo_url = page_logo(page)
+        try:
+            page.wait_for_selector(".ui-table__row", timeout=8000)
+        except Exception:
+            pass
+        league_cache[league_href] = (page.evaluate(JS_STANDINGS), logo_url)
+    return league_cache[league_href]
+
+
+def expected_games(rows):
+    try:
+        return sum(int(r["cells"][1]) + int(r["cells"][2]) for r in rows) // 2
+    except Exception:
+        return 0
+
+
+def refresh_carried(page, e, current, league_cache, lres_cache, lfx_cache):
+    """Komanda iškrito iš turnyro lentelės (pvz. turnyras perėjo į kitą etapą), bet jos duomenų nemetam:
+    paliekam istoriją ir toliau atnaujinam jos nacionalinės lygos rungtynes."""
+    lh, ln = e.get("league_href"), e.get("lname")
+    if not lh:  # senas įrašas be nuorodos - ieškom pagal lygos pavadinimą tarp šio paleidimo komandų
+        hrefs = {x.get("league_href") for x in current if x.get("league") == e.get("league") and x.get("league_href")}
+        if len(hrefs) == 1:
+            lh = hrefs.pop()
+    if not lh:
+        return False
+    rows, _ = league_rows(page, lh, league_cache)
+    row = next((r for r in rows if ln and r["name"].lower().strip() == ln.lower().strip()), None) \
+        or next((r for r in rows if same(r["name"], e["name"])), None)
+    if not row:
+        return False
+    ln = row["name"]
+    lg = team_games_from_league(league_results(page, lh, lres_cache, expected_games(rows)), ln)
+    e["games"] = merge_games(e.get("games", []), lg)
+    e["last5"] = e["games"][:5]
+    e["fixtures"] = upcoming_for(league_fixtures(page, lh, lfx_cache), ln)
+    e["league_href"], e["lname"] = lh, ln
+    e["rank"] = int(re.sub(r"\D", "", row["rank"]) or 0) or None
+    c = row["cells"]
+    e["record"] = f"{c[1]}-{c[2]}" if len(c) > 2 else e.get("record", "")
+    return True
+
+
 def run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cache):
     out = ROOT / cfg["dir"]
     logos = out / "logos"
@@ -526,7 +580,8 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cach
     for t in teams:
         entry = {"name": t["name"], "logo": save_logo(page, t["logo"], logos),
                  "league": None, "league_logo": "", "rank": None,
-                 "record": "", "last5": [], "games": [], "fixtures": [], "next": None, "note": ""}
+                 "record": "", "last5": [], "games": [], "fixtures": [], "next": None, "note": "",
+                 "href": t["href"]}
         try:
             sk = sofa_key(t["name"], cfg["sofa"])
             if sk:
@@ -575,6 +630,7 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cach
                 data["teams"].append(entry)
                 continue
             entry["league"] = league_name
+            entry["league_href"] = league_href
 
             res = [team_result(m, t["name"]) for m in res_m
                    if m["comp"] and m["comp"]["href"] == league_href and season_ok(m["time"])]
@@ -589,23 +645,12 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cach
                 home = same(m["home"], t["name"])
                 entry["next"] = {"date": m["time"], "opponent": m["away"] if home else m["home"]}
 
-            # lygos lentelė ir logotipas - bendri visiems turnyrams, nuskaitomi vieną kartą per paleidimą
-            if league_href not in league_cache:
-                open_page(page, BASE + league_href.rstrip("/") + "/standings/")
-                logo_url = page_logo(page)
-                try:
-                    page.wait_for_selector(".ui-table__row", timeout=8000)
-                except Exception:
-                    pass
-                league_cache[league_href] = (page.evaluate(JS_STANDINGS), logo_url)
-            rows, league_logo_url = league_cache[league_href]
+            rows, league_logo_url = league_rows(page, league_href, league_cache)
             entry["league_logo"] = save_logo(page, league_logo_url, logos)
             row = next((r for r in rows if tid(r["href"]) == tid(t["href"])), None)
             lname = row["name"] if row else t["name"]
-            try:
-                expected = sum(int(r["cells"][1]) + int(r["cells"][2]) for r in rows) // 2
-            except Exception:
-                expected = 0
+            entry["lname"] = lname
+            expected = expected_games(rows)
             lg_games = team_games_from_league(league_results(page, league_href, lres_cache, expected), lname)
             entry["games"] = merge_games(entry["games"], lg_games)
             entry["last5"] = entry["games"][:5]
@@ -627,6 +672,23 @@ def run_competition(page, cfg, league_cache, country_cache, lres_cache, lfx_cach
             entry["note"] = f"Klaida: {type(e).__name__}"
         print(entry["name"], "->", entry["league"], entry["rank"], entry["note"])
         data["teams"].append(entry)
+
+    # komandos, kurių šiandien nebėra turnyro lentelėje (pvz. turnyras perėjo į kitą etapą), neišnyksta
+    prev_teams = load_previous_teams(out)
+    cur_names = {e["name"] for e in data["teams"]}
+    carried = [dict(pe) for pe in prev_teams if pe.get("name") and pe["name"] not in cur_names]
+    print(f"  [komandos] lentelėje {len(cur_names)}, anksčiau buvo {len(prev_teams)}, perkelta iš istorijos {len(carried)}")
+    if prev_teams and len(cur_names) < 0.8 * len(prev_teams):
+        print(f"  [ĮSPĖJIMAS] {cfg['title']}: lentelėje dabar mažiau komandų nei anksčiau - trūkstamos paliekamos iš istorijos")
+    for e in carried:
+        e["carried"] = True
+        e["note"] = "Nebėra turnyro lentelėje; rodoma pagal išsaugotus duomenis"
+        try:
+            ok = refresh_carried(page, e, data["teams"], league_cache, lres_cache, lfx_cache)
+            print(f"  [perkelta] {e['name']}: {'lygos duomenys atnaujinti' if ok else 'paliktas senas įrašas'}")
+        except Exception as ex:
+            print(f"  [perkelta] {e['name']}: {type(ex).__name__}")
+        data["teams"].append(e)
 
     # istorijos išsaugojimas + savitikra
     for entry in data["teams"]:
