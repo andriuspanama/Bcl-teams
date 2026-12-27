@@ -7,6 +7,10 @@ on:
         description: "Turnyrai (bcl eurocup euroleague fiba), tuščia = visi"
         required: false
         default: ""
+      restore:
+        description: "Atkurti dingusias komandas iš istorijos (pvz. fiba), tuščia = neatkurti"
+        required: false
+        default: ""
   schedule:
     - cron: "0 */6 * * *"
 
@@ -28,6 +32,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: playwright install --with-deps chromium
+      - name: Atkurti komandas iš istorijos
+        if: ${{ github.event.inputs.restore != '' }}
+        env:
+          RESTORE: ${{ github.event.inputs.restore }}
+        run: |
+          git fetch --unshallow || true
+          python restore_history.py $RESTORE
       - run: python scraper.py ${{ github.event.inputs.competitions }}
       - name: Commit data
         run: |
