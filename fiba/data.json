@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-28 04:16",
+ "updated": "2026-12-28 15:28",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 4,
    "record": "8-4",
    "last5": [
@@ -586,12 +586,6 @@
      "ts": "2026-12-30T17:00",
      "opponent": "BC Kalev",
      "venue": "A"
-    },
-    {
-     "date": "05.01.2027",
-     "ts": "2027-01-05T12:00",
-     "opponent": "BK Ogre",
-     "venue": "H"
     }
    ],
    "next": {
@@ -607,7 +601,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 14,
    "record": "5-8",
    "last5": [
@@ -1171,7 +1165,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 8,
    "record": "6-7",
    "last5": [
@@ -1967,7 +1961,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 15,
    "record": "4-9",
    "last5": [
@@ -2724,7 +2718,7 @@
    "name": "Trepca",
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 1,
    "record": "11-3",
    "last5": [
