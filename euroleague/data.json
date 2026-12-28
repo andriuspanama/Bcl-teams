@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-27 21:57",
+ "updated": "2026-12-28 04:11",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -1155,8 +1155,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 1,
-   "record": "13-0",
+   "record": "14-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "89:107",
+     "opponent": "Barcelona",
+     "venue": "A",
+     "date": "27.12. 20:00",
+     "pf": 107,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "84:90",
@@ -1192,18 +1201,18 @@
      "date": "06.12. 11:30",
      "pf": 116,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "91:88",
-     "opponent": "Joventut Badalona",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "89:107",
+     "opponent": "Barcelona",
+     "venue": "A",
+     "date": "27.12. 20:00",
+     "pf": 107,
+     "pa": 89
+    },
     {
      "wl": "W",
      "score": "84:90",
@@ -2309,8 +2318,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 6,
-   "record": "8-5",
+   "record": "8-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "89:107",
+     "opponent": "Real Madrid",
+     "venue": "H",
+     "date": "27.12. 20:00",
+     "pf": 89,
+     "pa": 107
+    },
     {
      "wl": "L",
      "score": "92:91",
@@ -2346,18 +2364,18 @@
      "date": "06.12. 11:00",
      "pf": 84,
      "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "94:82",
-     "opponent": "Tenerife",
-     "venue": "A",
-     "date": "22.11. 17:00",
-     "pf": 82,
-     "pa": 94
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "89:107",
+     "opponent": "Real Madrid",
+     "venue": "H",
+     "date": "27.12. 20:00",
+     "pf": 89,
+     "pa": 107
+    },
     {
      "wl": "L",
      "score": "92:91",
@@ -3483,7 +3501,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 1,
    "record": "11-2",
    "last5": [
