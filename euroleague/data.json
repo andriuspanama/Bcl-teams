@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-28 15:23",
+ "updated": "2026-12-29 01:38",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -194,7 +194,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "10-3",
    "last5": [
@@ -2723,7 +2723,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "10-3",
    "last5": [
@@ -3130,7 +3130,7 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 4,
    "record": "9-4",
    "last5": [
@@ -3503,8 +3503,17 @@
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
-   "record": "11-2",
+   "record": "12-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "96:90",
+     "opponent": "Ludwigsburg",
+     "venue": "H",
+     "date": "28.12. 19:00",
+     "pf": 96,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "93:91",
@@ -3540,18 +3549,18 @@
      "date": "22.11. 17:00",
      "pf": 90,
      "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "91:61",
-     "opponent": "Syntainics MBC",
-     "venue": "H",
-     "date": "15.11. 15:30",
-     "pf": 91,
-     "pa": 61
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "96:90",
+     "opponent": "Ludwigsburg",
+     "venue": "H",
+     "date": "28.12. 19:00",
+     "pf": 96,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "93:91",
@@ -3672,12 +3681,6 @@
    ],
    "fixtures": [
     {
-     "date": "28.12. 19:00",
-     "ts": "2026-12-28T19:00",
-     "opponent": "Ludwigsburg",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Ulm",
@@ -3697,8 +3700,8 @@
     }
    ],
    "next": {
-    "date": "28.12. 19:00",
-    "opponent": "Ludwigsburg"
+    "date": "02.01.2027",
+    "opponent": "Ulm"
    },
    "note": "",
    "href": "/team/bayern/6LstMRPo/",
@@ -3711,8 +3714,17 @@
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
    "rank": 6,
-   "record": "8-5",
+   "record": "8-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "87:80",
+     "opponent": "Chalon/Saone",
+     "venue": "A",
+     "date": "28.12. 17:30",
+     "pf": 80,
+     "pa": 87
+    },
     {
      "wl": "L",
      "score": "77:86",
@@ -3748,18 +3760,18 @@
      "date": "06.12. 15:30",
      "pf": 90,
      "pa": 87
-    },
-    {
-     "wl": "L",
-     "score": "91:101",
-     "opponent": "JL Bourg",
-     "venue": "H",
-     "date": "22.11. 18:00",
-     "pf": 91,
-     "pa": 101
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "87:80",
+     "opponent": "Chalon/Saone",
+     "venue": "A",
+     "date": "28.12. 17:30",
+     "pf": 80,
+     "pa": 87
+    },
     {
      "wl": "L",
      "score": "77:86",
@@ -3880,12 +3892,6 @@
    ],
    "fixtures": [
     {
-     "date": "28.12. 17:30",
-     "ts": "2026-12-28T17:30",
-     "opponent": "Chalon/Saone",
-     "venue": "A"
-    },
-    {
      "date": "10.01.2027",
      "ts": "2027-01-10T12:00",
      "opponent": "Boulazac",
@@ -3893,8 +3899,8 @@
     }
    ],
    "next": {
-    "date": "28.12. 17:30",
-    "opponent": "Chalon/Saone"
+    "date": "10.01.2027",
+    "opponent": "Boulazac"
    },
    "note": "",
    "href": "/team/lyon-villeurbanne/KrXB5aC1/",
