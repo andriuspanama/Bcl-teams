@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-29 14:35",
+ "updated": "2026-12-29 23:18",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -8,9 +8,18 @@
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 4,
-   "record": "8-4",
+   "rank": 3,
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "106:84",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "29.12. 17:30",
+     "pf": 106,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "90:85",
@@ -46,18 +55,18 @@
      "date": "21.11. 19:00",
      "pf": 80,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "85:99",
-     "opponent": "Frankfurt",
-     "venue": "A",
-     "date": "15.11. 14:00",
-     "pf": 99,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "106:84",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "29.12. 17:30",
+     "pf": 106,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "90:85",
@@ -169,12 +178,6 @@
    ],
    "fixtures": [
     {
-     "date": "29.12. 17:30",
-     "ts": "2026-12-29T17:30",
-     "opponent": "Syntainics MBC",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Wurzburg",
@@ -194,8 +197,8 @@
     }
    ],
    "next": {
-    "date": "29.12. 17:30",
-    "opponent": "Syntainics MBC"
+    "date": "02.01.2027",
+    "opponent": "Wurzburg"
    },
    "note": "",
    "href": "/team/trier/QL5yPwmQ/",
@@ -615,8 +618,17 @@
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
    "rank": 14,
-   "record": "5-8",
+   "record": "5-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "83:85",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "29.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "W",
      "score": "81:96",
@@ -652,18 +664,18 @@
      "date": "03.12. 17:30",
      "pf": 84,
      "pa": 90
-    },
-    {
-     "wl": "L",
-     "score": "91:96",
-     "opponent": "Vechta",
-     "venue": "H",
-     "date": "20.11. 19:00",
-     "pf": 91,
-     "pa": 96
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "83:85",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "29.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "W",
      "score": "81:96",
@@ -784,12 +796,6 @@
    ],
    "fixtures": [
     {
-     "date": "29.12. 19:00",
-     "ts": "2026-12-29T19:00",
-     "opponent": "Jena",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Trier",
@@ -797,8 +803,8 @@
     }
    ],
    "next": {
-    "date": "29.12. 19:00",
-    "opponent": "Jena"
+    "date": "02.01.2027",
+    "opponent": "Trier"
    },
    "note": "",
    "href": "/team/wurzburg/0bukcrmo/",
@@ -1177,7 +1183,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 9,
    "record": "6-7",
    "last5": [
@@ -1373,7 +1379,7 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 6,
    "record": "8-4",
    "last5": [
@@ -1976,7 +1982,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 15,
    "record": "4-9",
    "last5": [
@@ -2556,7 +2562,7 @@
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 2,
+   "rank": 3,
    "record": "10-1",
    "last5": [
     {
@@ -2932,7 +2938,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 3,
    "record": "9-3",
    "last5": [
@@ -4669,7 +4675,7 @@
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 5,
+   "rank": 7,
    "record": "6-5",
    "last5": [
     {
