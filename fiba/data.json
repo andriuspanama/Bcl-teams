@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-30 13:46",
+ "updated": "2026-12-30 23:49",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -398,8 +398,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 3,
-   "record": "11-4",
+   "record": "12-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "81:87",
+     "opponent": "BC Kalev",
+     "venue": "A",
+     "date": "30.12. 17:00",
+     "pf": 87,
+     "pa": 81
+    },
     {
      "wl": "W",
      "score": "78:100",
@@ -435,18 +444,18 @@
      "date": "02.12. 17:30",
      "pf": 109,
      "pa": 108
-    },
-    {
-     "wl": "L",
-     "score": "71:88",
-     "opponent": "BC Kalev",
-     "venue": "H",
-     "date": "21.11. 17:00",
-     "pf": 71,
-     "pa": 88
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "81:87",
+     "opponent": "BC Kalev",
+     "venue": "A",
+     "date": "30.12. 17:00",
+     "pf": 87,
+     "pa": 81
+    },
     {
      "wl": "W",
      "score": "78:100",
@@ -585,12 +594,6 @@
    ],
    "fixtures": [
     {
-     "date": "30.12. 17:00",
-     "ts": "2026-12-30T17:00",
-     "opponent": "BC Kalev",
-     "venue": "A"
-    },
-    {
      "date": "08.01.2027",
      "ts": "2027-01-08T12:00",
      "opponent": "Rigas Juniori",
@@ -604,8 +607,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 17:00",
-    "opponent": "BC Kalev"
+    "date": "08.01.2027",
+    "opponent": "Rigas Juniori"
    },
    "note": "",
    "href": "/team/vef-riga/6Vv7Kick/",
@@ -1002,7 +1005,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 2,
    "record": "8-4",
    "last5": [
@@ -1379,10 +1382,19 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
-   "rank": 6,
-   "record": "8-4",
+   "league_logo": "logos/e38c6600f3ac.png",
+   "rank": 5,
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "L",
+     "score": "85:83",
+     "opponent": "Dabrowa Gornicza",
+     "venue": "A",
+     "date": "30.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "111:81",
@@ -1418,18 +1430,18 @@
      "date": "05.12. 14:00",
      "pf": 107,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "80:97",
-     "opponent": "Anwil Wloclawek",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 80,
-     "pa": 97
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "85:83",
+     "opponent": "Dabrowa Gornicza",
+     "venue": "A",
+     "date": "30.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "111:81",
@@ -1541,12 +1553,6 @@
    ],
    "fixtures": [
     {
-     "date": "30.12. 19:00",
-     "ts": "2026-12-30T19:00",
-     "opponent": "Dabrowa Gornicza",
-     "venue": "A"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Bydgoszcz",
@@ -1560,8 +1566,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 19:00",
-    "opponent": "Dabrowa Gornicza"
+    "date": "03.01.2027",
+    "opponent": "Bydgoszcz"
    },
    "note": "",
    "href": "/team/king-wilki-morskie-szczecin/0z2ezyQN/",
@@ -1771,10 +1777,19 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
-   "rank": 8,
-   "record": "8-6",
+   "league_logo": "logos/c68ff65a02e9.png",
+   "rank": 6,
+   "record": "9-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "93:82",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "30.12. 18:30",
+     "pf": 93,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "92:97",
@@ -1810,18 +1825,18 @@
      "date": "11.12. 19:00",
      "pf": 101,
      "pa": 99
-    },
-    {
-     "wl": "W",
-     "score": "91:84",
-     "opponent": "Barcelona",
-     "venue": "H",
-     "date": "06.12. 11:00",
-     "pf": 91,
-     "pa": 84
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "93:82",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "30.12. 18:30",
+     "pf": 93,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "92:97",
@@ -1951,12 +1966,6 @@
    ],
    "fixtures": [
     {
-     "date": "30.12. 18:30",
-     "ts": "2026-12-30T18:30",
-     "opponent": "MoraBanc Andorra",
-     "venue": "H"
-    },
-    {
      "date": "03.01.2027",
      "ts": "2027-01-03T12:00",
      "opponent": "Forca Lleida",
@@ -1970,8 +1979,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 18:30",
-    "opponent": "MoraBanc Andorra"
+    "date": "03.01.2027",
+    "opponent": "Forca Lleida"
    },
    "note": "",
    "href": "/team/basquet-girona/tAgGT8ak/",
@@ -2562,9 +2571,18 @@
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 3,
-   "record": "10-1",
+   "rank": 2,
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "88:92",
+     "opponent": "Sporting CP",
+     "venue": "A",
+     "date": "30.12. 19:30",
+     "pf": 92,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "89:71",
@@ -2600,18 +2618,18 @@
      "date": "22.11. 15:00",
      "pf": 88,
      "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "69:62",
-     "opponent": "CAB Madeira",
-     "venue": "H",
-     "date": "14.11. 16:00",
-     "pf": 69,
-     "pa": 62
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "88:92",
+     "opponent": "Sporting CP",
+     "venue": "A",
+     "date": "30.12. 19:30",
+     "pf": 92,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "89:71",
@@ -2714,12 +2732,6 @@
    ],
    "fixtures": [
     {
-     "date": "30.12. 19:30",
-     "ts": "2026-12-30T19:30",
-     "opponent": "Sporting CP",
-     "venue": "A"
-    },
-    {
      "date": "09.01.2027",
      "ts": "2027-01-09T12:00",
      "opponent": "FC Porto",
@@ -2727,8 +2739,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 19:30",
-    "opponent": "Sporting CP"
+    "date": "09.01.2027",
+    "opponent": "FC Porto"
    },
    "note": "",
    "href": "/team/benfica/IuodFyui/",
@@ -2938,10 +2950,19 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
-   "rank": 3,
-   "record": "9-3",
+   "league_logo": "logos/e38c6600f3ac.png",
+   "rank": 2,
+   "record": "10-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "103:68",
+     "opponent": "GTK Gliwice",
+     "venue": "H",
+     "date": "30.12. 18:00",
+     "pf": 103,
+     "pa": 68
+    },
     {
      "wl": "W",
      "score": "76:88",
@@ -2977,18 +2998,18 @@
      "date": "05.12. 16:30",
      "pf": 100,
      "pa": 115
-    },
-    {
-     "wl": "W",
-     "score": "83:96",
-     "opponent": "Zielona Gora",
-     "venue": "A",
-     "date": "22.11. 11:30",
-     "pf": 96,
-     "pa": 83
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "103:68",
+     "opponent": "GTK Gliwice",
+     "venue": "H",
+     "date": "30.12. 18:00",
+     "pf": 103,
+     "pa": 68
+    },
     {
      "wl": "W",
      "score": "76:88",
@@ -3100,12 +3121,6 @@
    ],
    "fixtures": [
     {
-     "date": "30.12. 18:00",
-     "ts": "2026-12-30T18:00",
-     "opponent": "GTK Gliwice",
-     "venue": "H"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Torun",
@@ -3119,8 +3134,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 18:00",
-    "opponent": "GTK Gliwice"
+    "date": "02.01.2027",
+    "opponent": "Torun"
    },
    "note": "",
    "href": "/team/dziki-warszawa/nX7BqmD7/",
@@ -3840,9 +3855,18 @@
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 9,
-   "record": "7-5",
+   "rank": 8,
+   "record": "7-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "88:82",
+     "opponent": "Gornik Walbrzych",
+     "venue": "A",
+     "date": "30.12. 16:30",
+     "pf": 82,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "111:81",
@@ -3878,18 +3902,18 @@
      "date": "06.12. 16:30",
      "pf": 87,
      "pa": 99
-    },
-    {
-     "wl": "L",
-     "score": "83:96",
-     "opponent": "Dziki Warszawa",
-     "venue": "H",
-     "date": "22.11. 11:30",
-     "pf": 83,
-     "pa": 96
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "88:82",
+     "opponent": "Gornik Walbrzych",
+     "venue": "A",
+     "date": "30.12. 16:30",
+     "pf": 82,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "111:81",
@@ -4675,9 +4699,18 @@
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 7,
-   "record": "6-5",
+   "rank": 5,
+   "record": "6-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "88:92",
+     "opponent": "Benfica",
+     "venue": "H",
+     "date": "30.12. 19:30",
+     "pf": 88,
+     "pa": 92
+    },
     {
      "wl": "W",
      "score": "96:77",
@@ -4713,18 +4746,18 @@
      "date": "21.11. 15:00",
      "pf": 74,
      "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "94:69",
-     "opponent": "CD Povoa",
-     "venue": "H",
-     "date": "14.11. 18:30",
-     "pf": 94,
-     "pa": 69
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "88:92",
+     "opponent": "Benfica",
+     "venue": "H",
+     "date": "30.12. 19:30",
+     "pf": 88,
+     "pa": 92
+    },
     {
      "wl": "W",
      "score": "96:77",
@@ -5470,9 +5503,18 @@
    "logo": "logos/775bf7be74e5.png",
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
-   "rank": 6,
-   "record": "8-6",
+   "rank": 5,
+   "record": "9-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "87:62",
+     "opponent": "Viimsi",
+     "venue": "H",
+     "date": "30.12. 17:00",
+     "pf": 87,
+     "pa": 62
+    },
     {
      "wl": "L",
      "score": "68:84",
@@ -5508,18 +5550,18 @@
      "date": "06.12. 16:00",
      "pf": 73,
      "pa": 70
-    },
-    {
-     "wl": "L",
-     "score": "77:58",
-     "opponent": "Rigas Zelli",
-     "venue": "A",
-     "date": "02.12. 17:00",
-     "pf": 58,
-     "pa": 77
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "87:62",
+     "opponent": "Viimsi",
+     "venue": "H",
+     "date": "30.12. 17:00",
+     "pf": 87,
+     "pa": 62
+    },
     {
      "wl": "L",
      "score": "68:84",
@@ -6345,9 +6387,18 @@
    "logo": "logos/663209a021bb.png",
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
-   "rank": 5,
-   "record": "9-6",
+   "rank": 6,
+   "record": "9-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "81:87",
+     "opponent": "VEF Riga",
+     "venue": "H",
+     "date": "30.12. 17:00",
+     "pf": 81,
+     "pa": 87
+    },
     {
      "wl": "W",
      "score": "68:84",
@@ -6383,18 +6434,18 @@
      "date": "05.12. 16:00",
      "pf": 99,
      "pa": 70
-    },
-    {
-     "wl": "L",
-     "score": "91:89",
-     "opponent": "Keila KK",
-     "venue": "A",
-     "date": "02.12. 17:30",
-     "pf": 89,
-     "pa": 91
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "81:87",
+     "opponent": "VEF Riga",
+     "venue": "H",
+     "date": "30.12. 17:00",
+     "pf": 81,
+     "pa": 87
+    },
     {
      "wl": "W",
      "score": "68:84",
