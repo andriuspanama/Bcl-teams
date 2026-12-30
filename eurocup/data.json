@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-30 04:10",
+ "updated": "2026-12-30 13:25",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -1355,7 +1355,7 @@
    "name": "San Pablo Burgos",
    "logo": "logos/8c836e892c45.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 16,
    "record": "3-11",
    "last5": [
@@ -1566,7 +1566,7 @@
    "name": "Tenerife",
    "logo": "logos/20de4c60a632.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 4,
    "record": "10-4",
    "last5": [
@@ -2751,7 +2751,7 @@
    "name": "Siauliai",
    "logo": "logos/df0237e2cde9.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 6,
    "record": "8-7",
    "last5": [
@@ -4315,7 +4315,7 @@
    "name": "Neptunas",
    "logo": "logos/8f6e785c3294.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 5,
    "record": "8-7",
    "last5": [
@@ -4516,7 +4516,7 @@
    "name": "Slask Wroclaw",
    "logo": "logos/6559c8142efe.png",
    "league": "Basket Liga",
-   "league_logo": "logos/e38c6600f3ac.png",
+   "league_logo": "logos/11d67384a2ea.png",
    "rank": 4,
    "record": "8-5",
    "last5": [
@@ -5095,7 +5095,7 @@
    "name": "Manresa",
    "logo": "logos/5e13e36deaa4.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 14,
    "record": "5-9",
    "last5": [
@@ -5698,7 +5698,7 @@
    "name": "Lietkabelis",
    "logo": "logos/08f415e7e063.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 2,
    "record": "10-5",
    "last5": [
