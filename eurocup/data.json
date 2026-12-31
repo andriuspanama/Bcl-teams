@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-31 13:40",
+ "updated": "2026-12-31 23:01",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -767,7 +767,7 @@
    "name": "Cedevita Olimpija",
    "logo": "logos/033e24fd5a8f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 4,
    "record": "7-4",
    "last5": [
@@ -1155,8 +1155,17 @@
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
    "rank": 2,
-   "record": "9-4",
+   "record": "10-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:97",
+     "opponent": "Alba Berlin",
+     "venue": "A",
+     "date": "31.12. 13:00",
+     "pf": 97,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "106:109",
@@ -1192,18 +1201,18 @@
      "date": "21.11. 15:00",
      "pf": 86,
      "pa": 67
-    },
-    {
-     "wl": "W",
-     "score": "86:75",
-     "opponent": "Vechta",
-     "venue": "H",
-     "date": "15.11. 14:00",
-     "pf": 86,
-     "pa": 75
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "86:97",
+     "opponent": "Alba Berlin",
+     "venue": "A",
+     "date": "31.12. 13:00",
+     "pf": 97,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "106:109",
@@ -2380,7 +2389,7 @@
    "name": "Cluj-Napoca",
    "logo": "logos/f7d62c645121.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 7,
    "record": "5-6",
    "last5": [
@@ -3534,7 +3543,7 @@
    "name": "Buducnost",
    "logo": "logos/de310ea8139a.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "9-3",
    "last5": [
@@ -5893,7 +5902,7 @@
    "name": "KK Bosna",
    "logo": "logos/d5a2eeb63c29.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 5,
    "record": "7-4",
    "last5": [
