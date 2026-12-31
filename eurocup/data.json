@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2026-12-31 04:21",
+ "updated": "2026-12-31 13:40",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -1153,7 +1153,7 @@
    "name": "Rostock",
    "logo": "logos/19774df61812.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 2,
    "record": "9-4",
    "last5": [
@@ -1324,12 +1324,6 @@
    ],
    "fixtures": [
     {
-     "date": "31.12. 13:00",
-     "ts": "2026-12-31T13:00",
-     "opponent": "Alba Berlin",
-     "venue": "A"
-    },
-    {
      "date": "02.01.2027",
      "ts": "2027-01-02T12:00",
      "opponent": "Bonn",
@@ -1343,8 +1337,8 @@
     }
    ],
    "next": {
-    "date": "31.12. 13:00",
-    "opponent": "Alba Berlin"
+    "date": "02.01.2027",
+    "opponent": "Bonn"
    },
    "note": "",
    "href": "/team/rostock/SnRANHqC/",
@@ -2760,7 +2754,7 @@
    "name": "Frankfurt",
    "logo": "logos/b60aab033f7d.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 7,
    "record": "7-5",
    "last5": [
@@ -3727,7 +3721,7 @@
    "name": "Chemnitz",
    "logo": "logos/1ea604e32ed2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 11,
    "record": "6-7",
    "last5": [
@@ -5095,7 +5089,7 @@
    "name": "Ulm",
    "logo": "logos/659a07b7caaf.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 12,
    "record": "6-7",
    "last5": [
