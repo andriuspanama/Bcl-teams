@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2027-01-01 14:32",
+ "updated": "2027-01-01 23:21",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 3,
    "record": "9-4",
    "last5": [
@@ -619,7 +619,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 14,
    "record": "5-9",
    "last5": [
@@ -803,6 +803,12 @@
      "ts": "2027-01-02T17:30",
      "opponent": "Trier",
      "venue": "H"
+    },
+    {
+     "date": "15.01. 19:00",
+     "ts": "2027-01-15T19:00",
+     "opponent": "Phoenix Hagen",
+     "venue": "A"
     }
    ],
    "next": {
@@ -818,7 +824,7 @@
    "name": "Bakken Bears",
    "logo": "logos/50d68c9585bb.png",
    "league": "Basketligaen",
-   "league_logo": "logos/9a891855be95.png",
+   "league_logo": "logos/40f2ae364ba9.png",
    "rank": 3,
    "record": "11-1",
    "last5": [
@@ -1187,9 +1193,18 @@
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 9,
-   "record": "6-7",
+   "rank": 6,
+   "record": "7-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "88:77",
+     "opponent": "Bordo Bandirma",
+     "venue": "H",
+     "date": "01.01. 16:00",
+     "pf": 88,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "101:87",
@@ -1225,18 +1240,18 @@
      "date": "06.12.2026",
      "pf": 94,
      "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "114:78",
-     "opponent": "Bahcesehir Kol.",
-     "venue": "A",
-     "date": "21.11.2026",
-     "pf": 78,
-     "pa": 114
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "88:77",
+     "opponent": "Bordo Bandirma",
+     "venue": "H",
+     "date": "01.01. 16:00",
+     "pf": 88,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "101:87",
@@ -1357,12 +1372,6 @@
    ],
    "fixtures": [
     {
-     "date": "01.01. 16:00",
-     "ts": "2027-01-01T16:00",
-     "opponent": "Bordo Bandirma",
-     "venue": "H"
-    },
-    {
      "date": "10.01. 12:30",
      "ts": "2027-01-10T12:30",
      "opponent": "Denizli Basket",
@@ -1370,8 +1379,8 @@
     }
    ],
    "next": {
-    "date": "01.01. 16:00",
-    "opponent": "Bordo Bandirma"
+    "date": "10.01. 12:30",
+    "opponent": "Denizli Basket"
    },
    "note": "",
    "href": "/team/korfez-basket/pbAAjuKU/",
@@ -1762,6 +1771,12 @@
      "ts": "2027-01-08T19:00",
      "opponent": "Dijon",
      "venue": "A"
+    },
+    {
+     "date": "15.01. 19:00",
+     "ts": "2027-01-15T19:00",
+     "opponent": "Gravelines-Dunkerque",
+     "venue": "H"
     }
    ],
    "next": {
@@ -3855,7 +3870,7 @@
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 8,
+   "rank": 7,
    "record": "7-6",
    "last5": [
     {

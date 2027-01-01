@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2027-01-01 14:27",
+ "updated": "2027-01-01 23:16",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -1318,8 +1318,8 @@
      "venue": "A"
     },
     {
-     "date": "05.01. 19:30",
-     "ts": "2027-01-05T19:30",
+     "date": "05.01. 12:00",
+     "ts": "2027-01-05T12:00",
      "opponent": "Spartak Subotica",
      "venue": "H"
     },
@@ -3513,7 +3513,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 1,
    "record": "12-2",
    "last5": [
