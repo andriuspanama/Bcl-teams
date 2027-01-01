@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-31 23:17",
+ "updated": "2027-01-01 04:56",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -16,7 +16,7 @@
      "score": "82:63",
      "opponent": "Mykonos",
      "venue": "H",
-     "date": "27.12. 11:00",
+     "date": "27.12.2026",
      "pf": 82,
      "pa": 63
     },
@@ -25,7 +25,7 @@
      "score": "67:75",
      "opponent": "AEK Athens",
      "venue": "A",
-     "date": "20.12. 11:00",
+     "date": "20.12.2026",
      "pf": 75,
      "pa": 67
     },
@@ -34,7 +34,7 @@
      "score": "76:61",
      "opponent": "PAOK",
      "venue": "H",
-     "date": "13.12. 11:00",
+     "date": "13.12.2026",
      "pf": 76,
      "pa": 61
     },
@@ -43,7 +43,7 @@
      "score": "69:88",
      "opponent": "Doxa Lefkadas",
      "venue": "A",
-     "date": "06.12. 15:30",
+     "date": "06.12.2026",
      "pf": 88,
      "pa": 69
     },
@@ -52,7 +52,7 @@
      "score": "75:81",
      "opponent": "AS Karditsas",
      "venue": "A",
-     "date": "22.11. 13:00",
+     "date": "22.11.2026",
      "pf": 81,
      "pa": 75
     }
@@ -63,7 +63,7 @@
      "score": "82:63",
      "opponent": "Mykonos",
      "venue": "H",
-     "date": "27.12. 11:00",
+     "date": "27.12.2026",
      "pf": 82,
      "pa": 63
     },
@@ -72,7 +72,7 @@
      "score": "67:75",
      "opponent": "AEK Athens",
      "venue": "A",
-     "date": "20.12. 11:00",
+     "date": "20.12.2026",
      "pf": 75,
      "pa": 67
     },
@@ -81,7 +81,7 @@
      "score": "76:61",
      "opponent": "PAOK",
      "venue": "H",
-     "date": "13.12. 11:00",
+     "date": "13.12.2026",
      "pf": 76,
      "pa": 61
     },
@@ -90,7 +90,7 @@
      "score": "69:88",
      "opponent": "Doxa Lefkadas",
      "venue": "A",
-     "date": "06.12. 15:30",
+     "date": "06.12.2026",
      "pf": 88,
      "pa": 69
     },
@@ -99,7 +99,7 @@
      "score": "75:81",
      "opponent": "AS Karditsas",
      "venue": "A",
-     "date": "22.11. 13:00",
+     "date": "22.11.2026",
      "pf": 81,
      "pa": 75
     },
@@ -108,7 +108,7 @@
      "score": "100:78",
      "opponent": "Aris",
      "venue": "A",
-     "date": "15.11. 15:30",
+     "date": "15.11.2026",
      "pf": 78,
      "pa": 100
     },
@@ -117,7 +117,7 @@
      "score": "81:83",
      "opponent": "Maroussi",
      "venue": "A",
-     "date": "08.11. 15:30",
+     "date": "08.11.2026",
      "pf": 83,
      "pa": 81
     },
@@ -126,7 +126,7 @@
      "score": "91:62",
      "opponent": "Peristeri",
      "venue": "H",
-     "date": "01.11. 11:00",
+     "date": "01.11.2026",
      "pf": 91,
      "pa": 62
     },
@@ -135,7 +135,7 @@
      "score": "45:85",
      "opponent": "Promitheas",
      "venue": "A",
-     "date": "25.10. 11:00",
+     "date": "25.10.2026",
      "pf": 85,
      "pa": 45
     },
@@ -144,7 +144,7 @@
      "score": "68:79",
      "opponent": "Vikos",
      "venue": "A",
-     "date": "18.10. 10:00",
+     "date": "18.10.2026",
      "pf": 79,
      "pa": 68
     },
@@ -153,7 +153,7 @@
      "score": "99:83",
      "opponent": "Kolossos Rhodes",
      "venue": "H",
-     "date": "11.10. 10:00",
+     "date": "11.10.2026",
      "pf": 99,
      "pa": 83
     },
@@ -162,27 +162,27 @@
      "score": "68:78",
      "opponent": "Iraklis",
      "venue": "A",
-     "date": "04.10. 14:30",
+     "date": "04.10.2026",
      "pf": 78,
      "pa": 68
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 19:00",
+     "ts": "2027-01-03T19:00",
      "opponent": "Panathinaikos",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 11:00",
+     "ts": "2027-01-10T11:00",
      "opponent": "Vikos",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 19:00",
     "opponent": "Panathinaikos"
    },
    "note": "",
@@ -203,7 +203,7 @@
      "score": "74:98",
      "opponent": "Denizli Basket",
      "venue": "A",
-     "date": "26.12. 10:00",
+     "date": "26.12.2026",
      "pf": 98,
      "pa": 74
     },
@@ -212,7 +212,7 @@
      "score": "72:70",
      "opponent": "Turk Telekom",
      "venue": "H",
-     "date": "20.12. 12:30",
+     "date": "20.12.2026",
      "pf": 72,
      "pa": 70
     },
@@ -221,7 +221,7 @@
      "score": "91:101",
      "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "12.12. 10:00",
+     "date": "12.12.2026",
      "pf": 101,
      "pa": 91
     },
@@ -230,7 +230,7 @@
      "score": "105:74",
      "opponent": "Trabzonspor",
      "venue": "H",
-     "date": "06.12. 10:00",
+     "date": "06.12.2026",
      "pf": 105,
      "pa": 74
     },
@@ -239,7 +239,7 @@
      "score": "92:88",
      "opponent": "Besiktas",
      "venue": "A",
-     "date": "22.11. 17:30",
+     "date": "22.11.2026",
      "pf": 88,
      "pa": 92
     }
@@ -250,7 +250,7 @@
      "score": "74:98",
      "opponent": "Denizli Basket",
      "venue": "A",
-     "date": "26.12. 10:00",
+     "date": "26.12.2026",
      "pf": 98,
      "pa": 74
     },
@@ -259,7 +259,7 @@
      "score": "72:70",
      "opponent": "Turk Telekom",
      "venue": "H",
-     "date": "20.12. 12:30",
+     "date": "20.12.2026",
      "pf": 72,
      "pa": 70
     },
@@ -268,7 +268,7 @@
      "score": "91:101",
      "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "12.12. 10:00",
+     "date": "12.12.2026",
      "pf": 101,
      "pa": 91
     },
@@ -277,7 +277,7 @@
      "score": "105:74",
      "opponent": "Trabzonspor",
      "venue": "H",
-     "date": "06.12. 10:00",
+     "date": "06.12.2026",
      "pf": 105,
      "pa": 74
     },
@@ -286,7 +286,7 @@
      "score": "92:88",
      "opponent": "Besiktas",
      "venue": "A",
-     "date": "22.11. 17:30",
+     "date": "22.11.2026",
      "pf": 88,
      "pa": 92
     },
@@ -295,7 +295,7 @@
      "score": "77:75",
      "opponent": "Anadolu Efes",
      "venue": "H",
-     "date": "15.11. 17:30",
+     "date": "15.11.2026",
      "pf": 77,
      "pa": 75
     },
@@ -304,7 +304,7 @@
      "score": "59:78",
      "opponent": "Bursaspor",
      "venue": "A",
-     "date": "07.11. 17:30",
+     "date": "07.11.2026",
      "pf": 78,
      "pa": 59
     },
@@ -313,7 +313,7 @@
      "score": "88:77",
      "opponent": "Tofas",
      "venue": "H",
-     "date": "01.11. 12:30",
+     "date": "01.11.2026",
      "pf": 88,
      "pa": 77
     },
@@ -322,7 +322,7 @@
      "score": "72:97",
      "opponent": "Karsiyaka",
      "venue": "A",
-     "date": "25.10. 12:30",
+     "date": "25.10.2026",
      "pf": 97,
      "pa": 72
     },
@@ -331,7 +331,7 @@
      "score": "77:82",
      "opponent": "Petkim Spor",
      "venue": "H",
-     "date": "18.10. 12:30",
+     "date": "18.10.2026",
      "pf": 77,
      "pa": 82
     },
@@ -340,7 +340,7 @@
      "score": "85:100",
      "opponent": "Cayirova",
      "venue": "A",
-     "date": "10.10. 17:30",
+     "date": "10.10.2026",
      "pf": 100,
      "pa": 85
     },
@@ -349,7 +349,7 @@
      "score": "85:84",
      "opponent": "Korfez Basket",
      "venue": "H",
-     "date": "04.10. 12:30",
+     "date": "04.10.2026",
      "pf": 85,
      "pa": 84
     },
@@ -358,27 +358,27 @@
      "score": "98:83",
      "opponent": "Bahcesehir Kol.",
      "venue": "A",
-     "date": "27.09. 15:00",
+     "date": "27.09.2026",
      "pf": 83,
      "pa": 98
     }
    ],
    "fixtures": [
     {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
+     "date": "02.01. 12:30",
+     "ts": "2027-01-02T12:30",
      "opponent": "Galatasaray",
      "venue": "H"
     },
     {
-     "date": "09.01.2027",
-     "ts": "2027-01-09T12:00",
+     "date": "09.01. 17:30",
+     "ts": "2027-01-09T17:30",
      "opponent": "Esenler Erokspor",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "02.01.2027",
+    "date": "02.01. 12:30",
     "opponent": "Galatasaray"
    },
    "note": "",
@@ -399,7 +399,7 @@
      "score": "92:97",
      "opponent": "Basquet Girona",
      "venue": "A",
-     "date": "27.12. 18:00",
+     "date": "27.12.2026",
      "pf": 97,
      "pa": 92
     },
@@ -408,7 +408,7 @@
      "score": "91:97",
      "opponent": "Tenerife",
      "venue": "H",
-     "date": "20.12. 11:30",
+     "date": "20.12.2026",
      "pf": 91,
      "pa": 97
     },
@@ -417,7 +417,7 @@
      "score": "76:106",
      "opponent": "Manresa",
      "venue": "A",
-     "date": "13.12. 17:00",
+     "date": "13.12.2026",
      "pf": 106,
      "pa": 76
     },
@@ -426,7 +426,7 @@
      "score": "92:84",
      "opponent": "Joventut Badalona",
      "venue": "A",
-     "date": "08.12. 18:00",
+     "date": "08.12.2026",
      "pf": 84,
      "pa": 92
     },
@@ -435,7 +435,7 @@
      "score": "87:101",
      "opponent": "Unicaja",
      "venue": "A",
-     "date": "06.12. 18:00",
+     "date": "06.12.2026",
      "pf": 101,
      "pa": 87
     }
@@ -446,7 +446,7 @@
      "score": "92:97",
      "opponent": "Basquet Girona",
      "venue": "A",
-     "date": "27.12. 18:00",
+     "date": "27.12.2026",
      "pf": 97,
      "pa": 92
     },
@@ -455,7 +455,7 @@
      "score": "91:97",
      "opponent": "Tenerife",
      "venue": "H",
-     "date": "20.12. 11:30",
+     "date": "20.12.2026",
      "pf": 91,
      "pa": 97
     },
@@ -464,7 +464,7 @@
      "score": "76:106",
      "opponent": "Manresa",
      "venue": "A",
-     "date": "13.12. 17:00",
+     "date": "13.12.2026",
      "pf": 106,
      "pa": 76
     },
@@ -473,7 +473,7 @@
      "score": "92:84",
      "opponent": "Joventut Badalona",
      "venue": "A",
-     "date": "08.12. 18:00",
+     "date": "08.12.2026",
      "pf": 84,
      "pa": 92
     },
@@ -482,7 +482,7 @@
      "score": "87:101",
      "opponent": "Unicaja",
      "venue": "A",
-     "date": "06.12. 18:00",
+     "date": "06.12.2026",
      "pf": 101,
      "pa": 87
     },
@@ -491,7 +491,7 @@
      "score": "129:111",
      "opponent": "Breogan",
      "venue": "H",
-     "date": "22.11. 16:00",
+     "date": "22.11.2026",
      "pf": 129,
      "pa": 111
     },
@@ -500,7 +500,7 @@
      "score": "111:97",
      "opponent": "Leyma Coruna",
      "venue": "H",
-     "date": "15.11. 11:00",
+     "date": "15.11.2026",
      "pf": 111,
      "pa": 97
     },
@@ -509,7 +509,7 @@
      "score": "93:100",
      "opponent": "San Pablo Burgos",
      "venue": "A",
-     "date": "08.11. 11:30",
+     "date": "08.11.2026",
      "pf": 100,
      "pa": 93
     },
@@ -518,7 +518,7 @@
      "score": "79:111",
      "opponent": "MoraBanc Andorra",
      "venue": "A",
-     "date": "01.11. 17:00",
+     "date": "01.11.2026",
      "pf": 111,
      "pa": 79
     },
@@ -527,7 +527,7 @@
      "score": "84:75",
      "opponent": "Baskonia",
      "venue": "H",
-     "date": "25.10. 16:00",
+     "date": "25.10.2026",
      "pf": 84,
      "pa": 75
     },
@@ -536,7 +536,7 @@
      "score": "116:93",
      "opponent": "Murcia",
      "venue": "H",
-     "date": "18.10. 15:00",
+     "date": "18.10.2026",
      "pf": 116,
      "pa": 93
     },
@@ -545,7 +545,7 @@
      "score": "89:86",
      "opponent": "Barcelona",
      "venue": "A",
-     "date": "11.10. 17:00",
+     "date": "11.10.2026",
      "pf": 86,
      "pa": 89
     },
@@ -554,7 +554,7 @@
      "score": "82:97",
      "opponent": "Basket Zaragoza",
      "venue": "A",
-     "date": "04.10. 15:00",
+     "date": "04.10.2026",
      "pf": 97,
      "pa": 82
     },
@@ -563,33 +563,33 @@
      "score": "100:105",
      "opponent": "Forca Lleida",
      "venue": "H",
-     "date": "27.09. 16:00",
+     "date": "27.09.2026",
      "pf": 100,
      "pa": 105
     }
    ],
    "fixtures": [
     {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
+     "date": "02.01. 17:00",
+     "ts": "2027-01-02T17:00",
      "opponent": "Obradoiro CAB",
      "venue": "A"
     },
     {
-     "date": "04.01.2027",
-     "ts": "2027-01-04T12:00",
+     "date": "04.01. 19:00",
+     "ts": "2027-01-04T19:00",
      "opponent": "Real Madrid",
      "venue": "H"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:00",
+     "ts": "2027-01-10T18:00",
      "opponent": "Bilbao",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "02.01.2027",
+    "date": "02.01. 17:00",
     "opponent": "Obradoiro CAB"
    },
    "note": "",
@@ -610,7 +610,7 @@
      "score": "100:70",
      "opponent": "KK Bosna",
      "venue": "H",
-     "date": "25.12. 15:30",
+     "date": "25.12.2026",
      "pf": 100,
      "pa": 70
     },
@@ -619,7 +619,7 @@
      "score": "67:77",
      "opponent": "Vienna Basket",
      "venue": "A",
-     "date": "20.12. 17:00",
+     "date": "20.12.2026",
      "pf": 77,
      "pa": 67
     },
@@ -628,7 +628,7 @@
      "score": "86:72",
      "opponent": "Perspektiva Ilirija",
      "venue": "H",
-     "date": "13.12. 09:00",
+     "date": "13.12.2026",
      "pf": 86,
      "pa": 72
     },
@@ -637,7 +637,7 @@
      "score": "80:82",
      "opponent": "Spartak Subotica",
      "venue": "A",
-     "date": "06.12. 18:00",
+     "date": "06.12.2026",
      "pf": 82,
      "pa": 80
     },
@@ -646,7 +646,7 @@
      "score": "78:76",
      "opponent": "Partizan Mozzart Bet",
      "venue": "A",
-     "date": "22.11. 18:30",
+     "date": "22.11.2026",
      "pf": 76,
      "pa": 78
     }
@@ -657,7 +657,7 @@
      "score": "100:70",
      "opponent": "KK Bosna",
      "venue": "H",
-     "date": "25.12. 15:30",
+     "date": "25.12.2026",
      "pf": 100,
      "pa": 70
     },
@@ -666,7 +666,7 @@
      "score": "67:77",
      "opponent": "Vienna Basket",
      "venue": "A",
-     "date": "20.12. 17:00",
+     "date": "20.12.2026",
      "pf": 77,
      "pa": 67
     },
@@ -675,7 +675,7 @@
      "score": "86:72",
      "opponent": "Perspektiva Ilirija",
      "venue": "H",
-     "date": "13.12. 09:00",
+     "date": "13.12.2026",
      "pf": 86,
      "pa": 72
     },
@@ -684,7 +684,7 @@
      "score": "80:82",
      "opponent": "Spartak Subotica",
      "venue": "A",
-     "date": "06.12. 18:00",
+     "date": "06.12.2026",
      "pf": 82,
      "pa": 80
     },
@@ -693,7 +693,7 @@
      "score": "78:76",
      "opponent": "Partizan Mozzart Bet",
      "venue": "A",
-     "date": "22.11. 18:30",
+     "date": "22.11.2026",
      "pf": 76,
      "pa": 78
     },
@@ -702,7 +702,7 @@
      "score": "93:75",
      "opponent": "Spartak Subotica",
      "venue": "H",
-     "date": "15.11. 09:00",
+     "date": "15.11.2026",
      "pf": 93,
      "pa": 75
     },
@@ -711,7 +711,7 @@
      "score": "87:98",
      "opponent": "Mega Basket",
      "venue": "A",
-     "date": "09.11. 19:00",
+     "date": "09.11.2026",
      "pf": 98,
      "pa": 87
     },
@@ -720,7 +720,7 @@
      "score": "89:75",
      "opponent": "Zadar",
      "venue": "H",
-     "date": "02.11. 15:30",
+     "date": "02.11.2026",
      "pf": 89,
      "pa": 75
     },
@@ -729,7 +729,7 @@
      "score": "83:93",
      "opponent": "KK Bosna",
      "venue": "A",
-     "date": "24.10. 16:00",
+     "date": "24.10.2026",
      "pf": 93,
      "pa": 83
     },
@@ -738,7 +738,7 @@
      "score": "108:90",
      "opponent": "Studentski Centar",
      "venue": "H",
-     "date": "19.10. 15:30",
+     "date": "19.10.2026",
      "pf": 108,
      "pa": 90
     },
@@ -747,7 +747,7 @@
      "score": "85:92",
      "opponent": "Cluj-Napoca",
      "venue": "A",
-     "date": "11.10. 10:00",
+     "date": "11.10.2026",
      "pf": 92,
      "pa": 85
     },
@@ -756,27 +756,27 @@
      "score": "70:85",
      "opponent": "Perspektiva Ilirija",
      "venue": "A",
-     "date": "04.10. 18:00",
+     "date": "04.10.2026",
      "pf": 85,
      "pa": 70
     }
    ],
    "fixtures": [
     {
-     "date": "04.01.2027",
-     "ts": "2027-01-04T12:00",
+     "date": "04.01. 15:30",
+     "ts": "2027-01-04T15:30",
      "opponent": "Vienna Basket",
      "venue": "H"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 09:00",
+     "ts": "2027-01-10T09:00",
      "opponent": "Mega Basket",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "04.01.2027",
+    "date": "04.01. 15:30",
     "opponent": "Vienna Basket"
    },
    "note": "",
@@ -797,7 +797,7 @@
      "score": "75:76",
      "opponent": "PAOK",
      "venue": "A",
-     "date": "27.12. 15:30",
+     "date": "27.12.2026",
      "pf": 76,
      "pa": 75
     },
@@ -806,7 +806,7 @@
      "score": "86:68",
      "opponent": "Doxa Lefkadas",
      "venue": "H",
-     "date": "20.12. 18:00",
+     "date": "20.12.2026",
      "pf": 86,
      "pa": 68
     },
@@ -815,7 +815,7 @@
      "score": "100:93",
      "opponent": "Iraklis",
      "venue": "H",
-     "date": "13.12. 14:00",
+     "date": "13.12.2026",
      "pf": 100,
      "pa": 93
     },
@@ -824,7 +824,7 @@
      "score": "72:89",
      "opponent": "Mykonos",
      "venue": "A",
-     "date": "06.12. 12:00",
+     "date": "06.12.2026",
      "pf": 89,
      "pa": 72
     },
@@ -833,7 +833,7 @@
      "score": "85:72",
      "opponent": "Maroussi",
      "venue": "H",
-     "date": "21.11. 15:30",
+     "date": "21.11.2026",
      "pf": 85,
      "pa": 72
     }
@@ -844,7 +844,7 @@
      "score": "75:76",
      "opponent": "PAOK",
      "venue": "A",
-     "date": "27.12. 15:30",
+     "date": "27.12.2026",
      "pf": 76,
      "pa": 75
     },
@@ -853,7 +853,7 @@
      "score": "86:68",
      "opponent": "Doxa Lefkadas",
      "venue": "H",
-     "date": "20.12. 18:00",
+     "date": "20.12.2026",
      "pf": 86,
      "pa": 68
     },
@@ -862,7 +862,7 @@
      "score": "100:93",
      "opponent": "Iraklis",
      "venue": "H",
-     "date": "13.12. 14:00",
+     "date": "13.12.2026",
      "pf": 100,
      "pa": 93
     },
@@ -871,7 +871,7 @@
      "score": "72:89",
      "opponent": "Mykonos",
      "venue": "A",
-     "date": "06.12. 12:00",
+     "date": "06.12.2026",
      "pf": 89,
      "pa": 72
     },
@@ -880,7 +880,7 @@
      "score": "85:72",
      "opponent": "Maroussi",
      "venue": "H",
-     "date": "21.11. 15:30",
+     "date": "21.11.2026",
      "pf": 85,
      "pa": 72
     },
@@ -889,7 +889,7 @@
      "score": "78:73",
      "opponent": "Kolossos Rhodes",
      "venue": "H",
-     "date": "15.11. 11:00",
+     "date": "15.11.2026",
      "pf": 78,
      "pa": 73
     },
@@ -898,7 +898,7 @@
      "score": "74:83",
      "opponent": "AEK Athens",
      "venue": "A",
-     "date": "08.11. 11:00",
+     "date": "08.11.2026",
      "pf": 83,
      "pa": 74
     },
@@ -907,7 +907,7 @@
      "score": "101:91",
      "opponent": "Aris",
      "venue": "A",
-     "date": "01.11. 15:00",
+     "date": "01.11.2026",
      "pf": 91,
      "pa": 101
     },
@@ -916,7 +916,7 @@
      "score": "78:64",
      "opponent": "AS Karditsas",
      "venue": "H",
-     "date": "24.10. 16:00",
+     "date": "24.10.2026",
      "pf": 78,
      "pa": 64
     },
@@ -925,7 +925,7 @@
      "score": "95:75",
      "opponent": "Peristeri",
      "venue": "H",
-     "date": "18.10. 10:00",
+     "date": "18.10.2026",
      "pf": 95,
      "pa": 75
     },
@@ -934,7 +934,7 @@
      "score": "59:84",
      "opponent": "Promitheas",
      "venue": "A",
-     "date": "10.10. 16:00",
+     "date": "10.10.2026",
      "pf": 84,
      "pa": 59
     },
@@ -943,27 +943,27 @@
      "score": "103:74",
      "opponent": "Vikos",
      "venue": "H",
-     "date": "04.10. 10:00",
+     "date": "04.10.2026",
      "pf": 103,
      "pa": 74
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 19:00",
+     "ts": "2027-01-03T19:00",
      "opponent": "Olympiacos",
      "venue": "H"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 13:00",
+     "ts": "2027-01-10T13:00",
      "opponent": "Maroussi",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 19:00",
     "opponent": "Olympiacos"
    },
    "note": "",
@@ -984,7 +984,7 @@
      "score": "53:61",
      "opponent": "Slovan Bratislava",
      "venue": "A",
-     "date": "27.12. 15:00",
+     "date": "27.12.2026",
      "pf": 61,
      "pa": 53
     },
@@ -993,7 +993,7 @@
      "score": "97:77",
      "opponent": "FMP Beograd",
      "venue": "H",
-     "date": "20.12. 12:00",
+     "date": "20.12.2026",
      "pf": 97,
      "pa": 77
     },
@@ -1002,7 +1002,7 @@
      "score": "78:77",
      "opponent": "Cedevita Olimpija",
      "venue": "A",
-     "date": "06.12. 16:00",
+     "date": "06.12.2026",
      "pf": 77,
      "pa": 78
     },
@@ -1011,7 +1011,7 @@
      "score": "115:88",
      "opponent": "Cibona",
      "venue": "H",
-     "date": "22.11. 12:00",
+     "date": "22.11.2026",
      "pf": 115,
      "pa": 88
     },
@@ -1020,7 +1020,7 @@
      "score": "94:83",
      "opponent": "Cedevita Olimpija",
      "venue": "H",
-     "date": "15.11. 17:30",
+     "date": "15.11.2026",
      "pf": 94,
      "pa": 83
     }
@@ -1031,7 +1031,7 @@
      "score": "53:61",
      "opponent": "Slovan Bratislava",
      "venue": "A",
-     "date": "27.12. 15:00",
+     "date": "27.12.2026",
      "pf": 61,
      "pa": 53
     },
@@ -1040,7 +1040,7 @@
      "score": "97:77",
      "opponent": "FMP Beograd",
      "venue": "H",
-     "date": "20.12. 12:00",
+     "date": "20.12.2026",
      "pf": 97,
      "pa": 77
     },
@@ -1049,7 +1049,7 @@
      "score": "78:77",
      "opponent": "Cedevita Olimpija",
      "venue": "A",
-     "date": "06.12. 16:00",
+     "date": "06.12.2026",
      "pf": 77,
      "pa": 78
     },
@@ -1058,7 +1058,7 @@
      "score": "115:88",
      "opponent": "Cibona",
      "venue": "H",
-     "date": "22.11. 12:00",
+     "date": "22.11.2026",
      "pf": 115,
      "pa": 88
     },
@@ -1067,7 +1067,7 @@
      "score": "94:83",
      "opponent": "Cedevita Olimpija",
      "venue": "H",
-     "date": "15.11. 17:30",
+     "date": "15.11.2026",
      "pf": 94,
      "pa": 83
     },
@@ -1076,7 +1076,7 @@
      "score": "91:80",
      "opponent": "Slovan Bratislava",
      "venue": "H",
-     "date": "09.11. 17:00",
+     "date": "09.11.2026",
      "pf": 91,
      "pa": 80
     },
@@ -1085,7 +1085,7 @@
      "score": "100:82",
      "opponent": "Siroki Brijeg",
      "venue": "H",
-     "date": "01.11. 12:00",
+     "date": "01.11.2026",
      "pf": 100,
      "pa": 82
     },
@@ -1094,7 +1094,7 @@
      "score": "80:81",
      "opponent": "Igokea",
      "venue": "A",
-     "date": "24.10. 16:00",
+     "date": "24.10.2026",
      "pf": 81,
      "pa": 80
     },
@@ -1103,7 +1103,7 @@
      "score": "78:97",
      "opponent": "KK Krka Novo mesto",
      "venue": "A",
-     "date": "18.10. 14:00",
+     "date": "18.10.2026",
      "pf": 97,
      "pa": 78
     },
@@ -1112,7 +1112,7 @@
      "score": "101:91",
      "opponent": "Buducnost",
      "venue": "H",
-     "date": "10.10. 19:00",
+     "date": "10.10.2026",
      "pf": 101,
      "pa": 91
     },
@@ -1121,33 +1121,33 @@
      "score": "90:89",
      "opponent": "FMP Beograd",
      "venue": "A",
-     "date": "04.10. 16:00",
+     "date": "04.10.2026",
      "pf": 89,
      "pa": 90
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 16:00",
+     "ts": "2027-01-03T16:00",
      "opponent": "Cibona",
      "venue": "A"
     },
     {
-     "date": "05.01.2027",
-     "ts": "2027-01-05T12:00",
+     "date": "05.01. 17:30",
+     "ts": "2027-01-05T17:30",
      "opponent": "Borac Mozzart",
      "venue": "H"
     },
     {
-     "date": "10.01.2027",
+     "date": "10.01. 12:00",
      "ts": "2027-01-10T12:00",
      "opponent": "KK Krka Novo mesto",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 16:00",
     "opponent": "Cibona"
    },
    "note": "",
@@ -1168,7 +1168,7 @@
      "score": "78:75",
      "opponent": "Cluj-Napoca",
      "venue": "A",
-     "date": "26.12. 15:00",
+     "date": "26.12.2026",
      "pf": 75,
      "pa": 78
     },
@@ -1177,7 +1177,7 @@
      "score": "79:94",
      "opponent": "Mega Basket",
      "venue": "A",
-     "date": "20.12. 18:30",
+     "date": "20.12.2026",
      "pf": 94,
      "pa": 79
     },
@@ -1186,7 +1186,7 @@
      "score": "71:102",
      "opponent": "Perspektiva Ilirija",
      "venue": "A",
-     "date": "05.12. 19:00",
+     "date": "05.12.2026",
      "pf": 102,
      "pa": 71
     },
@@ -1195,7 +1195,7 @@
      "score": "78:76",
      "opponent": "Dubai",
      "venue": "H",
-     "date": "22.11. 18:30",
+     "date": "22.11.2026",
      "pf": 78,
      "pa": 76
     },
@@ -1204,7 +1204,7 @@
      "score": "81:74",
      "opponent": "Zadar",
      "venue": "A",
-     "date": "14.11. 17:30",
+     "date": "14.11.2026",
      "pf": 74,
      "pa": 81
     }
@@ -1215,7 +1215,7 @@
      "score": "78:75",
      "opponent": "Cluj-Napoca",
      "venue": "A",
-     "date": "26.12. 15:00",
+     "date": "26.12.2026",
      "pf": 75,
      "pa": 78
     },
@@ -1224,7 +1224,7 @@
      "score": "79:94",
      "opponent": "Mega Basket",
      "venue": "A",
-     "date": "20.12. 18:30",
+     "date": "20.12.2026",
      "pf": 94,
      "pa": 79
     },
@@ -1233,7 +1233,7 @@
      "score": "71:102",
      "opponent": "Perspektiva Ilirija",
      "venue": "A",
-     "date": "05.12. 19:00",
+     "date": "05.12.2026",
      "pf": 102,
      "pa": 71
     },
@@ -1242,7 +1242,7 @@
      "score": "78:76",
      "opponent": "Dubai",
      "venue": "H",
-     "date": "22.11. 18:30",
+     "date": "22.11.2026",
      "pf": 78,
      "pa": 76
     },
@@ -1251,7 +1251,7 @@
      "score": "81:74",
      "opponent": "Zadar",
      "venue": "A",
-     "date": "14.11. 17:30",
+     "date": "14.11.2026",
      "pf": 74,
      "pa": 81
     },
@@ -1260,7 +1260,7 @@
      "score": "92:80",
      "opponent": "Studentski Centar",
      "venue": "H",
-     "date": "08.11. 12:00",
+     "date": "08.11.2026",
      "pf": 92,
      "pa": 80
     },
@@ -1269,7 +1269,7 @@
      "score": "97:77",
      "opponent": "Cluj-Napoca",
      "venue": "H",
-     "date": "02.11. 12:00",
+     "date": "02.11.2026",
      "pf": 97,
      "pa": 77
     },
@@ -1278,7 +1278,7 @@
      "score": "80:82",
      "opponent": "Spartak Subotica",
      "venue": "A",
-     "date": "24.10. 18:30",
+     "date": "24.10.2026",
      "pf": 82,
      "pa": 80
     },
@@ -1287,7 +1287,7 @@
      "score": "84:89",
      "opponent": "KK Bosna",
      "venue": "A",
-     "date": "18.10. 12:00",
+     "date": "18.10.2026",
      "pf": 89,
      "pa": 84
     },
@@ -1296,7 +1296,7 @@
      "score": "99:78",
      "opponent": "Vienna Basket",
      "venue": "H",
-     "date": "11.10. 18:00",
+     "date": "11.10.2026",
      "pf": 99,
      "pa": 78
     },
@@ -1305,33 +1305,33 @@
      "score": "83:59",
      "opponent": "Mega Basket",
      "venue": "H",
-     "date": "05.10. 16:30",
+     "date": "05.10.2026",
      "pf": 83,
      "pa": 59
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 14:00",
+     "ts": "2027-01-03T14:00",
      "opponent": "Studentski Centar",
      "venue": "A"
     },
     {
-     "date": "05.01.2027",
-     "ts": "2027-01-05T12:00",
+     "date": "05.01. 19:30",
+     "ts": "2027-01-05T19:30",
      "opponent": "Spartak Subotica",
      "venue": "H"
     },
     {
-     "date": "09.01.2027",
-     "ts": "2027-01-09T12:00",
+     "date": "09.01. 17:00",
+     "ts": "2027-01-09T17:00",
      "opponent": "Vienna Basket",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 14:00",
     "opponent": "Studentski Centar"
    },
    "note": "",
@@ -1352,7 +1352,7 @@
      "score": "89:107",
      "opponent": "Barcelona",
      "venue": "A",
-     "date": "27.12. 20:00",
+     "date": "27.12.2026",
      "pf": 107,
      "pa": 89
     },
@@ -1361,7 +1361,7 @@
      "score": "84:90",
      "opponent": "Basket Zaragoza",
      "venue": "A",
-     "date": "20.12. 18:00",
+     "date": "20.12.2026",
      "pf": 90,
      "pa": 84
     },
@@ -1370,7 +1370,7 @@
      "score": "104:126",
      "opponent": "Breogan",
      "venue": "A",
-     "date": "12.12. 20:00",
+     "date": "12.12.2026",
      "pf": 126,
      "pa": 104
     },
@@ -1379,7 +1379,7 @@
      "score": "83:104",
      "opponent": "Leyma Coruna",
      "venue": "A",
-     "date": "08.12. 16:00",
+     "date": "08.12.2026",
      "pf": 104,
      "pa": 83
     },
@@ -1388,7 +1388,7 @@
      "score": "116:78",
      "opponent": "MoraBanc Andorra",
      "venue": "H",
-     "date": "06.12. 11:30",
+     "date": "06.12.2026",
      "pf": 116,
      "pa": 78
     }
@@ -1399,7 +1399,7 @@
      "score": "89:107",
      "opponent": "Barcelona",
      "venue": "A",
-     "date": "27.12. 20:00",
+     "date": "27.12.2026",
      "pf": 107,
      "pa": 89
     },
@@ -1408,7 +1408,7 @@
      "score": "84:90",
      "opponent": "Basket Zaragoza",
      "venue": "A",
-     "date": "20.12. 18:00",
+     "date": "20.12.2026",
      "pf": 90,
      "pa": 84
     },
@@ -1417,7 +1417,7 @@
      "score": "104:126",
      "opponent": "Breogan",
      "venue": "A",
-     "date": "12.12. 20:00",
+     "date": "12.12.2026",
      "pf": 126,
      "pa": 104
     },
@@ -1426,7 +1426,7 @@
      "score": "83:104",
      "opponent": "Leyma Coruna",
      "venue": "A",
-     "date": "08.12. 16:00",
+     "date": "08.12.2026",
      "pf": 104,
      "pa": 83
     },
@@ -1435,7 +1435,7 @@
      "score": "116:78",
      "opponent": "MoraBanc Andorra",
      "venue": "H",
-     "date": "06.12. 11:30",
+     "date": "06.12.2026",
      "pf": 116,
      "pa": 78
     },
@@ -1444,7 +1444,7 @@
      "score": "91:88",
      "opponent": "Joventut Badalona",
      "venue": "H",
-     "date": "22.11. 18:00",
+     "date": "22.11.2026",
      "pf": 91,
      "pa": 88
     },
@@ -1453,7 +1453,7 @@
      "score": "84:98",
      "opponent": "Baskonia",
      "venue": "A",
-     "date": "15.11. 18:00",
+     "date": "15.11.2026",
      "pf": 98,
      "pa": 84
     },
@@ -1462,7 +1462,7 @@
      "score": "90:71",
      "opponent": "Murcia",
      "venue": "H",
-     "date": "08.11. 18:00",
+     "date": "08.11.2026",
      "pf": 90,
      "pa": 71
     },
@@ -1471,7 +1471,7 @@
      "score": "90:79",
      "opponent": "San Pablo Burgos",
      "venue": "H",
-     "date": "01.11. 11:30",
+     "date": "01.11.2026",
      "pf": 90,
      "pa": 79
     },
@@ -1480,7 +1480,7 @@
      "score": "86:122",
      "opponent": "Forca Lleida",
      "venue": "A",
-     "date": "25.10. 18:00",
+     "date": "25.10.2026",
      "pf": 122,
      "pa": 86
     },
@@ -1489,7 +1489,7 @@
      "score": "119:84",
      "opponent": "Bilbao",
      "venue": "H",
-     "date": "18.10. 10:30",
+     "date": "18.10.2026",
      "pf": 119,
      "pa": 84
     },
@@ -1498,7 +1498,7 @@
      "score": "120:83",
      "opponent": "Manresa",
      "venue": "H",
-     "date": "11.10. 10:00",
+     "date": "11.10.2026",
      "pf": 120,
      "pa": 83
     },
@@ -1507,7 +1507,7 @@
      "score": "107:114",
      "opponent": "Obradoiro CAB",
      "venue": "A",
-     "date": "04.10. 10:30",
+     "date": "04.10.2026",
      "pf": 114,
      "pa": 107
     },
@@ -1516,33 +1516,33 @@
      "score": "89:87",
      "opponent": "Unicaja",
      "venue": "H",
-     "date": "27.09. 17:00",
+     "date": "27.09.2026",
      "pf": 89,
      "pa": 87
     }
    ],
    "fixtures": [
     {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
+     "date": "02.01. 20:00",
+     "ts": "2027-01-02T20:00",
      "opponent": "Tenerife",
      "venue": "H"
     },
     {
-     "date": "04.01.2027",
-     "ts": "2027-01-04T12:00",
+     "date": "04.01. 19:00",
+     "ts": "2027-01-04T19:00",
      "opponent": "Valencia",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:00",
+     "ts": "2027-01-10T18:00",
      "opponent": "Basquet Girona",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "02.01.2027",
+    "date": "02.01. 20:00",
     "opponent": "Tenerife"
    },
    "note": "",
@@ -1563,7 +1563,7 @@
      "score": "77:75",
      "opponent": "Galil Elyon",
      "venue": "H",
-     "date": "25.12. 11:00",
+     "date": "25.12.2026",
      "pf": 77,
      "pa": 75
     },
@@ -1572,7 +1572,7 @@
      "score": "78:86",
      "opponent": "Maccabi Rishon",
      "venue": "A",
-     "date": "19.12. 17:15",
+     "date": "19.12.2026",
      "pf": 86,
      "pa": 78
     },
@@ -1581,7 +1581,7 @@
      "score": "74:72",
      "opponent": "Hapoel HaEmek",
      "venue": "A",
-     "date": "12.12. 17:15",
+     "date": "12.12.2026",
      "pf": 72,
      "pa": 74
     },
@@ -1590,7 +1590,7 @@
      "score": "92:85",
      "opponent": "Ironi Eilat",
      "venue": "A",
-     "date": "07.12. 16:30",
+     "date": "07.12.2026",
      "pf": 85,
      "pa": 92
     },
@@ -1599,7 +1599,7 @@
      "score": "67:73",
      "opponent": "Nes Ziona",
      "venue": "A",
-     "date": "05.12. 17:15",
+     "date": "05.12.2026",
      "pf": 73,
      "pa": 67
     }
@@ -1610,7 +1610,7 @@
      "score": "77:75",
      "opponent": "Galil Elyon",
      "venue": "H",
-     "date": "25.12. 11:00",
+     "date": "25.12.2026",
      "pf": 77,
      "pa": 75
     },
@@ -1619,7 +1619,7 @@
      "score": "78:86",
      "opponent": "Maccabi Rishon",
      "venue": "A",
-     "date": "19.12. 17:15",
+     "date": "19.12.2026",
      "pf": 86,
      "pa": 78
     },
@@ -1628,7 +1628,7 @@
      "score": "74:72",
      "opponent": "Hapoel HaEmek",
      "venue": "A",
-     "date": "12.12. 17:15",
+     "date": "12.12.2026",
      "pf": 72,
      "pa": 74
     },
@@ -1637,7 +1637,7 @@
      "score": "92:85",
      "opponent": "Ironi Eilat",
      "venue": "A",
-     "date": "07.12. 16:30",
+     "date": "07.12.2026",
      "pf": 85,
      "pa": 92
     },
@@ -1646,7 +1646,7 @@
      "score": "67:73",
      "opponent": "Nes Ziona",
      "venue": "A",
-     "date": "05.12. 17:15",
+     "date": "05.12.2026",
      "pf": 73,
      "pa": 67
     },
@@ -1655,7 +1655,7 @@
      "score": "85:60",
      "opponent": "Ironi Kiryat Ata",
      "venue": "H",
-     "date": "21.11. 16:30",
+     "date": "21.11.2026",
      "pf": 85,
      "pa": 60
     },
@@ -1664,7 +1664,7 @@
      "score": "78:71",
      "opponent": "Bnei Herzliya",
      "venue": "H",
-     "date": "14.11. 16:30",
+     "date": "14.11.2026",
      "pf": 78,
      "pa": 71
     },
@@ -1673,7 +1673,7 @@
      "score": "87:105",
      "opponent": "Maccabi Tel Aviv",
      "venue": "A",
-     "date": "01.11. 18:55",
+     "date": "01.11.2026",
      "pf": 105,
      "pa": 87
     },
@@ -1682,7 +1682,7 @@
      "score": "60:70",
      "opponent": "Hapoel Jerusalem",
      "venue": "H",
-     "date": "25.10. 18:55",
+     "date": "25.10.2026",
      "pf": 60,
      "pa": 70
     },
@@ -1691,7 +1691,7 @@
      "score": "81:67",
      "opponent": "Maccabi Ashdod",
      "venue": "H",
-     "date": "18.10. 15:30",
+     "date": "18.10.2026",
      "pf": 81,
      "pa": 67
     },
@@ -1700,27 +1700,27 @@
      "score": "82:95",
      "opponent": "Hapoel Beer Sheva",
      "venue": "A",
-     "date": "11.10. 15:30",
+     "date": "11.10.2026",
      "pf": 95,
      "pa": 82
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 18:55",
+     "ts": "2027-01-03T18:55",
      "opponent": "Maccabi Ironi Ramat Gan",
      "venue": "H"
     },
     {
-     "date": "09.01.2027",
-     "ts": "2027-01-09T12:00",
+     "date": "09.01. 17:15",
+     "ts": "2027-01-09T17:15",
      "opponent": "Hapoel Holon",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 18:55",
     "opponent": "Maccabi Ironi Ramat Gan"
    },
    "note": "",
@@ -1741,7 +1741,7 @@
      "score": "97:96",
      "opponent": "Maxima Roma",
      "venue": "H",
-     "date": "27.12. 15:00",
+     "date": "27.12.2026",
      "pf": 97,
      "pa": 96
     },
@@ -1750,7 +1750,7 @@
      "score": "90:85",
      "opponent": "Venezia",
      "venue": "A",
-     "date": "20.12. 15:00",
+     "date": "20.12.2026",
      "pf": 85,
      "pa": 90
     },
@@ -1759,7 +1759,7 @@
      "score": "79:64",
      "opponent": "Reggiana",
      "venue": "H",
-     "date": "13.12. 11:00",
+     "date": "13.12.2026",
      "pf": 79,
      "pa": 64
     },
@@ -1768,7 +1768,7 @@
      "score": "95:77",
      "opponent": "Scafati",
      "venue": "H",
-     "date": "06.12. 16:30",
+     "date": "06.12.2026",
      "pf": 95,
      "pa": 77
     },
@@ -1777,7 +1777,7 @@
      "score": "83:80",
      "opponent": "Tortona",
      "venue": "A",
-     "date": "22.11. 15:00",
+     "date": "22.11.2026",
      "pf": 80,
      "pa": 83
     }
@@ -1788,7 +1788,7 @@
      "score": "97:96",
      "opponent": "Maxima Roma",
      "venue": "H",
-     "date": "27.12. 15:00",
+     "date": "27.12.2026",
      "pf": 97,
      "pa": 96
     },
@@ -1797,7 +1797,7 @@
      "score": "90:85",
      "opponent": "Venezia",
      "venue": "A",
-     "date": "20.12. 15:00",
+     "date": "20.12.2026",
      "pf": 85,
      "pa": 90
     },
@@ -1806,7 +1806,7 @@
      "score": "79:64",
      "opponent": "Reggiana",
      "venue": "H",
-     "date": "13.12. 11:00",
+     "date": "13.12.2026",
      "pf": 79,
      "pa": 64
     },
@@ -1815,7 +1815,7 @@
      "score": "95:77",
      "opponent": "Scafati",
      "venue": "H",
-     "date": "06.12. 16:30",
+     "date": "06.12.2026",
      "pf": 95,
      "pa": 77
     },
@@ -1824,7 +1824,7 @@
      "score": "83:80",
      "opponent": "Tortona",
      "venue": "A",
-     "date": "22.11. 15:00",
+     "date": "22.11.2026",
      "pf": 80,
      "pa": 83
     },
@@ -1833,7 +1833,7 @@
      "score": "70:83",
      "opponent": "Udine",
      "venue": "A",
-     "date": "15.11. 17:15",
+     "date": "15.11.2026",
      "pf": 83,
      "pa": 70
     },
@@ -1842,7 +1842,7 @@
      "score": "88:86",
      "opponent": "Trento",
      "venue": "H",
-     "date": "08.11. 16:00",
+     "date": "08.11.2026",
      "pf": 88,
      "pa": 86
     },
@@ -1851,7 +1851,7 @@
      "score": "82:95",
      "opponent": "Cantu",
      "venue": "A",
-     "date": "02.11. 19:30",
+     "date": "02.11.2026",
      "pf": 95,
      "pa": 82
     },
@@ -1860,7 +1860,7 @@
      "score": "94:98",
      "opponent": "Virtus Bologna",
      "venue": "H",
-     "date": "25.10. 15:00",
+     "date": "25.10.2026",
      "pf": 94,
      "pa": 98
     },
@@ -1869,7 +1869,7 @@
      "score": "82:98",
      "opponent": "Basket Napoli",
      "venue": "A",
-     "date": "18.10. 10:00",
+     "date": "18.10.2026",
      "pf": 98,
      "pa": 82
     },
@@ -1878,7 +1878,7 @@
      "score": "106:77",
      "opponent": "Treviso",
      "venue": "H",
-     "date": "11.10. 14:00",
+     "date": "11.10.2026",
      "pf": 106,
      "pa": 77
     },
@@ -1887,7 +1887,7 @@
      "score": "75:72",
      "opponent": "Verona",
      "venue": "A",
-     "date": "05.10. 18:45",
+     "date": "05.10.2026",
      "pf": 72,
      "pa": 75
     },
@@ -1896,27 +1896,27 @@
      "score": "83:79",
      "opponent": "Trieste",
      "venue": "H",
-     "date": "27.09. 14:00",
+     "date": "27.09.2026",
      "pf": 83,
      "pa": 79
     }
    ],
    "fixtures": [
     {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
+     "date": "02.01. 16:00",
+     "ts": "2027-01-02T16:00",
      "opponent": "Varese",
      "venue": "H"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 11:00",
+     "ts": "2027-01-10T11:00",
      "opponent": "BC Roma",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "02.01.2027",
+    "date": "02.01. 16:00",
     "opponent": "Varese"
    },
    "note": "",
@@ -1937,7 +1937,7 @@
      "score": "109:104",
      "opponent": "Tortona",
      "venue": "H",
-     "date": "26.12. 19:00",
+     "date": "26.12.2026",
      "pf": 109,
      "pa": 104
     },
@@ -1946,7 +1946,7 @@
      "score": "78:107",
      "opponent": "Reggiana",
      "venue": "A",
-     "date": "20.12. 18:30",
+     "date": "20.12.2026",
      "pf": 107,
      "pa": 78
     },
@@ -1955,7 +1955,7 @@
      "score": "90:78",
      "opponent": "Udine",
      "venue": "H",
-     "date": "13.12. 17:15",
+     "date": "13.12.2026",
      "pf": 90,
      "pa": 78
     },
@@ -1964,7 +1964,7 @@
      "score": "80:100",
      "opponent": "Treviso",
      "venue": "A",
-     "date": "07.12. 19:00",
+     "date": "07.12.2026",
      "pf": 100,
      "pa": 80
     },
@@ -1973,7 +1973,7 @@
      "score": "117:110",
      "opponent": "BC Roma",
      "venue": "H",
-     "date": "22.11. 17:00",
+     "date": "22.11.2026",
      "pf": 117,
      "pa": 110
     }
@@ -1984,7 +1984,7 @@
      "score": "109:104",
      "opponent": "Tortona",
      "venue": "H",
-     "date": "26.12. 19:00",
+     "date": "26.12.2026",
      "pf": 109,
      "pa": 104
     },
@@ -1993,7 +1993,7 @@
      "score": "78:107",
      "opponent": "Reggiana",
      "venue": "A",
-     "date": "20.12. 18:30",
+     "date": "20.12.2026",
      "pf": 107,
      "pa": 78
     },
@@ -2002,7 +2002,7 @@
      "score": "90:78",
      "opponent": "Udine",
      "venue": "H",
-     "date": "13.12. 17:15",
+     "date": "13.12.2026",
      "pf": 90,
      "pa": 78
     },
@@ -2011,7 +2011,7 @@
      "score": "80:100",
      "opponent": "Treviso",
      "venue": "A",
-     "date": "07.12. 19:00",
+     "date": "07.12.2026",
      "pf": 100,
      "pa": 80
     },
@@ -2020,7 +2020,7 @@
      "score": "117:110",
      "opponent": "BC Roma",
      "venue": "H",
-     "date": "22.11. 17:00",
+     "date": "22.11.2026",
      "pf": 117,
      "pa": 110
     },
@@ -2029,7 +2029,7 @@
      "score": "75:88",
      "opponent": "Trento",
      "venue": "A",
-     "date": "15.11. 18:00",
+     "date": "15.11.2026",
      "pf": 88,
      "pa": 75
     },
@@ -2038,7 +2038,7 @@
      "score": "95:81",
      "opponent": "Verona",
      "venue": "H",
-     "date": "09.11. 19:00",
+     "date": "09.11.2026",
      "pf": 95,
      "pa": 81
     },
@@ -2047,7 +2047,7 @@
      "score": "93:100",
      "opponent": "Trieste",
      "venue": "H",
-     "date": "02.11. 19:00",
+     "date": "02.11.2026",
      "pf": 93,
      "pa": 100
     },
@@ -2056,7 +2056,7 @@
      "score": "94:98",
      "opponent": "Olimpia Milano",
      "venue": "A",
-     "date": "25.10. 15:00",
+     "date": "25.10.2026",
      "pf": 98,
      "pa": 94
     },
@@ -2065,7 +2065,7 @@
      "score": "108:83",
      "opponent": "Scafati",
      "venue": "H",
-     "date": "18.10. 16:30",
+     "date": "18.10.2026",
      "pf": 108,
      "pa": 83
     },
@@ -2074,7 +2074,7 @@
      "score": "86:93",
      "opponent": "Venezia",
      "venue": "A",
-     "date": "11.10. 17:00",
+     "date": "11.10.2026",
      "pf": 93,
      "pa": 86
     },
@@ -2083,7 +2083,7 @@
      "score": "98:89",
      "opponent": "Maxima Roma",
      "venue": "H",
-     "date": "04.10. 16:15",
+     "date": "04.10.2026",
      "pf": 98,
      "pa": 89
     },
@@ -2092,27 +2092,27 @@
      "score": "69:90",
      "opponent": "Varese",
      "venue": "A",
-     "date": "27.09. 17:00",
+     "date": "27.09.2026",
      "pf": 90,
      "pa": 69
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 11:00",
+     "ts": "2027-01-03T11:00",
      "opponent": "Basket Napoli",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:00",
+     "ts": "2027-01-10T18:00",
      "opponent": "Cantu",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 11:00",
     "opponent": "Basket Napoli"
    },
    "note": "",
@@ -2133,7 +2133,7 @@
      "score": "84:114",
      "opponent": "Jonava",
      "venue": "A",
-     "date": "26.12. 14:50",
+     "date": "26.12.2026",
      "pf": 114,
      "pa": 84
     },
@@ -2142,7 +2142,7 @@
      "score": "107:86",
      "opponent": "Nevezis",
      "venue": "H",
-     "date": "20.12. 14:50",
+     "date": "20.12.2026",
      "pf": 107,
      "pa": 86
     },
@@ -2151,7 +2151,7 @@
      "score": "64:108",
      "opponent": "Taurage",
      "venue": "A",
-     "date": "12.12. 15:00",
+     "date": "12.12.2026",
      "pf": 108,
      "pa": 64
     },
@@ -2160,7 +2160,7 @@
      "score": "98:91",
      "opponent": "Rytas",
      "venue": "H",
-     "date": "06.12. 14:50",
+     "date": "06.12.2026",
      "pf": 98,
      "pa": 91
     },
@@ -2169,7 +2169,7 @@
      "score": "94:123",
      "opponent": "Lietkabelis",
      "venue": "A",
-     "date": "22.11. 14:50",
+     "date": "22.11.2026",
      "pf": 123,
      "pa": 94
     }
@@ -2180,7 +2180,7 @@
      "score": "84:114",
      "opponent": "Jonava",
      "venue": "A",
-     "date": "26.12. 14:50",
+     "date": "26.12.2026",
      "pf": 114,
      "pa": 84
     },
@@ -2189,7 +2189,7 @@
      "score": "107:86",
      "opponent": "Nevezis",
      "venue": "H",
-     "date": "20.12. 14:50",
+     "date": "20.12.2026",
      "pf": 107,
      "pa": 86
     },
@@ -2198,7 +2198,7 @@
      "score": "64:108",
      "opponent": "Taurage",
      "venue": "A",
-     "date": "12.12. 15:00",
+     "date": "12.12.2026",
      "pf": 108,
      "pa": 64
     },
@@ -2207,7 +2207,7 @@
      "score": "98:91",
      "opponent": "Rytas",
      "venue": "H",
-     "date": "06.12. 14:50",
+     "date": "06.12.2026",
      "pf": 98,
      "pa": 91
     },
@@ -2216,7 +2216,7 @@
      "score": "94:123",
      "opponent": "Lietkabelis",
      "venue": "A",
-     "date": "22.11. 14:50",
+     "date": "22.11.2026",
      "pf": 123,
      "pa": 94
     },
@@ -2225,7 +2225,7 @@
      "score": "87:82",
      "opponent": "Neptunas",
      "venue": "H",
-     "date": "15.11. 14:50",
+     "date": "15.11.2026",
      "pf": 87,
      "pa": 82
     },
@@ -2234,7 +2234,7 @@
      "score": "85:94",
      "opponent": "Juventus",
      "venue": "A",
-     "date": "08.11. 14:50",
+     "date": "08.11.2026",
      "pf": 94,
      "pa": 85
     },
@@ -2243,7 +2243,7 @@
      "score": "89:94",
      "opponent": "Rytas",
      "venue": "A",
-     "date": "02.11. 14:50",
+     "date": "02.11.2026",
      "pf": 94,
      "pa": 89
     },
@@ -2252,7 +2252,7 @@
      "score": "86:63",
      "opponent": "Jonava",
      "venue": "H",
-     "date": "25.10. 14:50",
+     "date": "25.10.2026",
      "pf": 86,
      "pa": 63
     },
@@ -2261,7 +2261,7 @@
      "score": "96:76",
      "opponent": "Taurage",
      "venue": "H",
-     "date": "18.10. 16:10",
+     "date": "18.10.2026",
      "pf": 96,
      "pa": 76
     },
@@ -2270,7 +2270,7 @@
      "score": "76:80",
      "opponent": "Nevezis",
      "venue": "A",
-     "date": "11.10. 14:00",
+     "date": "11.10.2026",
      "pf": 80,
      "pa": 76
     },
@@ -2279,7 +2279,7 @@
      "score": "97:68",
      "opponent": "Lietkabelis",
      "venue": "H",
-     "date": "04.10. 13:50",
+     "date": "04.10.2026",
      "pf": 97,
      "pa": 68
     },
@@ -2288,7 +2288,7 @@
      "score": "101:82",
      "opponent": "Siauliai",
      "venue": "H",
-     "date": "27.09. 13:50",
+     "date": "27.09.2026",
      "pf": 101,
      "pa": 82
     },
@@ -2297,7 +2297,7 @@
      "score": "69:93",
      "opponent": "Neptunas",
      "venue": "A",
-     "date": "20.09. 13:50",
+     "date": "20.09.2026",
      "pf": 93,
      "pa": 69
     },
@@ -2306,14 +2306,14 @@
      "score": "77:98",
      "opponent": "Gargzdai",
      "venue": "A",
-     "date": "17.09. 15:50",
+     "date": "17.09.2026",
      "pf": 98,
      "pa": 77
     }
    ],
    "fixtures": [],
    "next": {
-    "date": "17.01.2027",
+    "date": "17.01. 14:50",
     "opponent": "Siauliai"
    },
    "note": "",
@@ -2334,7 +2334,7 @@
      "score": "120:92",
      "opponent": "Saint Quentin",
      "venue": "H",
-     "date": "26.12. 17:30",
+     "date": "26.12.2026",
      "pf": 120,
      "pa": 92
     },
@@ -2343,7 +2343,7 @@
      "score": "97:68",
      "opponent": "Dijon",
      "venue": "H",
-     "date": "20.12. 18:00",
+     "date": "20.12.2026",
      "pf": 97,
      "pa": 68
     },
@@ -2352,7 +2352,7 @@
      "score": "89:108",
      "opponent": "Lyon-Villeurbanne",
      "venue": "A",
-     "date": "13.12. 18:00",
+     "date": "13.12.2026",
      "pf": 108,
      "pa": 89
     },
@@ -2361,7 +2361,7 @@
      "score": "82:87",
      "opponent": "Pau-Orthez",
      "venue": "A",
-     "date": "06.12. 18:00",
+     "date": "06.12.2026",
      "pf": 87,
      "pa": 82
     },
@@ -2370,7 +2370,7 @@
      "score": "113:87",
      "opponent": "Gravelines-Dunkerque",
      "venue": "H",
-     "date": "22.11. 15:30",
+     "date": "22.11.2026",
      "pf": 113,
      "pa": 87
     }
@@ -2381,7 +2381,7 @@
      "score": "120:92",
      "opponent": "Saint Quentin",
      "venue": "H",
-     "date": "26.12. 17:30",
+     "date": "26.12.2026",
      "pf": 120,
      "pa": 92
     },
@@ -2390,7 +2390,7 @@
      "score": "97:68",
      "opponent": "Dijon",
      "venue": "H",
-     "date": "20.12. 18:00",
+     "date": "20.12.2026",
      "pf": 97,
      "pa": 68
     },
@@ -2399,7 +2399,7 @@
      "score": "89:108",
      "opponent": "Lyon-Villeurbanne",
      "venue": "A",
-     "date": "13.12. 18:00",
+     "date": "13.12.2026",
      "pf": 108,
      "pa": 89
     },
@@ -2408,7 +2408,7 @@
      "score": "82:87",
      "opponent": "Pau-Orthez",
      "venue": "A",
-     "date": "06.12. 18:00",
+     "date": "06.12.2026",
      "pf": 87,
      "pa": 82
     },
@@ -2417,7 +2417,7 @@
      "score": "113:87",
      "opponent": "Gravelines-Dunkerque",
      "venue": "H",
-     "date": "22.11. 15:30",
+     "date": "22.11.2026",
      "pf": 113,
      "pa": 87
     },
@@ -2426,7 +2426,7 @@
      "score": "82:97",
      "opponent": "Limoges",
      "venue": "A",
-     "date": "14.11. 19:30",
+     "date": "14.11.2026",
      "pf": 97,
      "pa": 82
     },
@@ -2435,7 +2435,7 @@
      "score": "107:77",
      "opponent": "JL Bourg",
      "venue": "H",
-     "date": "08.11. 15:30",
+     "date": "08.11.2026",
      "pf": 107,
      "pa": 77
     },
@@ -2444,7 +2444,7 @@
      "score": "94:90",
      "opponent": "Cholet",
      "venue": "A",
-     "date": "03.11. 18:30",
+     "date": "03.11.2026",
      "pf": 90,
      "pa": 94
     },
@@ -2453,7 +2453,7 @@
      "score": "116:112",
      "opponent": "Chalon/Saone",
      "venue": "H",
-     "date": "01.11. 18:00",
+     "date": "01.11.2026",
      "pf": 116,
      "pa": 112
     },
@@ -2462,7 +2462,7 @@
      "score": "75:96",
      "opponent": "Roanne",
      "venue": "A",
-     "date": "25.10. 15:00",
+     "date": "25.10.2026",
      "pf": 96,
      "pa": 75
     },
@@ -2471,7 +2471,7 @@
      "score": "90:75",
      "opponent": "Boulazac",
      "venue": "H",
-     "date": "18.10. 14:30",
+     "date": "18.10.2026",
      "pf": 90,
      "pa": 75
     },
@@ -2480,7 +2480,7 @@
      "score": "98:84",
      "opponent": "Strasbourg",
      "venue": "H",
-     "date": "11.10. 14:30",
+     "date": "11.10.2026",
      "pf": 98,
      "pa": 84
     },
@@ -2489,7 +2489,7 @@
      "score": "101:103",
      "opponent": "Le Mans",
      "venue": "A",
-     "date": "04.10. 16:50",
+     "date": "04.10.2026",
      "pf": 103,
      "pa": 101
     },
@@ -2498,21 +2498,21 @@
      "score": "73:78",
      "opponent": "Nancy",
      "venue": "A",
-     "date": "27.09. 14:30",
+     "date": "27.09.2026",
      "pf": 78,
      "pa": 73
     }
    ],
    "fixtures": [
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:00",
+     "ts": "2027-01-10T18:00",
      "opponent": "Nanterre",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "10.01.2027",
+    "date": "10.01. 18:00",
     "opponent": "Nanterre"
    },
    "note": "",
@@ -2533,7 +2533,7 @@
      "score": "89:107",
      "opponent": "Real Madrid",
      "venue": "H",
-     "date": "27.12. 20:00",
+     "date": "27.12.2026",
      "pf": 89,
      "pa": 107
     },
@@ -2542,7 +2542,7 @@
      "score": "92:91",
      "opponent": "Bilbao",
      "venue": "A",
-     "date": "20.12. 16:00",
+     "date": "20.12.2026",
      "pf": 91,
      "pa": 92
     },
@@ -2551,7 +2551,7 @@
      "score": "82:112",
      "opponent": "San Pablo Burgos",
      "venue": "A",
-     "date": "13.12. 18:00",
+     "date": "13.12.2026",
      "pf": 112,
      "pa": 82
     },
@@ -2560,7 +2560,7 @@
      "score": "105:75",
      "opponent": "Forca Lleida",
      "venue": "H",
-     "date": "08.12. 11:00",
+     "date": "08.12.2026",
      "pf": 105,
      "pa": 75
     },
@@ -2569,7 +2569,7 @@
      "score": "91:84",
      "opponent": "Basquet Girona",
      "venue": "A",
-     "date": "06.12. 11:00",
+     "date": "06.12.2026",
      "pf": 84,
      "pa": 91
     }
@@ -2580,7 +2580,7 @@
      "score": "89:107",
      "opponent": "Real Madrid",
      "venue": "H",
-     "date": "27.12. 20:00",
+     "date": "27.12.2026",
      "pf": 89,
      "pa": 107
     },
@@ -2589,7 +2589,7 @@
      "score": "92:91",
      "opponent": "Bilbao",
      "venue": "A",
-     "date": "20.12. 16:00",
+     "date": "20.12.2026",
      "pf": 91,
      "pa": 92
     },
@@ -2598,7 +2598,7 @@
      "score": "82:112",
      "opponent": "San Pablo Burgos",
      "venue": "A",
-     "date": "13.12. 18:00",
+     "date": "13.12.2026",
      "pf": 112,
      "pa": 82
     },
@@ -2607,7 +2607,7 @@
      "score": "105:75",
      "opponent": "Forca Lleida",
      "venue": "H",
-     "date": "08.12. 11:00",
+     "date": "08.12.2026",
      "pf": 105,
      "pa": 75
     },
@@ -2616,7 +2616,7 @@
      "score": "91:84",
      "opponent": "Basquet Girona",
      "venue": "A",
-     "date": "06.12. 11:00",
+     "date": "06.12.2026",
      "pf": 84,
      "pa": 91
     },
@@ -2625,7 +2625,7 @@
      "score": "94:82",
      "opponent": "Tenerife",
      "venue": "A",
-     "date": "22.11. 17:00",
+     "date": "22.11.2026",
      "pf": 82,
      "pa": 94
     },
@@ -2634,7 +2634,7 @@
      "score": "108:83",
      "opponent": "Obradoiro CAB",
      "venue": "H",
-     "date": "15.11. 16:00",
+     "date": "15.11.2026",
      "pf": 108,
      "pa": 83
     },
@@ -2643,7 +2643,7 @@
      "score": "99:91",
      "opponent": "Breogan",
      "venue": "H",
-     "date": "08.11. 11:00",
+     "date": "08.11.2026",
      "pf": 99,
      "pa": 91
     },
@@ -2652,7 +2652,7 @@
      "score": "89:92",
      "opponent": "Unicaja",
      "venue": "A",
-     "date": "01.11. 18:00",
+     "date": "01.11.2026",
      "pf": 92,
      "pa": 89
     },
@@ -2661,7 +2661,7 @@
      "score": "99:81",
      "opponent": "Basket Zaragoza",
      "venue": "H",
-     "date": "24.10. 19:00",
+     "date": "24.10.2026",
      "pf": 99,
      "pa": 81
     },
@@ -2670,7 +2670,7 @@
      "score": "113:89",
      "opponent": "Joventut Badalona",
      "venue": "A",
-     "date": "18.10. 17:00",
+     "date": "18.10.2026",
      "pf": 89,
      "pa": 113
     },
@@ -2679,7 +2679,7 @@
      "score": "89:86",
      "opponent": "Valencia",
      "venue": "H",
-     "date": "11.10. 17:00",
+     "date": "11.10.2026",
      "pf": 89,
      "pa": 86
     },
@@ -2688,7 +2688,7 @@
      "score": "100:94",
      "opponent": "Murcia",
      "venue": "A",
-     "date": "04.10. 17:00",
+     "date": "04.10.2026",
      "pf": 94,
      "pa": 100
     },
@@ -2697,33 +2697,33 @@
      "score": "119:101",
      "opponent": "Leyma Coruna",
      "venue": "H",
-     "date": "26.09. 19:00",
+     "date": "26.09.2026",
      "pf": 119,
      "pa": 101
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 18:00",
+     "ts": "2027-01-03T18:00",
      "opponent": "Baskonia",
      "venue": "H"
     },
     {
-     "date": "08.01.2027",
-     "ts": "2027-01-08T12:00",
+     "date": "08.01. 20:00",
+     "ts": "2027-01-08T20:00",
      "opponent": "Manresa",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:00",
+     "ts": "2027-01-10T18:00",
      "opponent": "MoraBanc Andorra",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 18:00",
     "opponent": "Baskonia"
    },
    "note": "",
@@ -2744,7 +2744,7 @@
      "score": "87:93",
      "opponent": "Cayirova",
      "venue": "A",
-     "date": "26.12. 17:30",
+     "date": "26.12.2026",
      "pf": 93,
      "pa": 87
     },
@@ -2753,7 +2753,7 @@
      "score": "87:83",
      "opponent": "Bahcesehir Kol.",
      "venue": "H",
-     "date": "20.12. 15:00",
+     "date": "20.12.2026",
      "pf": 87,
      "pa": 83
     },
@@ -2762,7 +2762,7 @@
      "score": "63:84",
      "opponent": "Galatasaray",
      "venue": "A",
-     "date": "12.12. 17:30",
+     "date": "12.12.2026",
      "pf": 84,
      "pa": 63
     },
@@ -2771,7 +2771,7 @@
      "score": "86:79",
      "opponent": "Turk Telekom",
      "venue": "H",
-     "date": "06.12. 12:30",
+     "date": "06.12.2026",
      "pf": 86,
      "pa": 79
     },
@@ -2780,7 +2780,7 @@
      "score": "70:77",
      "opponent": "Trabzonspor",
      "venue": "A",
-     "date": "22.11. 12:30",
+     "date": "22.11.2026",
      "pf": 77,
      "pa": 70
     }
@@ -2791,7 +2791,7 @@
      "score": "87:93",
      "opponent": "Cayirova",
      "venue": "A",
-     "date": "26.12. 17:30",
+     "date": "26.12.2026",
      "pf": 93,
      "pa": 87
     },
@@ -2800,7 +2800,7 @@
      "score": "87:83",
      "opponent": "Bahcesehir Kol.",
      "venue": "H",
-     "date": "20.12. 15:00",
+     "date": "20.12.2026",
      "pf": 87,
      "pa": 83
     },
@@ -2809,7 +2809,7 @@
      "score": "63:84",
      "opponent": "Galatasaray",
      "venue": "A",
-     "date": "12.12. 17:30",
+     "date": "12.12.2026",
      "pf": 84,
      "pa": 63
     },
@@ -2818,7 +2818,7 @@
      "score": "86:79",
      "opponent": "Turk Telekom",
      "venue": "H",
-     "date": "06.12. 12:30",
+     "date": "06.12.2026",
      "pf": 86,
      "pa": 79
     },
@@ -2827,7 +2827,7 @@
      "score": "70:77",
      "opponent": "Trabzonspor",
      "venue": "A",
-     "date": "22.11. 12:30",
+     "date": "22.11.2026",
      "pf": 77,
      "pa": 70
     },
@@ -2836,7 +2836,7 @@
      "score": "77:75",
      "opponent": "Fenerbahce",
      "venue": "A",
-     "date": "15.11. 17:30",
+     "date": "15.11.2026",
      "pf": 75,
      "pa": 77
     },
@@ -2845,7 +2845,7 @@
      "score": "87:93",
      "opponent": "Tofas",
      "venue": "H",
-     "date": "08.11. 12:30",
+     "date": "08.11.2026",
      "pf": 87,
      "pa": 93
     },
@@ -2854,7 +2854,7 @@
      "score": "77:87",
      "opponent": "Petkim Spor",
      "venue": "A",
-     "date": "02.11. 15:00",
+     "date": "02.11.2026",
      "pf": 87,
      "pa": 77
     },
@@ -2863,7 +2863,7 @@
      "score": "93:77",
      "opponent": "Korfez Basket",
      "venue": "H",
-     "date": "25.10. 10:00",
+     "date": "25.10.2026",
      "pf": 93,
      "pa": 77
     },
@@ -2872,7 +2872,7 @@
      "score": "73:70",
      "opponent": "Esenler Erokspor",
      "venue": "A",
-     "date": "19.10. 16:00",
+     "date": "19.10.2026",
      "pf": 70,
      "pa": 73
     },
@@ -2881,7 +2881,7 @@
      "score": "85:76",
      "opponent": "Denizli Basket",
      "venue": "H",
-     "date": "11.10. 12:30",
+     "date": "11.10.2026",
      "pf": 85,
      "pa": 76
     },
@@ -2890,7 +2890,7 @@
      "score": "79:85",
      "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "04.10. 15:00",
+     "date": "04.10.2026",
      "pf": 85,
      "pa": 79
     },
@@ -2899,27 +2899,27 @@
      "score": "95:81",
      "opponent": "Besiktas",
      "venue": "H",
-     "date": "27.09. 17:30",
+     "date": "27.09.2026",
      "pf": 95,
      "pa": 81
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 12:30",
+     "ts": "2027-01-03T12:30",
      "opponent": "Karsiyaka",
      "venue": "H"
     },
     {
-     "date": "09.01.2027",
-     "ts": "2027-01-09T12:00",
+     "date": "09.01. 15:00",
+     "ts": "2027-01-09T15:00",
      "opponent": "Bursaspor",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 12:30",
     "opponent": "Karsiyaka"
    },
    "note": "",
@@ -2940,7 +2940,7 @@
      "score": "101:87",
      "opponent": "Korfez Basket",
      "venue": "H",
-     "date": "26.12. 15:00",
+     "date": "26.12.2026",
      "pf": 101,
      "pa": 87
     },
@@ -2949,7 +2949,7 @@
      "score": "92:98",
      "opponent": "Esenler Erokspor",
      "venue": "A",
-     "date": "20.12. 17:30",
+     "date": "20.12.2026",
      "pf": 98,
      "pa": 92
     },
@@ -2958,7 +2958,7 @@
      "score": "76:71",
      "opponent": "Denizli Basket",
      "venue": "H",
-     "date": "13.12. 15:00",
+     "date": "13.12.2026",
      "pf": 76,
      "pa": 71
     },
@@ -2967,7 +2967,7 @@
      "score": "80:87",
      "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "07.12. 16:00",
+     "date": "07.12.2026",
      "pf": 87,
      "pa": 80
     },
@@ -2976,7 +2976,7 @@
      "score": "92:88",
      "opponent": "Fenerbahce",
      "venue": "H",
-     "date": "22.11. 17:30",
+     "date": "22.11.2026",
      "pf": 92,
      "pa": 88
     }
@@ -2987,7 +2987,7 @@
      "score": "101:87",
      "opponent": "Korfez Basket",
      "venue": "H",
-     "date": "26.12. 15:00",
+     "date": "26.12.2026",
      "pf": 101,
      "pa": 87
     },
@@ -2996,7 +2996,7 @@
      "score": "92:98",
      "opponent": "Esenler Erokspor",
      "venue": "A",
-     "date": "20.12. 17:30",
+     "date": "20.12.2026",
      "pf": 98,
      "pa": 92
     },
@@ -3005,7 +3005,7 @@
      "score": "76:71",
      "opponent": "Denizli Basket",
      "venue": "H",
-     "date": "13.12. 15:00",
+     "date": "13.12.2026",
      "pf": 76,
      "pa": 71
     },
@@ -3014,7 +3014,7 @@
      "score": "80:87",
      "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "07.12. 16:00",
+     "date": "07.12.2026",
      "pf": 87,
      "pa": 80
     },
@@ -3023,7 +3023,7 @@
      "score": "92:88",
      "opponent": "Fenerbahce",
      "venue": "H",
-     "date": "22.11. 17:30",
+     "date": "22.11.2026",
      "pf": 92,
      "pa": 88
     },
@@ -3032,7 +3032,7 @@
      "score": "76:71",
      "opponent": "Bursaspor",
      "venue": "H",
-     "date": "15.11. 15:00",
+     "date": "15.11.2026",
      "pf": 76,
      "pa": 71
     },
@@ -3041,7 +3041,7 @@
      "score": "84:83",
      "opponent": "Karsiyaka",
      "venue": "A",
-     "date": "09.11. 16:00",
+     "date": "09.11.2026",
      "pf": 83,
      "pa": 84
     },
@@ -3050,7 +3050,7 @@
      "score": "93:76",
      "opponent": "Cayirova",
      "venue": "H",
-     "date": "02.11. 17:30",
+     "date": "02.11.2026",
      "pf": 93,
      "pa": 76
     },
@@ -3059,7 +3059,7 @@
      "score": "100:96",
      "opponent": "Bahcesehir Kol.",
      "venue": "A",
-     "date": "24.10. 17:30",
+     "date": "24.10.2026",
      "pf": 96,
      "pa": 100
     },
@@ -3068,7 +3068,7 @@
      "score": "83:80",
      "opponent": "Galatasaray",
      "venue": "H",
-     "date": "18.10. 17:30",
+     "date": "18.10.2026",
      "pf": 83,
      "pa": 80
     },
@@ -3077,7 +3077,7 @@
      "score": "88:63",
      "opponent": "Turk Telekom",
      "venue": "A",
-     "date": "11.10. 15:00",
+     "date": "11.10.2026",
      "pf": 63,
      "pa": 88
     },
@@ -3086,7 +3086,7 @@
      "score": "90:81",
      "opponent": "Trabzonspor",
      "venue": "H",
-     "date": "05.10. 16:00",
+     "date": "05.10.2026",
      "pf": 90,
      "pa": 81
     },
@@ -3095,27 +3095,27 @@
      "score": "95:81",
      "opponent": "Anadolu Efes",
      "venue": "A",
-     "date": "27.09. 17:30",
+     "date": "27.09.2026",
      "pf": 81,
      "pa": 95
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 10:00",
+     "ts": "2027-01-03T10:00",
      "opponent": "Petkim Spor",
      "venue": "A"
     },
     {
-     "date": "09.01.2027",
-     "ts": "2027-01-09T12:00",
+     "date": "09.01. 12:30",
+     "ts": "2027-01-09T12:30",
      "opponent": "Tofas",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 10:00",
     "opponent": "Petkim Spor"
    },
    "note": "",
@@ -3136,7 +3136,7 @@
      "score": "102:84",
      "opponent": "Breogan",
      "venue": "H",
-     "date": "27.12. 11:00",
+     "date": "27.12.2026",
      "pf": 102,
      "pa": 84
     },
@@ -3145,7 +3145,7 @@
      "score": "100:81",
      "opponent": "MoraBanc Andorra",
      "venue": "H",
-     "date": "20.12. 11:30",
+     "date": "20.12.2026",
      "pf": 100,
      "pa": 81
     },
@@ -3154,7 +3154,7 @@
      "score": "91:99",
      "opponent": "Leyma Coruna",
      "venue": "A",
-     "date": "13.12. 11:30",
+     "date": "13.12.2026",
      "pf": 99,
      "pa": 91
     },
@@ -3163,7 +3163,7 @@
      "score": "86:77",
      "opponent": "Obradoiro CAB",
      "venue": "H",
-     "date": "08.12. 11:00",
+     "date": "08.12.2026",
      "pf": 86,
      "pa": 77
     },
@@ -3172,7 +3172,7 @@
      "score": "99:97",
      "opponent": "Murcia",
      "venue": "H",
-     "date": "06.12. 17:00",
+     "date": "06.12.2026",
      "pf": 99,
      "pa": 97
     }
@@ -3183,7 +3183,7 @@
      "score": "102:84",
      "opponent": "Breogan",
      "venue": "H",
-     "date": "27.12. 11:00",
+     "date": "27.12.2026",
      "pf": 102,
      "pa": 84
     },
@@ -3192,7 +3192,7 @@
      "score": "100:81",
      "opponent": "MoraBanc Andorra",
      "venue": "H",
-     "date": "20.12. 11:30",
+     "date": "20.12.2026",
      "pf": 100,
      "pa": 81
     },
@@ -3201,7 +3201,7 @@
      "score": "91:99",
      "opponent": "Leyma Coruna",
      "venue": "A",
-     "date": "13.12. 11:30",
+     "date": "13.12.2026",
      "pf": 99,
      "pa": 91
     },
@@ -3210,7 +3210,7 @@
      "score": "86:77",
      "opponent": "Obradoiro CAB",
      "venue": "H",
-     "date": "08.12. 11:00",
+     "date": "08.12.2026",
      "pf": 86,
      "pa": 77
     },
@@ -3219,7 +3219,7 @@
      "score": "99:97",
      "opponent": "Murcia",
      "venue": "H",
-     "date": "06.12. 17:00",
+     "date": "06.12.2026",
      "pf": 99,
      "pa": 97
     },
@@ -3228,7 +3228,7 @@
      "score": "84:80",
      "opponent": "Bilbao",
      "venue": "A",
-     "date": "22.11. 11:00",
+     "date": "22.11.2026",
      "pf": 80,
      "pa": 84
     },
@@ -3237,7 +3237,7 @@
      "score": "84:98",
      "opponent": "Real Madrid",
      "venue": "H",
-     "date": "15.11. 18:00",
+     "date": "15.11.2026",
      "pf": 84,
      "pa": 98
     },
@@ -3246,7 +3246,7 @@
      "score": "93:98",
      "opponent": "Forca Lleida",
      "venue": "A",
-     "date": "07.11. 20:00",
+     "date": "07.11.2026",
      "pf": 98,
      "pa": 93
     },
@@ -3255,7 +3255,7 @@
      "score": "106:83",
      "opponent": "Manresa",
      "venue": "H",
-     "date": "01.11. 16:00",
+     "date": "01.11.2026",
      "pf": 106,
      "pa": 83
     },
@@ -3264,7 +3264,7 @@
      "score": "84:75",
      "opponent": "Valencia",
      "venue": "A",
-     "date": "25.10. 16:00",
+     "date": "25.10.2026",
      "pf": 75,
      "pa": 84
     },
@@ -3273,7 +3273,7 @@
      "score": "82:77",
      "opponent": "Tenerife",
      "venue": "A",
-     "date": "18.10. 16:00",
+     "date": "18.10.2026",
      "pf": 77,
      "pa": 82
     },
@@ -3282,7 +3282,7 @@
      "score": "93:73",
      "opponent": "Joventut Badalona",
      "venue": "H",
-     "date": "11.10. 15:00",
+     "date": "11.10.2026",
      "pf": 93,
      "pa": 73
     },
@@ -3291,7 +3291,7 @@
      "score": "118:78",
      "opponent": "Basquet Girona",
      "venue": "H",
-     "date": "04.10. 17:00",
+     "date": "04.10.2026",
      "pf": 118,
      "pa": 78
     },
@@ -3300,33 +3300,33 @@
      "score": "97:98",
      "opponent": "San Pablo Burgos",
      "venue": "A",
-     "date": "27.09. 10:30",
+     "date": "27.09.2026",
      "pf": 98,
      "pa": 97
     }
    ],
    "fixtures": [
     {
-     "date": "03.01.2027",
-     "ts": "2027-01-03T12:00",
+     "date": "03.01. 18:00",
+     "ts": "2027-01-03T18:00",
      "opponent": "Barcelona",
      "venue": "A"
     },
     {
-     "date": "06.01.2027",
-     "ts": "2027-01-06T12:00",
+     "date": "06.01. 18:00",
+     "ts": "2027-01-06T18:00",
      "opponent": "Basket Zaragoza",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:00",
+     "ts": "2027-01-10T18:00",
      "opponent": "Unicaja",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "03.01.2027",
+    "date": "03.01. 18:00",
     "opponent": "Barcelona"
    },
    "note": "",
@@ -3347,7 +3347,7 @@
      "score": "77:68",
      "opponent": "Nes Ziona",
      "venue": "H",
-     "date": "26.12. 16:15",
+     "date": "26.12.2026",
      "pf": 77,
      "pa": 68
     },
@@ -3356,7 +3356,7 @@
      "score": "97:90",
      "opponent": "Hapoel HaEmek",
      "venue": "A",
-     "date": "20.12. 16:30",
+     "date": "20.12.2026",
      "pf": 90,
      "pa": 97
     },
@@ -3365,7 +3365,7 @@
      "score": "76:83",
      "opponent": "Maccabi Ironi Ramat Gan",
      "venue": "A",
-     "date": "13.12. 18:55",
+     "date": "13.12.2026",
      "pf": 83,
      "pa": 76
     },
@@ -3374,7 +3374,7 @@
      "score": "76:91",
      "opponent": "Maccabi Ashdod",
      "venue": "A",
-     "date": "07.12. 18:55",
+     "date": "07.12.2026",
      "pf": 91,
      "pa": 76
     },
@@ -3383,7 +3383,7 @@
      "score": "93:58",
      "opponent": "Hapoel Holon",
      "venue": "H",
-     "date": "21.11. 18:55",
+     "date": "21.11.2026",
      "pf": 93,
      "pa": 58
     }
@@ -3394,7 +3394,7 @@
      "score": "77:68",
      "opponent": "Nes Ziona",
      "venue": "H",
-     "date": "26.12. 16:15",
+     "date": "26.12.2026",
      "pf": 77,
      "pa": 68
     },
@@ -3403,7 +3403,7 @@
      "score": "97:90",
      "opponent": "Hapoel HaEmek",
      "venue": "A",
-     "date": "20.12. 16:30",
+     "date": "20.12.2026",
      "pf": 90,
      "pa": 97
     },
@@ -3412,7 +3412,7 @@
      "score": "76:83",
      "opponent": "Maccabi Ironi Ramat Gan",
      "venue": "A",
-     "date": "13.12. 18:55",
+     "date": "13.12.2026",
      "pf": 83,
      "pa": 76
     },
@@ -3421,7 +3421,7 @@
      "score": "76:91",
      "opponent": "Maccabi Ashdod",
      "venue": "A",
-     "date": "07.12. 18:55",
+     "date": "07.12.2026",
      "pf": 91,
      "pa": 76
     },
@@ -3430,7 +3430,7 @@
      "score": "93:58",
      "opponent": "Hapoel Holon",
      "venue": "H",
-     "date": "21.11. 18:55",
+     "date": "21.11.2026",
      "pf": 93,
      "pa": 58
     },
@@ -3439,7 +3439,7 @@
      "score": "77:82",
      "opponent": "Hapoel Jerusalem",
      "venue": "H",
-     "date": "14.11. 18:55",
+     "date": "14.11.2026",
      "pf": 77,
      "pa": 82
     },
@@ -3448,7 +3448,7 @@
      "score": "87:105",
      "opponent": "Hapoel Tel Aviv",
      "venue": "H",
-     "date": "01.11. 18:55",
+     "date": "01.11.2026",
      "pf": 87,
      "pa": 105
     },
@@ -3457,7 +3457,7 @@
      "score": "93:90",
      "opponent": "Maccabi Rishon",
      "venue": "A",
-     "date": "24.10. 16:25",
+     "date": "24.10.2026",
      "pf": 90,
      "pa": 93
     },
@@ -3466,7 +3466,7 @@
      "score": "116:89",
      "opponent": "Ironi Kiryat Ata",
      "venue": "H",
-     "date": "18.10. 17:55",
+     "date": "18.10.2026",
      "pf": 116,
      "pa": 89
     },
@@ -3475,33 +3475,33 @@
      "score": "120:93",
      "opponent": "Galil Elyon",
      "venue": "H",
-     "date": "10.10. 17:15",
+     "date": "10.10.2026",
      "pf": 120,
      "pa": 93
     }
    ],
    "fixtures": [
     {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
+     "date": "02.01. 16:30",
+     "ts": "2027-01-02T16:30",
      "opponent": "Hapoel Beer Sheva",
      "venue": "A"
     },
     {
-     "date": "04.01.2027",
-     "ts": "2027-01-04T12:00",
+     "date": "04.01. 16:30",
+     "ts": "2027-01-04T16:30",
      "opponent": "Ironi Eilat",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 18:55",
+     "ts": "2027-01-10T18:55",
      "opponent": "Bnei Herzliya",
      "venue": "H"
     }
    ],
    "next": {
-    "date": "02.01.2027",
+    "date": "02.01. 16:30",
     "opponent": "Hapoel Beer Sheva"
    },
    "note": "",
@@ -3522,7 +3522,7 @@
      "score": "96:90",
      "opponent": "Ludwigsburg",
      "venue": "H",
-     "date": "28.12. 19:00",
+     "date": "28.12.2026",
      "pf": 96,
      "pa": 90
     },
@@ -3531,7 +3531,7 @@
      "score": "93:91",
      "opponent": "Phoenix Hagen",
      "venue": "A",
-     "date": "26.12. 14:00",
+     "date": "26.12.2026",
      "pf": 91,
      "pa": 93
     },
@@ -3540,7 +3540,7 @@
      "score": "65:97",
      "opponent": "Jena",
      "venue": "A",
-     "date": "20.12. 14:00",
+     "date": "20.12.2026",
      "pf": 97,
      "pa": 65
     },
@@ -3549,7 +3549,7 @@
      "score": "78:72",
      "opponent": "Bonn",
      "venue": "H",
-     "date": "06.12. 17:00",
+     "date": "06.12.2026",
      "pf": 78,
      "pa": 72
     },
@@ -3558,7 +3558,7 @@
      "score": "79:90",
      "opponent": "Alba Berlin",
      "venue": "A",
-     "date": "22.11. 17:00",
+     "date": "22.11.2026",
      "pf": 90,
      "pa": 79
     }
@@ -3569,7 +3569,7 @@
      "score": "96:90",
      "opponent": "Ludwigsburg",
      "venue": "H",
-     "date": "28.12. 19:00",
+     "date": "28.12.2026",
      "pf": 96,
      "pa": 90
     },
@@ -3578,7 +3578,7 @@
      "score": "93:91",
      "opponent": "Phoenix Hagen",
      "venue": "A",
-     "date": "26.12. 14:00",
+     "date": "26.12.2026",
      "pf": 91,
      "pa": 93
     },
@@ -3587,7 +3587,7 @@
      "score": "65:97",
      "opponent": "Jena",
      "venue": "A",
-     "date": "20.12. 14:00",
+     "date": "20.12.2026",
      "pf": 97,
      "pa": 65
     },
@@ -3596,7 +3596,7 @@
      "score": "78:72",
      "opponent": "Bonn",
      "venue": "H",
-     "date": "06.12. 17:00",
+     "date": "06.12.2026",
      "pf": 78,
      "pa": 72
     },
@@ -3605,7 +3605,7 @@
      "score": "79:90",
      "opponent": "Alba Berlin",
      "venue": "A",
-     "date": "22.11. 17:00",
+     "date": "22.11.2026",
      "pf": 90,
      "pa": 79
     },
@@ -3614,7 +3614,7 @@
      "score": "91:61",
      "opponent": "Syntainics MBC",
      "venue": "H",
-     "date": "15.11. 15:30",
+     "date": "15.11.2026",
      "pf": 91,
      "pa": 61
     },
@@ -3623,7 +3623,7 @@
      "score": "73:94",
      "opponent": "Wurzburg",
      "venue": "A",
-     "date": "08.11. 17:00",
+     "date": "08.11.2026",
      "pf": 94,
      "pa": 73
     },
@@ -3632,7 +3632,7 @@
      "score": "108:66",
      "opponent": "Basketball Braunschweig",
      "venue": "H",
-     "date": "03.11. 19:00",
+     "date": "03.11.2026",
      "pf": 108,
      "pa": 66
     },
@@ -3641,7 +3641,7 @@
      "score": "69:67",
      "opponent": "Rostock",
      "venue": "A",
-     "date": "01.11. 14:00",
+     "date": "01.11.2026",
      "pf": 67,
      "pa": 69
     },
@@ -3650,7 +3650,7 @@
      "score": "96:77",
      "opponent": "Hamburg",
      "venue": "H",
-     "date": "25.10. 15:30",
+     "date": "25.10.2026",
      "pf": 96,
      "pa": 77
     },
@@ -3659,7 +3659,7 @@
      "score": "83:87",
      "opponent": "Chemnitz",
      "venue": "A",
-     "date": "10.10. 14:00",
+     "date": "10.10.2026",
      "pf": 87,
      "pa": 83
     },
@@ -3668,7 +3668,7 @@
      "score": "113:60",
      "opponent": "Oldenburg",
      "venue": "H",
-     "date": "04.10. 13:00",
+     "date": "04.10.2026",
      "pf": 113,
      "pa": 60
     },
@@ -3677,7 +3677,7 @@
      "score": "95:61",
      "opponent": "Alba Berlin",
      "venue": "H",
-     "date": "26.09. 13:40",
+     "date": "26.09.2026",
      "pf": 95,
      "pa": 61
     },
@@ -3686,33 +3686,33 @@
      "score": "108:72",
      "opponent": "Bamberg",
      "venue": "H",
-     "date": "20.09. 16:00",
+     "date": "20.09.2026",
      "pf": 108,
      "pa": 72
     }
    ],
    "fixtures": [
     {
-     "date": "02.01.2027",
-     "ts": "2027-01-02T12:00",
+     "date": "02.01. 14:00",
+     "ts": "2027-01-02T14:00",
      "opponent": "Ulm",
      "venue": "H"
     },
     {
-     "date": "04.01.2027",
-     "ts": "2027-01-04T12:00",
+     "date": "04.01. 19:00",
+     "ts": "2027-01-04T19:00",
      "opponent": "Trier",
      "venue": "A"
     },
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 17:00",
+     "ts": "2027-01-10T17:00",
      "opponent": "Frankfurt",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "02.01.2027",
+    "date": "02.01. 14:00",
     "opponent": "Ulm"
    },
    "note": "",
@@ -3733,7 +3733,7 @@
      "score": "87:80",
      "opponent": "Chalon/Saone",
      "venue": "A",
-     "date": "28.12. 17:30",
+     "date": "28.12.2026",
      "pf": 80,
      "pa": 87
     },
@@ -3742,7 +3742,7 @@
      "score": "77:86",
      "opponent": "Dijon",
      "venue": "H",
-     "date": "26.12. 19:30",
+     "date": "26.12.2026",
      "pf": 77,
      "pa": 86
     },
@@ -3751,7 +3751,7 @@
      "score": "80:74",
      "opponent": "Nanterre",
      "venue": "H",
-     "date": "20.12. 15:30",
+     "date": "20.12.2026",
      "pf": 80,
      "pa": 74
     },
@@ -3760,7 +3760,7 @@
      "score": "89:108",
      "opponent": "Paris",
      "venue": "H",
-     "date": "13.12. 18:00",
+     "date": "13.12.2026",
      "pf": 89,
      "pa": 108
     },
@@ -3769,7 +3769,7 @@
      "score": "87:90",
      "opponent": "Strasbourg",
      "venue": "A",
-     "date": "06.12. 15:30",
+     "date": "06.12.2026",
      "pf": 90,
      "pa": 87
     }
@@ -3780,7 +3780,7 @@
      "score": "87:80",
      "opponent": "Chalon/Saone",
      "venue": "A",
-     "date": "28.12. 17:30",
+     "date": "28.12.2026",
      "pf": 80,
      "pa": 87
     },
@@ -3789,7 +3789,7 @@
      "score": "77:86",
      "opponent": "Dijon",
      "venue": "H",
-     "date": "26.12. 19:30",
+     "date": "26.12.2026",
      "pf": 77,
      "pa": 86
     },
@@ -3798,7 +3798,7 @@
      "score": "80:74",
      "opponent": "Nanterre",
      "venue": "H",
-     "date": "20.12. 15:30",
+     "date": "20.12.2026",
      "pf": 80,
      "pa": 74
     },
@@ -3807,7 +3807,7 @@
      "score": "89:108",
      "opponent": "Paris",
      "venue": "H",
-     "date": "13.12. 18:00",
+     "date": "13.12.2026",
      "pf": 89,
      "pa": 108
     },
@@ -3816,7 +3816,7 @@
      "score": "87:90",
      "opponent": "Strasbourg",
      "venue": "A",
-     "date": "06.12. 15:30",
+     "date": "06.12.2026",
      "pf": 90,
      "pa": 87
     },
@@ -3825,7 +3825,7 @@
      "score": "91:101",
      "opponent": "JL Bourg",
      "venue": "H",
-     "date": "22.11. 18:00",
+     "date": "22.11.2026",
      "pf": 91,
      "pa": 101
     },
@@ -3834,7 +3834,7 @@
      "score": "109:93",
      "opponent": "Le Mans",
      "venue": "A",
-     "date": "15.11. 18:00",
+     "date": "15.11.2026",
      "pf": 93,
      "pa": 109
     },
@@ -3843,7 +3843,7 @@
      "score": "106:97",
      "opponent": "Pau-Orthez",
      "venue": "H",
-     "date": "07.11. 19:30",
+     "date": "07.11.2026",
      "pf": 106,
      "pa": 97
     },
@@ -3852,7 +3852,7 @@
      "score": "99:94",
      "opponent": "Saint Quentin",
      "venue": "A",
-     "date": "01.11. 15:30",
+     "date": "01.11.2026",
      "pf": 94,
      "pa": 99
     },
@@ -3861,7 +3861,7 @@
      "score": "78:74",
      "opponent": "Nancy",
      "venue": "H",
-     "date": "25.10. 15:30",
+     "date": "25.10.2026",
      "pf": 78,
      "pa": 74
     },
@@ -3870,7 +3870,7 @@
      "score": "94:97",
      "opponent": "Limoges",
      "venue": "A",
-     "date": "17.10. 17:00",
+     "date": "17.10.2026",
      "pf": 97,
      "pa": 94
     },
@@ -3879,7 +3879,7 @@
      "score": "96:77",
      "opponent": "Roanne",
      "venue": "H",
-     "date": "11.10. 17:00",
+     "date": "11.10.2026",
      "pf": 96,
      "pa": 77
     },
@@ -3888,7 +3888,7 @@
      "score": "65:70",
      "opponent": "Gravelines-Dunkerque",
      "venue": "A",
-     "date": "04.10. 14:30",
+     "date": "04.10.2026",
      "pf": 70,
      "pa": 65
     },
@@ -3897,21 +3897,21 @@
      "score": "85:97",
      "opponent": "Cholet",
      "venue": "A",
-     "date": "27.09. 17:00",
+     "date": "27.09.2026",
      "pf": 97,
      "pa": 85
     }
    ],
    "fixtures": [
     {
-     "date": "10.01.2027",
-     "ts": "2027-01-10T12:00",
+     "date": "10.01. 15:30",
+     "ts": "2027-01-10T15:30",
      "opponent": "Boulazac",
      "venue": "A"
     }
    ],
    "next": {
-    "date": "10.01.2027",
+    "date": "10.01. 15:30",
     "opponent": "Boulazac"
    },
    "note": "",
