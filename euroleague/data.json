@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2027-01-02 04:20",
- "comp_logo": "logos/a4426d3c0e5a.png",
+ "updated": "2027-01-02 13:04",
+ "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -365,12 +365,6 @@
    ],
    "fixtures": [
     {
-     "date": "02.01. 12:30",
-     "ts": "2027-01-02T12:30",
-     "opponent": "Galatasaray",
-     "venue": "H"
-    },
-    {
      "date": "09.01. 17:30",
      "ts": "2027-01-09T17:30",
      "opponent": "Esenler Erokspor",
@@ -378,8 +372,8 @@
     }
    ],
    "next": {
-    "date": "02.01. 12:30",
-    "opponent": "Galatasaray"
+    "date": "09.01. 17:30",
+    "opponent": "Esenler Erokspor"
    },
    "note": "",
    "href": "/team/fenerbahce/rDhoZR1l/",
@@ -1707,12 +1701,6 @@
    ],
    "fixtures": [
     {
-     "date": "03.01. 18:55",
-     "ts": "2027-01-03T18:55",
-     "opponent": "Maccabi Ironi Ramat Gan",
-     "venue": "H"
-    },
-    {
      "date": "09.01. 17:15",
      "ts": "2027-01-09T17:15",
      "opponent": "Hapoel Holon",
@@ -1720,8 +1708,8 @@
     }
    ],
    "next": {
-    "date": "03.01. 18:55",
-    "opponent": "Maccabi Ironi Ramat Gan"
+    "date": "09.01. 17:15",
+    "opponent": "Hapoel Holon"
    },
    "note": "",
    "href": "/team/hapoel-tel-aviv/x0WjVzjP/",
@@ -1732,7 +1720,7 @@
    "name": "Olimpia Milano",
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 3,
    "record": "9-4",
    "last5": [
@@ -1928,7 +1916,7 @@
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 1,
    "record": "12-1",
    "last5": [
@@ -3482,12 +3470,6 @@
    ],
    "fixtures": [
     {
-     "date": "02.01. 16:30",
-     "ts": "2027-01-02T16:30",
-     "opponent": "Hapoel Beer Sheva",
-     "venue": "A"
-    },
-    {
      "date": "04.01. 16:30",
      "ts": "2027-01-04T16:30",
      "opponent": "Ironi Eilat",
@@ -3501,8 +3483,8 @@
     }
    ],
    "next": {
-    "date": "02.01. 16:30",
-    "opponent": "Hapoel Beer Sheva"
+    "date": "04.01. 16:30",
+    "opponent": "Ironi Eilat"
    },
    "note": "",
    "href": "/team/maccabi-tel-aviv/nLuro05B/",

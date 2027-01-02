@@ -1,6 +1,6 @@
 {
  "title": "EuroCup 2026-2027",
- "updated": "2027-01-02 04:04",
+ "updated": "2027-01-02 12:49",
  "comp_logo": "logos/06da6f1249f0.png",
  "teams": [
   {
@@ -160,12 +160,6 @@
    ],
    "fixtures": [
     {
-     "date": "02.01. 17:15",
-     "ts": "2027-01-02T17:15",
-     "opponent": "Maccabi Rishon",
-     "venue": "A"
-    },
-    {
      "date": "10.01. 16:30",
      "ts": "2027-01-10T16:30",
      "opponent": "Galil Elyon",
@@ -173,8 +167,8 @@
     }
    ],
    "next": {
-    "date": "02.01. 17:15",
-    "opponent": "Maccabi Rishon"
+    "date": "10.01. 16:30",
+    "opponent": "Galil Elyon"
    },
    "note": "",
    "href": "/team/hapoel-jerusalem/Emu0IzI2/",
@@ -571,7 +565,7 @@
    "name": "Tortona",
    "logo": "logos/f9588d476ae8.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 12,
    "record": "5-8",
    "last5": [
@@ -1780,7 +1774,7 @@
    "name": "Venezia",
    "logo": "logos/47266ad33e87.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 8,
    "record": "7-6",
    "last5": [
@@ -2193,7 +2187,7 @@
    "name": "Maxima Roma",
    "logo": "logos/7f5e62331de8.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 6,
    "record": "8-5",
    "last5": [
@@ -3151,7 +3145,7 @@
    "name": "Basket Napoli",
    "logo": "logos/f2a4af3c006b.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 2,
    "record": "10-3",
    "last5": [
@@ -3348,7 +3342,7 @@
    "logo": "logos/147fa3c00b32.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 8,
+   "rank": 9,
    "record": "6-7",
    "last5": [
     {
@@ -3527,6 +3521,12 @@
      "date": "09.01. 12:30",
      "ts": "2027-01-09T12:30",
      "opponent": "Besiktas",
+     "venue": "A"
+    },
+    {
+     "date": "16.01. 12:30",
+     "ts": "2027-01-16T12:30",
+     "opponent": "Bordo Bandirma",
      "venue": "A"
     }
    ],
@@ -3926,7 +3926,7 @@
    "name": "Trento",
    "logo": "logos/67bf33709c98.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 11,
    "record": "5-8",
    "last5": [
@@ -5505,7 +5505,7 @@
    "name": "BC Roma",
    "logo": "logos/3b4ce230d807.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 13,
    "record": "4-9",
    "last5": [

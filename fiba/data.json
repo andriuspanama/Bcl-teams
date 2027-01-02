@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2027-01-02 04:25",
+ "updated": "2027-01-02 13:09",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1376,6 +1376,12 @@
      "ts": "2027-01-10T12:30",
      "opponent": "Denizli Basket",
      "venue": "A"
+    },
+    {
+     "date": "16.01. 10:00",
+     "ts": "2027-01-16T10:00",
+     "opponent": "Esenler Erokspor",
+     "venue": "A"
     }
    ],
    "next": {
@@ -2007,9 +2013,18 @@
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 15,
-   "record": "4-9",
+   "rank": 8,
+   "record": "5-9",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:78",
+     "opponent": "Denizli Basket",
+     "venue": "H",
+     "date": "02.01. 10:00",
+     "pf": 86,
+     "pa": 78
+    },
     {
      "wl": "L",
      "score": "84:82",
@@ -2045,18 +2060,18 @@
      "date": "05.12.2026",
      "pf": 89,
      "pa": 92
-    },
-    {
-     "wl": "L",
-     "score": "85:78",
-     "opponent": "Cayirova",
-     "venue": "A",
-     "date": "22.11.2026",
-     "pf": 78,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "86:78",
+     "opponent": "Denizli Basket",
+     "venue": "H",
+     "date": "02.01. 10:00",
+     "pf": 86,
+     "pa": 78
+    },
     {
      "wl": "L",
      "score": "84:82",
@@ -2177,21 +2192,21 @@
    ],
    "fixtures": [
     {
-     "date": "02.01. 10:00",
-     "ts": "2027-01-02T10:00",
-     "opponent": "Denizli Basket",
-     "venue": "H"
-    },
-    {
      "date": "09.01. 17:30",
      "ts": "2027-01-09T17:30",
      "opponent": "Fenerbahce",
      "venue": "H"
+    },
+    {
+     "date": "16.01. 10:00",
+     "ts": "2027-01-16T10:00",
+     "opponent": "Korfez Basket",
+     "venue": "H"
     }
    ],
    "next": {
-    "date": "02.01. 10:00",
-    "opponent": "Denizli Basket"
+    "date": "09.01. 17:30",
+    "opponent": "Fenerbahce"
    },
    "note": "",
    "href": "/team/esenler-erokspor/x6ikfuB1/",
@@ -7214,8 +7229,17 @@
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
    "rank": 14,
-   "record": "4-9",
+   "record": "4-10",
    "last5": [
+    {
+     "wl": "L",
+     "score": "86:78",
+     "opponent": "Esenler Erokspor",
+     "venue": "A",
+     "date": "02.01. 10:00",
+     "pf": 78,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "74:98",
@@ -7251,18 +7275,18 @@
      "date": "05.12.2026",
      "pf": 96,
      "pa": 94
-    },
-    {
-     "wl": "L",
-     "score": "82:79",
-     "opponent": "Karsiyaka",
-     "venue": "A",
-     "date": "21.11.2026",
-     "pf": 79,
-     "pa": 82
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "86:78",
+     "opponent": "Esenler Erokspor",
+     "venue": "A",
+     "date": "02.01. 10:00",
+     "pf": 78,
+     "pa": 86
+    },
     {
      "wl": "L",
      "score": "74:98",
